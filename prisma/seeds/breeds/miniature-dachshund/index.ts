@@ -1,0 +1,92 @@
+export default {
+  nameJa: "ミニチュア・ダックスフント",
+  nameEn: "Miniature Dachshund",
+  kana: "ミニチュア・ダックスフント",
+  slug: "miniature-dachshund",
+  minHeight: 14,
+  maxHeight: 18,
+  minWeight: 4,
+  maxWeight: 5,
+  sizeSlug: "small",
+  descriptionJa:
+    "ミニチュア・ダックスフントはドイツ原産の小型ハウンドで、長く低い体型と短い脚が特徴です。スムース、ロング、ワイアーの3種類の被毛を持ち、勇敢で好奇心旺盛な性格が魅力。元来アナグマ猟に使われた狩猟犬ですが、家族に愛される愛玩犬としても人気です。小柄ながら筋肉質で力強い体躯を持ち、胸囲30～35cmが標準サイズ。活発で警戒心が強く、しつけ次第で素晴らしいコンパニオンとなります。",
+  descriptionEn:
+    "Miniature Dachshunds are small hound dogs from Germany with a long, low body and short legs. They come in smooth, wirehaired, or longhaired coats and are known for their courageous and curious nature. Originally bred for badger hunting, they have become popular companion dogs. Despite their small size, they are muscular and powerfully built with a chest circumference of 30-35 cm at 15 months. Playful and alert, they make loyal family pets with proper training.",
+  historyJa:
+    "ミニチュア・ダックスフントはドイツ原産の小型犬で、その起源は古代エジプトの壁画にまで遡るとも言われます。ジュラ・ハウンドや中型ピンシャーを祖先とし、アナグマ（Dachs）を狩る犬（Hund）として改良されました。ヴィクトリア女王をはじめ欧州の王室でも愛され、ドイツの象徴として広く知られています。第一次世界大戦中は敵国ドイツの犬として不遇の時代を経験しましたが、1972年のミュンヘンオリンピックでは公式マスコット「ヴァルディ」に選ばれるなど、その人気は不動のものです。スタンダード、ミニチュア、カニンヘンの3サイズがあり、ミニチュアはその中間サイズにあたります。",
+  historyEn:
+    "The Miniature Dachshund is a smaller version of the German Dachshund, whose name means 'badger dog' ('Dachs' for badger, 'Hund' for dog). While its roots may trace to ancient Egypt, the modern breed developed from crosses of Jura hounds and pinschers. Kept by European royalty, including Queen Victoria, Dachshunds became a symbol of Germany. This led to a decline in their popularity during World War I, when they were sometimes called 'liberty hounds' in the US. However, their charm endured, and a Dachshund named Waldi was the official mascot for the 1972 Munich Olympics. They are classified into standard, miniature, and kaninchen sizes.",
+  featuresJa:
+    "長く低い筒状の体に短い脚、垂れ耳が特徴的な犬種です。その体型はアナグマの巣穴での狩りに適応したもの。垂れ耳は巣穴の土や草の種が耳道に入るのを防ぎ、特徴的なカーブを描く尾は、草むらでの視認性を高め、穴の中で動けなくなった際に引き出す助けとなりました。筋肉質で胸が深く、嗅覚に優れています。被毛はスムース、ロング、ワイヤーの3種類。体長が体高の約2倍という独特のシルエットと、好奇心に満ちた表情が魅力です。",
+  featuresEn:
+    "The Miniature Dachshund has a long, low, rectangular body with short legs, a form developed for burrowing. Its features are highly functional: the flap-down ears protect the ear canal from dirt and seeds, while the distinctively curved tail serves as a handle to pull the dog from a burrow and improves visibility in tall grass. They are muscular with a deep chest and a superior sense of smell. Coats come in three varieties: smooth, longhaired, and wirehaired. Their body length, roughly twice their height, gives them a unique and memorable silhouette.",
+  traitsJa:
+    "勇敢で好奇心旺盛、自信に満ちた性格です。元が猟犬であるため、情熱的で辛抱強い一方、頑固で負けず嫌いな一面も見せます。家族への愛情は深く、活発で遊ぶのが大好きですが、警戒心が強く吠えやすい傾向があるため、子犬の頃からのしつけが重要です。独立心も持ち合わせていますが、基本的には友好的で落ち着いています。狩猟犬の粘り強さとコンパニオンとしての穏やかさを兼ね備えた、魅力的なパートナーとなるでしょう。",
+  traitsEn:
+    "Brave, curious, and confident, the Miniature Dachshund's personality reflects its hunting origins. They are passionate and patient but can also be stubborn and competitive. Deeply affectionate with their families, they are lively and playful companions. Their alertness can make them prone to barking, so early training is essential. While possessing an independent streak, they are generally friendly and calm. This blend of a tenacious hound spirit with the gentleness of a companion dog makes them engaging and loyal partners.",
+  healthJa:
+    "胴長の体型から、椎間板ヘルニアを発症しやすい犬種です。ジャンプや階段の昇り降り、滑りやすい床での生活は腰に大きな負担をかけるため、環境の整備が欠かせません。肥満はヘルニアのリスクを高めるため、体重管理も重要です。また、地面に体が近いため夏の熱中症になりやすく、垂れ耳は外耳炎を起こしやすいので注意が必要。膝蓋骨脱臼や進行性網膜萎縮症（PRA）などの遺伝性疾患も見られます。定期的な健康診断で長寿をサポートしましょう。",
+  healthEn:
+    "Their long body makes them prone to intervertebral disc disease (IVDD), so it is crucial to prevent them from jumping or using stairs to avoid back injury. Obesity significantly increases this risk and must be managed carefully. Being low to the ground, they are susceptible to heatstroke in hot weather. Their drop ears can trap moisture, leading to ear infections. Other common health issues include patellar luxation and progressive retinal atrophy (PRA). Responsible breeding and regular veterinary check-ups are key to a long, healthy life.",
+  notesJa:
+    "日本で人気の定番小型犬。スムースヘアが最も一般的ですが、ロングやワイアーも魅力的です。寿命は約12～13年。子犬時は胸囲でサイズ判定。室内飼いに適し、家族に溶け込みやすいです。狩猟本能が残るため、おもちゃ遊びで発散を。穏やかな日常を好みます。",
+  notesEn:
+    "Popular small breed in Japan, with smooth coat most common alongside long and wire. Lifespan around 12-13 years. Size determined by chest girth in puppies. Suited for indoor living, blends well with families. Retain hunting drive, so provide toys for stimulation. Thrive in calm routines.",
+  countrySlug: "germany",
+  originJa: "ドイツ",
+  originEn: "Germany",
+  roleSlug: "dachshund",
+  coatSlug: "smooth",
+  earSlugs: ["drop"],
+  tailSlugs: ["straight"],
+  bodySlug: "rectangular",
+  headSlug: "dolichocephalic",
+  legSlug: "short",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "group-4-dachshunds",
+  fciNumber: "148b",
+  fciProvisional: null,
+  americanKennelClubSlug: "hound-group",
+  australianNationalKennelCouncilSlug: "group-4-hounds",
+  canadianKennelClubSlug: "hounds",
+  theKennelClubSlug: "hound",
+  newZealandKennelClubSlug: "hounds",
+  unitedKennelClubSlug: "scenthound",
+  isHumanReviewed: true,
+  updatedAt: "2026-12-17",
+  colorSlugs: [
+    "black",
+    "red",
+    "brown",
+    "tan",
+    "cream",
+    "black-and-tan",
+    "chocolate-and-tan",
+    "black-and-cream",
+    "wild-boar",
+    "dead-leaf",
+    "salt-and-pepper",
+  ],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["solid", "tan", "merle", "brindle", "bicolor"],
+  japanKennelClubSlug: "group-4-dachshunds",
+  lifeExpectancy: 13,
+  aliases: [
+    { nameEn: "Dackel" },
+    { nameEn: "Teckel" },
+    { nameEn: "wiener dog" },
+    { nameEn: "sausage dog" },
+    { nameJa: "ダックスフンド" },
+    { nameJa: "テッケル" },
+    { nameJa: "ダッケル" },
+  ],
+  diseaseSlugs: [
+    "intervertebral-disc-disease",
+    "patellar-luxation",
+    "progressive-retinal-atrophy",
+    "epilepsy",
+    "hip-dysplasia",
+    "otitis-externa",
+  ],
+};

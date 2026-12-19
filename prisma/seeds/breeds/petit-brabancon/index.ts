@@ -1,0 +1,85 @@
+export default {
+  nameJa: "プチ・ブラバンソン",
+  nameEn: "Petit Brabancon",
+  kana: "プチ・ブラバンソン",
+  slug: "petit-brabancon",
+  minHeight: 23,
+  maxHeight: 28,
+  minWeight: 3.5,
+  maxWeight: 6,
+  sizeSlug: "small",
+  descriptionJa:
+    "プチ・ブラバンソンはベルギー原産の小型犬です。短く滑らかな被毛を持ち、大きな丸い目と表情豊かな顔立ちが魅力。ブリュッセル・グリフォンの短毛版として知られ、愛情深く賢い性格で優れたコンパニオン犬となります。その顔つきはパグの「困り顔」に対し、「怒り顔」にも見えると評されることもあります。活発ながら穏やかな一面もあり、家族に寄り添う姿が愛らしい存在です。",
+  descriptionEn:
+    "The Petit Brabancon is a small dog breed from Belgium with a short, smooth coat, large round eyes, and expressive facial features. It is the smooth-coated variety of the Brussels Griffon, known for its affectionate and intelligent nature. Its distinct, human-like facial structure is said to have been the inspiration for the Ewoks in popular cinema. Lively yet calm, it makes a loving and excellent companion dog for many families.",
+  historyJa:
+    "19世紀のベルギーで生まれた犬種です。元々は馬小屋のネズミ捕りとして活躍したスムースジェが祖先とされます。ブリュッセル・グリフォンにパグやキング・チャールズ・スパニエルなどを交配する過程で短毛の子が生まれ、これが犬種の起源となりました。当初は庶民や馬車の御者に人気でしたが、ベルギーのマリー・アンリエット王妃が熱心な愛好家となったことでその人気は国際的なものになりました。しかし、二度の大戦でベルギー国内では絶滅寸前にまで追い込まれ、主にイギリスのブリーダーたちの努力によって犬種が存続したという歴史があります。",
+  historyEn:
+    "Originating in 19th-century Belgium, this breed descends from the Smousje, a small, rough-coated ratting dog used in stables. It emerged as the smooth-coated variety after crosses between the Brussels Griffon and other breeds like the Pug and King Charles Spaniel, which introduced the brachycephalic features and coat variations. Initially a byproduct popular among common folk and coachmen, the breed's fame grew immensely thanks to the patronage of Queen Marie Henriette of Belgium. The World Wars were disastrous for the breed, nearly wiping it out in its native country. Its survival is largely credited to the efforts of dedicated breeders, particularly in the United Kingdom.",
+  featuresJa:
+    "体高18〜20cm、体重3.5〜6kgのコンパクトな体躯。短く滑らかな被毛は赤、黒、黒とタンなどの色合いが特徴です。短吻で平らな顔に大きく離れた丸い暗色の目、小さく高い位置の耳が印象的。筋肉質で頑丈な骨格を持ち、動きは優雅で機敏。表情豊かな顔立ちが人間らしい魅力を放っています。",
+  featuresEn:
+    "Compact build with height 18-20cm and weight 3.5-6kg. Short, smooth coat in colors like red, black, or black and tan. Brachycephalic head with short muzzle, large round dark eyes set wide apart, and small high-set ears. Sturdy boned and muscular, with graceful agile movement and expressive monkey-like features.",
+  traitsJa:
+    "愛情深く献身的で、家族と強い絆を結びますが、特に特定の一人に深く懐く傾向があります。賢く訓練しやすい一方、穏やかながら警戒心も持ち合わせています。遊び好きで活発ですが、見知らぬ人には慎重。自分の体の大きさを理解しておらず、大きな犬にも向かっていくことがあるため注意が必要です。陽気で自信にあふれ、適度な運動で満足する感受性の豊かな犬種なので、優しい接し方が大切です。",
+  traitsEn:
+    "Affectionate and devoted, the Petit Brabancon forms strong bonds with its family, often attaching particularly closely to one person. Intelligent and trainable, it has a calm yet alert temperament. While playful and lively, it can be cautious with strangers. Griffons have no concept of their own small size and may try to dominate much larger dogs. Cheerful and self-assured, they thrive on moderate exercise and are sensitive, requiring gentle handling.",
+  healthJa:
+    "短吻種特有の呼吸器問題や軟口蓋過長症に注意が必要です。また、深刻な遺伝性疾患である脊髄空洞症（SM）やキアリ様奇形（CM）の検査が推奨されます。膝蓋骨脱臼、白内障、緑内障などの眼疾患や、子犬に見られる口蓋裂も報告されています。頭が大きいため難産のリスクもあります。暑さに弱く、肥満になりやすいため、適切な運動と食事管理が重要です。平均寿命は13年前後とされています。",
+  healthEn:
+    "Prone to brachycephalic airway syndrome and respiratory issues. The breed should be tested for serious congenital defects like Syringomyelia (SM) and Chiari-like malformation (CM). It is also susceptible to patellar luxation, cataracts, glaucoma, and lens luxations. Cleft palate can occur in puppies. Dystocia risks exist due to head size. They are sensitive to heat, and proper weight management is crucial. A 2024 UK study found the average lifespan to be 13.3 years.",
+  notesJa:
+    "ブリュッセル・グリフォンのスムースコート版で、髭のない滑らかな顔が特徴です。ネズミ捕りから愛玩犬へと役割を変え、貴族からも愛されました。映画『恋愛小説家』に登場したことで、アメリカで人気が高まった時期があります。小さいながらも頑丈で勇敢な気質を持ち、短い毛の手入れは簡単ですが、定期的な健康チェックが欠かせません。",
+  notesEn:
+    "The smooth-coated version of the Brussels Griffon, the Petit Brabancon lacks the characteristic beard. It evolved from a ratting dog to a cherished companion, gaining noble favor along the way. The breed saw a recent increase in interest in the United States after a Griffon was featured in the movie 'As Good as It Gets'. Sturdy and courageous despite its size, its coat is easy to care for, but regular health checks are essential.",
+  countrySlug: "belgium",
+  originJa: "ブリュッセル地方",
+  originEn: "Brussels region",
+  roleSlug: "other",
+  coatSlug: "smooth",
+  earSlugs: ["button"],
+  tailSlugs: ["dock"],
+  bodySlug: "cobby",
+  headSlug: "brachycephalic",
+  legSlug: "short",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-3-small-belgian-dogs",
+  fciNumber: "082",
+  fciProvisional: null,
+  americanKennelClubSlug: "toy-group",
+  australianNationalKennelCouncilSlug: "group-1-toys",
+  canadianKennelClubSlug: "toy-dogs",
+  theKennelClubSlug: "toy",
+  newZealandKennelClubSlug: "toys",
+  unitedKennelClubSlug: "companion-dog",
+  isHumanReviewed: true,
+  updatedAt: "2026-12-19",
+  colorSlugs: ["black", "red", "brown", "fawn", "tan", "black-and-tan"],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["solid", "tan", "bicolor", "mask"],
+  japanKennelClubSlug: "group-9-companion-and-toy-dogs",
+  lifeExpectancy: 13.3,
+  aliases: [
+    { nameJa: "プチブラバンソン", nameEn: "Petit Brabançon" },
+    { nameEn: "Brabançon Griffon" },
+    { nameEn: "Griffon Bruxellois" },
+    { nameEn: "Brussels Griffon" },
+    { nameJa: "グリフォン・ブラバンソン", nameEn: "Griffon Brabançon" },
+    { nameJa: "スムース・グリフォン", nameEn: "Smooth Griffon" },
+    { nameJa: "スムースヘアード・グリフォン", nameEn: "Smooth-haired Griffon" },
+    { nameJa: "ブラバンソン", nameEn: "Brabançon" },
+    { nameJa: "ピッコロ・ブラバンティーノ", nameEn: "Piccolo Brabantino" },
+  ],
+  diseaseSlugs: [
+    "patellar-luxation",
+    "brachycephalic-obstructive-airway-syndrome",
+    "cataracts",
+    "glaucoma",
+    "syringomyelia",
+    "cleft-palate",
+    "heart-disease",
+    "cystitis",
+    "heatstroke",
+  ],
+};

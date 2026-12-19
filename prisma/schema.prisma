@@ -1,0 +1,410 @@
+generator client {
+  provider      = "prisma-client-js"
+  binaryTargets = ["native", "linux-musl-openssl-3.0.x", "linux-musl"]
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+enum MediaType {
+  IMAGE
+  VIDEO
+}
+
+model AmericanKennelClub {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model AustralianNationalKennelCouncil {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Body {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Breed {
+  id                                        Int                                  @id @default(autoincrement())
+  nameEn                                    String                               @unique
+  nameJa                                    String                               @unique
+  kana                                      String?
+  slug                                      String                               @unique
+  descriptionEn                             String?
+  descriptionJa                             String?
+  historyJa                                 String?
+  historyEn                                 String?
+  featuresJa                                String?
+  featuresEn                                String?
+  traitsJa                                  String?
+  traitsEn                                  String?
+  healthJa                                  String?
+  healthEn                                  String?
+  notesJa                                   String?
+  notesEn                                   String?
+  originJa                                  String?
+  originEn                                  String?
+  minWeight                                 Float?
+  maxWeight                                 Float?
+  minHeight                                 Float?
+  maxHeight                                 Float?
+  size                                      Size?                                @relation(fields: [sizeSlug], references: [slug])
+  sizeSlug                                  String?
+  country                                   Country?                             @relation(fields: [countrySlug], references: [slug])
+  countrySlug                               String?
+  role                                      Role?                                @relation(fields: [roleSlug], references: [slug])
+  roleSlug                                  String?
+  body                                      Body?                                @relation(fields: [bodySlug], references: [slug])
+  bodySlug                                  String?
+  head                                      Head?                                @relation(fields: [headSlug], references: [slug])
+  headSlug                                  String?
+  leg                                       Leg?                                 @relation(fields: [legSlug], references: [slug])
+  legSlug                                   String?
+  breedType                                 BreedType?                           @relation(fields: [breedTypeSlug], references: [slug])
+  breedTypeSlug                             String?
+  status                                    Status?                              @relation(fields: [statusSlug], references: [slug])
+  statusSlug                                String?
+  coat                                      Coat?                                @relation(fields: [coatSlug], references: [slug])
+  coatSlug                                  String?
+  canadianKennelClub                        CanadianKennelClub?                  @relation(fields: [canadianKennelClubSlug], references: [slug])
+  canadianKennelClubSlug                    String?
+  americanKennelClub                        AmericanKennelClub?                  @relation(fields: [americanKennelClubSlug], references: [slug])
+  americanKennelClubSlug                    String?
+  australianNationalKennelCouncil           AustralianNationalKennelCouncil?     @relation(fields: [australianNationalKennelCouncilSlug], references: [slug])
+  australianNationalKennelCouncilSlug       String?
+  newZealandKennelClub                      NewZealandKennelClub?                @relation(fields: [newZealandKennelClubSlug], references: [slug])
+  newZealandKennelClubSlug                  String?
+  unitedKennelClub                          UnitedKennelClub?                    @relation(fields: [unitedKennelClubSlug], references: [slug])
+  unitedKennelClubSlug                      String?
+  theKennelClub                             TheKennelClub?                       @relation(fields: [theKennelClubSlug], references: [slug])
+  theKennelClubSlug                         String?
+  japanKennelClub                           JapanKennelClub?                     @relation(fields: [japanKennelClubSlug], references: [slug])
+  japanKennelClubSlug                       String?
+  federationCynologiqueInternationale       FederationCynologiqueInternationale? @relation(fields: [federationCynologiqueInternationaleSlug], references: [slug])
+  federationCynologiqueInternationaleSlug   String?
+  fciNumber                                 String?
+  fciProvisional                            String?
+  lifeExpectancy                            Int?
+  isHumanReviewed                           Boolean                              @default(false)
+  /// ISO 8601 date (YYYY-MM-DD) from the breed file. Not @updatedAt: each seed run rewrites every row.
+  updatedAt                                 String?
+  colors                                    Color[]
+  ears                                      Ear[]
+  eyes                                      Eye[]
+  patterns                                  Pattern[]
+  tails                                     Tail[]
+  media                                     BreedMedia[]
+  aliases                                   BreedAlias[]
+  diseases                                  Disease[]
+
+  @@index([sizeSlug])
+  @@index([countrySlug])
+  @@index([roleSlug])
+  @@index([bodySlug])
+  @@index([headSlug])
+  @@index([legSlug])
+  @@index([breedTypeSlug])
+  @@index([statusSlug])
+  @@index([coatSlug])
+  @@index([canadianKennelClubSlug])
+  @@index([americanKennelClubSlug])
+  @@index([australianNationalKennelCouncilSlug])
+  @@index([newZealandKennelClubSlug])
+  @@index([unitedKennelClubSlug])
+  @@index([theKennelClubSlug])
+  @@index([japanKennelClubSlug])
+  @@index([federationCynologiqueInternationaleSlug])
+}
+
+model BreedAlias {
+  id        Int     @id @default(autoincrement())
+  nameJa    String?
+  nameEn    String?
+  breedSlug String
+  breed     Breed   @relation(fields: [breedSlug], references: [slug])
+
+  @@index([breedSlug])
+}
+
+model Disease {
+  id               Int     @id @default(autoincrement())
+  nameEn           String  @unique
+  nameJa           String  @unique
+  /// Katakana reading of nameJa, to sort Japanese names by.
+  kana             String?
+  slug             String  @unique
+  descriptionEn    String?
+  descriptionJa    String?
+  sourceUrlEn      String?
+  sourceUrlJa      String?
+  /// Title of the page at the sourceUrl of the same language, as the page gives it.
+  sourceTitleEn    String?
+  sourceTitleJa    String?
+  /// Name of the site or publication that page belongs to.
+  sourceSiteNameEn String?
+  sourceSiteNameJa String?
+  breeds           Breed[]
+}
+
+model BreedMedia {
+  id        Int       @id @default(autoincrement())
+  breed     Breed     @relation(fields: [breedSlug], references: [slug])
+  breedSlug String
+  type      MediaType @default(IMAGE)
+  url       String
+  altJa     String?
+  altEn     String?
+  order     Int       @default(0)
+
+  @@unique([breedSlug, type, order])
+}
+
+model CanadianKennelClub {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Coat {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  /// Katakana reading of nameJa, to sort Japanese names by.
+  kana          String?
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Color {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  /// Katakana reading of nameJa, to sort Japanese names by.
+  kana          String?
+  descriptionEn String?
+  descriptionJa String?
+  /// The colors the name lists, as #rrggbb separated by spaces, in the order of the name.
+  /// Null when the name stands for no single color.
+  hexCodes      String?
+  breeds        Breed[]
+}
+
+model Country {
+  id            Int       @id @default(autoincrement())
+  slug          String    @unique
+  nameEn        String    @unique
+  nameJa        String    @unique
+  descriptionEn String?
+  descriptionJa String?
+  parentId      Int?
+  /// ISO 3166-1 alpha-2 code. Null for continents, regions, unknown and places without one.
+  isoCode       String?
+  /// Katakana reading of nameJa, to sort Japanese names by.
+  kana          String?
+  parent        Country?  @relation("CountryHierarchy", fields: [parentId], references: [id])
+  children      Country[] @relation("CountryHierarchy")
+  breeds        Breed[]
+  kennelClubs   KennelClub[]
+}
+
+/// A kennel club itself (one row per club), as opposed to the per-club group tables.
+model KennelClub {
+  id            Int      @id @default(autoincrement())
+  slug          String   @unique
+  nameEn        String   @unique
+  nameJa        String   @unique
+  descriptionEn String?
+  descriptionJa String?
+  abbreviation  String   @unique
+  /// Null for an international federation such as the FCI.
+  countrySlug   String?
+  country       Country? @relation(fields: [countrySlug], references: [slug])
+}
+
+model Ear {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Eye {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  /// The colors of the eye, as #rrggbb separated by spaces: two for eyes of different colors.
+  /// Null when the name stands for no single color.
+  hexCodes      String?
+  breeds        Breed[]
+}
+
+model FederationCynologiqueInternationale {
+  id            Int                                   @id @default(autoincrement())
+  slug          String                                @unique
+  nameEn        String                                @unique
+  nameJa        String                                @unique
+  descriptionEn String?
+  descriptionJa String?
+  parentId      Int?
+  parent        FederationCynologiqueInternationale?  @relation("FCIHierarchy", fields: [parentId], references: [id])
+  children      FederationCynologiqueInternationale[] @relation("FCIHierarchy")
+  breeds        Breed[]
+}
+
+model Head {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Leg {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model NewZealandKennelClub {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Pattern {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  /// Katakana reading of nameJa, to sort Japanese names by.
+  kana          String?
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Role {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  /// Katakana reading of nameJa, to sort Japanese names by.
+  kana          String?
+  descriptionEn String?
+  descriptionJa String?
+  parentId      Int?
+  parent        Role?   @relation("RoleHierarchy", fields: [parentId], references: [id])
+  children      Role[]  @relation("RoleHierarchy")
+  breeds        Breed[]
+}
+
+model Size {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model BreedType {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Status {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model Tail {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model TheKennelClub {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model UnitedKennelClub {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}
+
+model JapanKennelClub {
+  id            Int     @id @default(autoincrement())
+  slug          String  @unique
+  nameEn        String  @unique
+  nameJa        String  @unique
+  descriptionEn String?
+  descriptionJa String?
+  breeds        Breed[]
+}

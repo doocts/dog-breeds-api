@@ -1,0 +1,35 @@
+{
+  "name": "iiinu-api",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "pnpm --dir .. worker:deploy",
+    "prisma:generate": "prisma generate --schema=../prisma/schema.prisma",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "types": "wrangler types --strict-vars false",
+    "typecheck": "pnpm --silent types > /dev/null && tsc --noEmit && tsc --noEmit -p test/tsconfig.json",
+    "prepare": "pnpm --silent types > /dev/null || true"
+  },
+  "dependencies": {
+    "@envelop/core": "^5.6.1",
+    "@graphql-tools/schema": "^10.1.5",
+    "@prisma/adapter-d1": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "@sentry/cloudflare": "^11.17.0",
+    "dataloader": "^2.2.3",
+    "graphql": "^16.11.0",
+    "graphql-depth-limit": "^1.1.0",
+    "graphql-yoga": "^5.24.6",
+    "hono": "^4.13.16"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "@sentry/cli": "^3.8.2",
+    "prisma": "7.10.1",
+    "typescript": "^5.8.2",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.173.1"
+  }
+}

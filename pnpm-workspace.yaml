@@ -1,0 +1,25 @@
+packages:
+  - worker
+
+# A release must be a week old before it is installed (Renovate waits the same week).
+minimumReleaseAge: 10080
+
+allowBuilds:
+  better-sqlite3: true
+  esbuild: true
+  workerd: true
+  prisma: true
+  "@prisma/engines": true
+  "@sentry/cli": true
+
+# Patched versions of transitive dependencies flagged by `npm audit` (2026-07-09).
+# @prisma/dev still asks for an @hono/node-server release with a known advisory.
+overrides:
+  "@prisma/dev>@hono/node-server": ^1.19.13
+  # Patched releases in the same major for packages that a parent pins exactly
+  # (`pnpm audit`, 2026-12-19). Drop each one once the parent ships the patched
+  # version itself.
+  # @prisma/config pins effect 3.20.0.
+  "effect@>=3.0.0 <3.22.1": ^3.22.1
+  # miniflare (under wrangler) pins ws 8.21.0.
+  "ws@>=8.0.0 <8.23.0": ^8.23.0

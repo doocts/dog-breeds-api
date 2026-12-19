@@ -1,0 +1,19 @@
+# Local development in a container. Production runs on Cloudflare Workers, not from this file.
+services:
+  api:
+    build:
+      context: .
+      target: development
+    volumes:
+      # Only the code, read-only: the checkout's .env (which may hold credentials) and its
+      # node_modules (built for another platform) stay outside the container.
+      - ./src:/app/src:ro
+      - ./shared:/app/shared:ro
+      - ./prisma:/app/prisma:ro
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      # Outside the bind mount, so the container's database never touches the checkout's.
+      DATABASE_URL: "file:/data/dev.db"
+      NODE_ENV: development
+      PORT: "3000"

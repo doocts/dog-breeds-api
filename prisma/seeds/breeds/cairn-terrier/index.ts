@@ -1,0 +1,93 @@
+export default {
+  nameJa: "ケアーン・テリア",
+  nameEn: "Cairn Terrier",
+  kana: "ケアーン・テリア",
+  slug: "cairn-terrier",
+  minHeight: 28,
+  maxHeight: 31,
+  minWeight: 6,
+  maxWeight: 7.5,
+  sizeSlug: "small",
+  descriptionJa:
+    "ケアーン・テリアは、スコットランド高地原産の小型テリア犬種です。岩場の石積みから害獣を追い出す働きを担った先祖を持ち、勇猛で頑丈な体格が特徴。活発で好奇心旺盛、家族に愛情深く寄り添います。今日では家庭犬として人気で、遊び好きで長寿な一面も魅力です。",
+  descriptionEn:
+    "The Cairn Terrier is a small terrier breed originating from the Scottish Highlands. Ancestors hunted vermin from rocky cairns, developing a fearless and sturdy build. Energetic and curious, they bond closely with families. Popular as family pets today, they remain playful and long-lived.",
+  historyJa:
+    "ケアーン・テリアの歴史は200年以上前に遡り、スコットランド高地やスカイ島で、農地の石積みから害獣を追い出す役割を担いました。当初は他のテリアと共に「スコティッシュ・テリア」と呼ばれていましたが、1909年に「ショートヘアード・スカイ・テリア」としてドッグショーに出陳。しかしスカイ・テリアのブリーダーからの反対を受け、ケネルクラブに承認されず、「ケアーン・テリア」という名に改められました。1912年にイギリスのケネルクラブで犬種として公認され、1963年にはFCIに正式登録。1939年の映画『オズの魔法使』でトト役を演じたことで世界的に有名になりました。",
+  historyEn:
+    "The Cairn Terrier's history dates back over 200 years to the Scottish Highlands and Isle of Skye, where they routed vermin from rock piles called cairns. Initially grouped with other terriers as 'Scottish Terriers,' the breed was first shown in 1909 as the 'Short-haired Skye Terrier.' This name was rejected by The Kennel Club after objections from Skye Terrier breeders, leading to the adoption of 'Cairn Terrier.' The breed gained a separate register with the UK's Kennel Club in 1912 and was officially recognized by the FCI in 1963. Its fame skyrocketed after a Cairn named Terry played Toto in the 1939 film *The Wizard of Oz*.",
+  featuresJa:
+    "体高約28〜31cm、体重6〜7.5kgの頑丈な小型犬です。短い脚と掘削に適した大きな前足、キツネのような表情を見せる広い頭部、ふさふさの眉、小さく尖った立ち耳が特徴。耐候性に優れたダブルコートは、硬く豊富な外毛と柔らかい下毛で構成されます。この被毛の維持には「プラッキング（ストリッピング）」という手で死毛を抜く手入れが不可欠で、ハサミでカットすると毛質が損なわれ、皮膚トラブルの原因になることもあるため注意が必要です。",
+  featuresEn:
+    "A small, sturdy dog, the Cairn Terrier stands 28-31 cm tall and weighs 6-7.5 kg. It has short legs, large front paws for digging, and a broad head with a foxy expression, framed by bushy eyebrows and small, pointed, erect ears. The breed's defining feature is its weather-resistant double coat: a harsh, shaggy outer layer over a soft, dense undercoat. This coat requires a special grooming technique called hand-stripping to remove dead hair; clipping with scissors can damage the coat's texture and may lead to skin issues.",
+  traitsJa:
+    "陽気で警戒心が強く、勇敢な性格です。家族に愛情深い一方、独立心と強い狩猟本能を持ち合わせています。頑固なため一貫した訓練が必要ですが、それは反抗的な権勢症候群とは異なります。知能が高く学習も早いですが、退屈すると穴掘りや吠えで発散します。子供の良き遊び相手になることが多いですが、個体差があり、中には気難しい一面を持つ犬もいます。毎日の散歩や遊びで心身ともに満たされることで、素晴らしい家庭犬となります。",
+  traitsEn:
+    "The Cairn Terrier has a cheerful, alert, and bold temperament. They are affectionate with family but possess an independent streak and a strong prey drive. While their stubbornness requires firm, consistent training, it should not be mistaken for dominance aggression. They are intelligent and learn quickly but can become bored, leading to digging or barking. Generally good with children, individual temperaments can vary. They thrive on daily activity and mental stimulation to be a well-balanced companion.",
+  healthJa:
+    "一般的に健康で、平均寿命は13〜15年と長寿な犬種です。しかし、注意すべき遺伝性疾患もいくつか存在します。特に頭蓋下顎骨症（ライオン・ジョー）、眼球黒色症、門脈体循環シャント、膝蓋骨脱臼などが知られています。その他、白内障やレッグ・ペルテス病、アトピー性皮膚炎にも注意が必要です。他犬種に比べ皮膚が弱い傾向があるため、定期的な健康診断、体重管理、そして適切な被毛の手入れが、健康を長く維持する鍵となります。",
+  healthEn:
+    "Generally a hardy and long-lived breed with an average lifespan of 13-15 years. However, they are prone to several hereditary conditions. Owners should be aware of potential issues such as craniomandibular osteopathy (lion jaw), ocular melanosis, portosystemic shunts, and luxating patellas. Other concerns include cataracts, Legg-Calvé-Perthes disease, and atopic dermatitis. Regular veterinary check-ups, weight management, and proper grooming are essential for maintaining their health and detecting problems early.",
+  notesJa:
+    "テリアの中でも最も古い犬種の一つで、スコットランドの厳しい環境で鍛えられた耐久性が魅力です。穴掘り好きで庭を荒らすこともありますが、その活発さが家族を楽しませます。『オズの魔法使』のトト役は象徴的ですが、その他にも数多くの映画作品に登場しています。しつけ次第で優れた番犬となり、都会のマンションから農場まで適応可能。遊び心を失わず、高齢になっても元気な姿を見せてくれる犬種です。",
+  notesEn:
+    "One of the oldest terrier breeds, the Cairn was forged for endurance in Scotland's harsh terrain. While their enthusiasm for digging can challenge a tidy yard, their energy and playful nature delight families. Beyond their iconic role as Toto in *The Wizard of Oz*, the breed has appeared in numerous other films. With proper training, they make excellent watchdogs and are adaptable to various living situations, from apartments to farms, retaining their playful spirit well into their senior years.",
+  countrySlug: "united-kingdom",
+  originJa: "スコットランド高地",
+  originEn: "Scottish Highlands",
+  roleSlug: "terrier",
+  coatSlug: "wire",
+  earSlugs: ["prick"],
+  tailSlugs: ["straight"],
+  bodySlug: "cobby",
+  headSlug: "mesocephalic",
+  legSlug: "short",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-2-small-sized-terriers",
+  fciNumber: "004",
+  fciProvisional: null,
+  americanKennelClubSlug: "terrier-group",
+  australianNationalKennelCouncilSlug: "group-2-terriers",
+  canadianKennelClubSlug: "terriers",
+  theKennelClubSlug: "terrier",
+  newZealandKennelClubSlug: "terriers",
+  unitedKennelClubSlug: "terrier",
+  isHumanReviewed: true,
+  updatedAt: "2026-12-20",
+  colorSlugs: ["cream", "red", "silver", "black", "wheaten", "sandy"],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["other", "brindle"],
+  japanKennelClubSlug: "group-3-terriers",
+  lifeExpectancy: 14,
+  aliases: [
+    {
+      nameJa: "ケアン・テリア",
+      nameEn: null,
+    },
+    { nameEn: "Short-haired Skye terrier" },
+    { nameJa: "ショートヘアード・スカイ・テリア" },
+    { nameJa: "トッドハンター", nameEn: "Tod-hunter" },
+    { nameJa: "スカイ・オッター・テリア", nameEn: "Skye Otter Terrier" },
+  ],
+  diseaseSlugs: [
+    "bronchoesophageal-fistula",
+    "cataracts",
+    "corneal-dystrophy",
+    "craniomandibular-osteopathy",
+    "diabetes-mellitus",
+    "entropion",
+    "hip-dysplasia",
+    "hypothyroidism",
+    "globoid-cell-leukodystrophy",
+    "legg-calve-perthes-disease",
+    "lens-luxation",
+    "patellar-luxation",
+    "ocular-melanosis",
+    "portosystemic-shunt",
+    "progressive-retinal-atrophy",
+    "soft-tissue-sarcoma",
+    "von-willebrand-disease",
+    "atopic-dermatitis",
+  ],
+};

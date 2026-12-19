@@ -1,0 +1,68 @@
+{
+  "name": "dog-breeds-api",
+  "version": "1.0.0",
+  "description": "Public GraphQL API for dog breed data in English and Japanese",
+  "author": "Moro <moro@doocts.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/doocts/dog-breeds-api.git"
+  },
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "echo '>> Compiling TypeScript...' && tsc -p tsconfig.build.json && echo '>> Build complete.'",
+    "format": "biome format --write .",
+    "prisma:generate": "prisma generate",
+    "prisma:push": "prisma db push",
+    "prisma:seed": "tsx prisma/seeds/seed.ts",
+    "prisma:reset": "echo '>> [1/3] Dropping database...' && node -e \"require('fs').rmSync('prisma/dev.db',{force:true})\" && echo '>> [2/3] Pushing schema...' && prisma db push && echo '>> [3/3] Seeding...' && tsx prisma/seeds/seed.ts && echo '>> Reset complete.'",
+    "worker:dev": "pnpm --dir worker dev",
+    "worker:release": "pnpm worker:sync:force && pnpm worker:deploy",
+    "worker:generate": "echo '>> [1/2] Generating init SQL...' && tsx worker/scripts/generate-init-sql.ts && echo '>> [2/2] Generating seed SQL...' && tsx worker/scripts/generate-seed-sql.ts && echo '>> SQL generation complete.'",
+    "worker:deploy": "tsx worker/scripts/deploy.ts",
+    "worker:sync": "tsx worker/scripts/sync-d1.ts --remote",
+    "worker:sync:dry": "tsx worker/scripts/sync-d1.ts --remote --dry-run",
+    "worker:sync:force": "tsx worker/scripts/sync-d1.ts --remote --yes",
+    "start": "node dist/src/main.js",
+    "start:dev": "tsx watch --env-file-if-exists=.env src/main.ts",
+    "lint": "eslint . && biome check .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit -p tsconfig.json && pnpm --dir worker --silent typecheck",
+    "prepare": "git config core.hooksPath .standards/githooks || true",
+    "test:worker": "pnpm --dir worker test"
+  },
+  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975",
+  "dependencies": {
+    "@envelop/core": "^5.6.1",
+    "@graphql-tools/schema": "^10.1.5",
+    "@hono/node-server": "^2.1.6",
+    "@prisma/adapter-better-sqlite3": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "dataloader": "^2.2.3",
+    "graphql": "^16.11.0",
+    "graphql-depth-limit": "^1.1.0",
+    "graphql-yoga": "^5.24.6",
+    "hono": "^4.13.16",
+    "typescript": "^5.1.5",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.8",
+    "@eslint/js": "^10.0.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/graphql-depth-limit": "^1.1.6",
+    "@types/node": "^20.3.2",
+    "better-sqlite3": "^12.8.0",
+    "dotenv": "^16.6.1",
+    "eslint": "^10.15.0",
+    "globals": "^17.14.0",
+    "prisma": "7.10.1",
+    "tsx": "^4.20.6",
+    "typescript-eslint": "^8.73.0",
+    "vitest": "^4.1.12"
+  },
+  "engines": {
+    "node": ">=26"
+  }
+}

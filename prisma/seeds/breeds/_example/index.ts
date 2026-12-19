@@ -1,0 +1,60 @@
+export default {
+  nameJa: "［日本語の犬種名］",
+  nameEn: "[English breed name]",
+  kana: "［かな表記］",
+  aliases: [],
+  slug: "breed-slug-kebab-case",
+
+  minHeight: null,
+  maxHeight: null,
+  minWeight: null,
+  maxWeight: null,
+  lifeExpectancy: null,
+
+  descriptionJa: null,
+  descriptionEn: null,
+  historyJa: null,
+  historyEn: null,
+  featuresJa: null,
+  featuresEn: null,
+  traitsJa: null,
+  traitsEn: null,
+  healthJa: null,
+  healthEn: null,
+  notesJa: null,
+  notesEn: null,
+  originJa: null,
+  originEn: null,
+
+  diseaseSlugs: [],
+
+  sizeSlug: null,
+  roleSlug: null,
+  coatSlug: null,
+  bodySlug: null,
+  headSlug: null,
+  legSlug: null,
+  breedTypeSlug: "unknown", // Required. Pick one from the breedTypeSlug table in ../README.md.
+  statusSlug: null,
+  countrySlug: null,
+
+  colorSlugs: ["unknown"],
+  earSlugs: ["unknown"],
+  eyeSlugs: ["unknown"],
+  patternSlugs: ["unknown"],
+  tailSlugs: ["unknown"],
+
+  federationCynologiqueInternationaleSlug: null,
+  fciNumber: null,
+  fciProvisional: null,
+  americanKennelClubSlug: null,
+  australianNationalKennelCouncilSlug: null,
+  canadianKennelClubSlug: null,
+  theKennelClubSlug: null,
+  newZealandKennelClubSlug: null,
+  unitedKennelClubSlug: null,
+  japanKennelClubSlug: null,
+
+  isHumanReviewed: false,
+  updatedAt: null, // Required. The day the content last changed (YYYY-MM-DD).
+};

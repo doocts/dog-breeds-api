@@ -1,0 +1,85 @@
+export default {
+  nameJa: "イビザン・ハウンド",
+  nameEn: "Ibizan Hound",
+  kana: "イビザン・ハウンド",
+  slug: "ibizan-hound",
+  minHeight: 56,
+  maxHeight: 72,
+  minWeight: 20,
+  maxWeight: 25,
+  sizeSlug: "large",
+  descriptionJa:
+    "イビザン・ハウンドはスペイン・バレアレス諸島原産の優雅なハウンドです。細身で長身の体躯に大きな立ち耳が特徴的。スムースとワイヤーの2種類の被毛を持ち、赤やファウン、白の組み合わせが美しい。速さと跳躍力に優れ、ウサギ狩りの名手として知られています。知能が高く家族思いですが、独立心も強い性格です。毎日たっぷりの運動を必要とする活発な犬種。穏やかで子犬のような遊び心が魅力です。",
+  descriptionEn:
+    "The Ibizan Hound is an elegant hound originating from Spain's Balearic Islands. It has a slender, leggy build with large upright ears as a hallmark. Available in smooth and wire coats, colors include red, fawn, and white combinations. Renowned for speed and jumping ability, it excels as a rabbit hunter. Intelligent and family-oriented yet independent, it requires ample daily exercise. Its gentle, playful clownish nature endears it to owners.",
+  historyJa:
+    "イビザン・ハウンドは、スペインのカタルーニャ語圏、特にイビサ島で伝統的にウサギなどの小動物狩りに用いられてきた犬種です。ポデンコ・イビセンコとも呼ばれます。古代の墓に描かれた犬との類似性から古い起源を持つと考えられてきましたが、近年のDNA解析により、他の犬種からより最近になって成立したことが示されています。伝統的にメス主体の群れで狩りを行い、視覚、聴覚、嗅覚を駆使して多様な地形で獲物を追跡します。20世紀に欧米に紹介されて以降は、ルアーコーシングなどのドッグスポーツでも活躍しています。",
+  historyEn:
+    "The Ibizan Hound, or Podenco Ibicenco, is a hunter traditionally used in the Catalan-speaking regions of Spain, particularly the island of Ibiza, to hunt rabbits and small game. While its resemblance to dogs depicted in ancient tombs once suggested an ancient lineage, modern DNA analysis indicates the breed was formed more recently from other breeds. Hunters traditionally use them in packs, favoring females as the superior hunters, and they employ sight, sound, and scent across varied terrain. Introduced to the West in the 20th century, the breed has gained recognition in lure coursing and other dog sports.",
+  featuresJa:
+    "鹿のような優雅な輪郭を持ち、大きな立ち耳が長く高貴な頭部を際立たせます。特徴的な前肢の構造は、よく後方に傾斜した肩と比較的まっすぐな上腕からなります。筋肉質でありながら骨格は細く、頑丈で耐久性のある体つきです。胸は深すぎず、弾むような軽快な足取りで地面を駆け抜けます。被毛はスムースとワイヤーの2種類で、赤と白の組み合わせが基本。鼻や耳、目の縁は薄いタン色になることが多いです。その驚異的な跳躍力と敏捷性で、岩の多い地形も難なく走破します。",
+  featuresEn:
+    "Possessing a deer-like elegant outline, the Ibizan Hound's large upright ears frame a long, noble head. It has a unique front assembly with well laid-back shoulders and a relatively straight upper arm. Muscular yet fine-boned, its rugged and hardy build features a chest that is not overly deep and a springy, ground-covering trot. The coat can be smooth or wire-haired, appearing in combinations of red and white. The nose, ears, and eye rims are typically a light tan color. Its exceptional jumping ability and agility allow it to navigate rocky terrain effortlessly.",
+  traitsJa:
+    "知能が高く活発で、家族と強い絆を結び、子供にも優しく接します。スタンリー・コレンの犬の知能ランクでは53位と平均的な作業知能とされますが、多くの飼い主がその優れた問題解決能力を実感しています。道化師のような遊び心で人を楽しませる一方、独立心が強く頑固な一面も。罰を用いる訓練には反発しますが、ポジティブな方法にはよく応えます。強い猟犬の本能を持つため、囲いのない場所ではリードが必須です。室内では静かですが、警戒心が強く番犬にも適しており、ケネル飼いよりも家庭犬として十分な運動と共に暮らすことを好みます。",
+  traitsEn:
+    "Intelligent, active, and engaging, Ibizan Hounds form strong bonds with their family and are gentle with children. Considered to have average working intelligence, ranking 53rd in Stanley Coren's 'The Intelligence of Dogs', they often demonstrate impressive problem-solving skills. Their clownish antics delight owners, though they can be independent and stubborn. They respond well to positive training but resist punitive methods. A strong prey drive necessitates leashing in unfenced areas. While quiet indoors, they are alert watchdogs, thriving as house dogs with ample daily exercise rather than in kennels.",
+  healthJa:
+    "遺伝性疾患が少なく頑健な犬種です。平均寿命12～14年。稀に発作、アレルギー、軸索ジストロフィー、白内障、網膜形成不全、難聴が見られます。麻酔への感受性が高いため注意を。繁殖前の眼科検査（CERF）、聴力検査（BAER）が推奨されます。適切な運動と栄養で健康を維持。標準的なケアで長く元気に暮らせます。",
+  healthEn:
+    "A robust breed with few hereditary issues, lifespan 12-14 years. Rare concerns include seizures, allergies, axonal dystrophy, cataracts, retinal dysplasia, deafness. Sensitive to barbiturate anesthesia. Pre-breeding eye (CERF) and hearing (BAER) tests recommended. Proper exercise and diet ensure longevity and vitality.",
+  notesJa:
+    "イビザン・ハウンドは脱走の名人で、静止から高所へ跳躍したり登ったりします。最低2m以上のフェンス必須。視覚追跡犬として耳・鼻・目を活用。多様なドッグスポーツで活躍中です。2004年ウェストミンスターでハウンドグループ連覇の歴史的快挙もあります。希少種ながら愛好家に支えられています。",
+  notesEn:
+    "Master escapologists, they leap high from standstill or climb; 6-foot minimum fences needed. Multi-sensory hunters using ears, nose, eyes. Excel in dog sports. Made history with back-to-back Hound Group wins at Westminster in 2004. Rare breed supported by dedicated fanciers.",
+  countrySlug: "spain",
+  originJa: "スペイン・バレアレス諸島（イビサ島）",
+  originEn: "Balearic Islands, Spain (Ibiza)",
+  roleSlug: "hound",
+  coatSlug: "short",
+  earSlugs: ["prick"],
+  tailSlugs: ["sickle"],
+  bodySlug: "rectangular",
+  headSlug: "dolichocephalic",
+  legSlug: "long",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-7-primitive-type-hunting-dogs",
+  fciNumber: "089",
+  fciProvisional: null,
+  americanKennelClubSlug: "hound-group",
+  australianNationalKennelCouncilSlug: "group-4-hounds",
+  canadianKennelClubSlug: "hounds",
+  theKennelClubSlug: "hound",
+  newZealandKennelClubSlug: "hounds",
+  unitedKennelClubSlug: "sighthound-and-pariah",
+  isHumanReviewed: true,
+  updatedAt: "2026-12-20",
+  colorSlugs: ["cream", "fawn", "red", "white"],
+  eyeSlugs: ["brown", "amber"],
+  patternSlugs: ["solid", "bicolor"],
+  japanKennelClubSlug: "group-5-spitz-and-primitive-types",
+  lifeExpectancy: 13,
+  aliases: [
+    { nameJa: "ポデンコ・イビセンコ", nameEn: "Podenco Ibicenco" },
+    { nameEn: "Ibizan Warren Hound" },
+    { nameEn: "ca eivissenc" },
+    { nameEn: "le charnigue" },
+    { nameJa: "イビザン・ポデンコ", nameEn: "Ibizan Podenco" },
+    { nameJa: "バレアリック・ハウンド", nameEn: "Balearic Hound" },
+    { nameJa: "バレアリック・ドッグ", nameEn: "Balearic Dog" },
+    { nameJa: "カ・エイヴィセンク" },
+    { nameJa: "シャルニク", nameEn: "Charnique" },
+    { nameJa: "シャン・ド・バレアレ", nameEn: "Chien de Baléares" },
+    { nameJa: "バレアーレン・ラウフフント", nameEn: "Balearen-Laufhund" },
+    { nameJa: "ポデンコ・マリョルキン", nameEn: "Podenco Mallorquin" },
+  ],
+  diseaseSlugs: [
+    "epilepsy",
+    "allergies",
+    "neuroaxonal-dystrophy",
+    "cataracts",
+    "retinal-dysplasia",
+    "deafness",
+  ],
+};

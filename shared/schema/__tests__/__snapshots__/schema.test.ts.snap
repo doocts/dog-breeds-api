@@ -1,0 +1,660 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`GraphQL schema > keeps the public schema unchanged (ignoring declaration order) 1`] = `
+"type AmericanKennelClub implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type AustralianNationalKennelCouncil implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Body implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Breed {
+  aliases: [BreedAlias!]!
+  americanKennelClub: AmericanKennelClub
+  australianNationalKennelCouncil: AustralianNationalKennelCouncil
+  body: Body
+  breedType: BreedType
+  canadianKennelClub: CanadianKennelClub
+  coat: Coat
+  colors(locale: String): ColorConnection!
+  country: Country
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  diseases(locale: String): DiseaseConnection!
+  ears(locale: String): EarConnection!
+  eyes(locale: String): EyeConnection!
+  features: String
+  featuresEn: String
+  featuresJa: String
+  federationCynologiqueInternationale: FederationCynologiqueInternationale
+  head: Head
+  health: String
+  healthEn: String
+  healthJa: String
+  history: String
+  historyEn: String
+  historyJa: String
+  id: ID!
+  isHumanReviewed: Boolean
+  japanKennelClub: JapanKennelClub
+  kana: String
+  leg: Leg
+  lifeExpectancy: Float
+  locale: String
+  maxHeight: Float
+  maxWeight: Float
+  media: [BreedMedia!]!
+  minHeight: Float
+  minWeight: Float
+  name: String
+  nameEn: String
+  nameJa: String
+  newZealandKennelClub: NewZealandKennelClub
+  notes: String
+  notesEn: String
+  notesJa: String
+  origin: String
+  originEn: String
+  originJa: String
+  patterns(locale: String): PatternConnection!
+  role: Role
+  size: Size
+  slug: String
+  status: Status
+  tails(locale: String): TailConnection!
+  theKennelClub: TheKennelClub
+  traits: String
+  traitsEn: String
+  traitsJa: String
+  unitedKennelClub: UnitedKennelClub
+
+  """
+  The day the content of the entry last changed, as an ISO 8601 date (YYYY-MM-DD).
+  """
+  updatedAt: String
+}
+
+type BreedAlias {
+  id: ID!
+  nameEn: String
+  nameJa: String
+}
+
+type BreedConnection {
+  edges: [BreedEdge!]!
+  totalCount: Int!
+}
+
+type BreedEdge {
+  cursor: String!
+  node: Breed!
+}
+
+type BreedMedia {
+  alt: String
+  altEn: String
+  altJa: String
+  id: ID!
+  order: Int!
+  type: String!
+  url: String!
+}
+
+type BreedType implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type BreedsDiscoveryAttribute {
+  breedIds: [Int!]!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type BreedsDiscoveryAttributes {
+  bodies: [BreedsDiscoveryAttribute!]!
+  breedTypes: [BreedsDiscoveryAttribute!]!
+  coats: [BreedsDiscoveryAttribute!]!
+  colors: [BreedsDiscoveryAttribute!]!
+  countries: [BreedsDiscoveryAttribute!]!
+  ears: [BreedsDiscoveryAttribute!]!
+  eyes: [BreedsDiscoveryAttribute!]!
+  heads: [BreedsDiscoveryAttribute!]!
+  legs: [BreedsDiscoveryAttribute!]!
+  patterns: [BreedsDiscoveryAttribute!]!
+  roles: [BreedsDiscoveryAttribute!]!
+  sizes: [BreedsDiscoveryAttribute!]!
+  statuses: [BreedsDiscoveryAttribute!]!
+  tails: [BreedsDiscoveryAttribute!]!
+}
+
+type BreedsDiscoveryIndex {
+  attributes: BreedsDiscoveryAttributes!
+  breeds: [Breed!]!
+  kennelClubs: BreedsDiscoveryKennelIndex!
+}
+
+type BreedsDiscoveryKennelClub {
+  breedIds: [Int!]!
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type BreedsDiscoveryKennelIndex {
+  americanKennelClubs: [BreedsDiscoveryKennelClub!]!
+  australianNationalKennelCouncils: [BreedsDiscoveryKennelClub!]!
+  canadianKennelClubs: [BreedsDiscoveryKennelClub!]!
+  federationCynologiqueInternationales: [BreedsDiscoveryKennelClub!]!
+  japanKennelClubs: [BreedsDiscoveryKennelClub!]!
+  newZealandKennelClubs: [BreedsDiscoveryKennelClub!]!
+  theKennelClubs: [BreedsDiscoveryKennelClub!]!
+  unitedKennelClubs: [BreedsDiscoveryKennelClub!]!
+}
+
+type CanadianKennelClub implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Coat implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+
+  """
+  Katakana reading of nameJa, to sort Japanese names by: 牧羊犬 reads ボクヨウケン.
+  """
+  kana: String
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Color implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+
+  """The first of hexCodes. Null when the name stands for no single color."""
+  hexCode: String
+
+  """
+  The colors the name lists, as #rrggbb in the order of the name (Black And Tan has two). Empty when the name stands for no single color.
+  """
+  hexCodes: [String!]!
+  id: ID!
+
+  """
+  Katakana reading of nameJa, to sort Japanese names by: 牧羊犬 reads ボクヨウケン.
+  """
+  kana: String
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type ColorConnection {
+  edges: [ColorEdge!]!
+  totalCount: Int!
+}
+
+type ColorEdge {
+  cursor: String!
+  node: Color!
+}
+
+type Country implements Localized {
+  breedIds(
+    """
+    Also count the breeds filed under every row below this one, such as a continent's countries.
+    """
+    includeDescendants: Boolean = false
+  ): [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+
+  """
+  ISO 3166-1 alpha-2 code, such as JP. Null for continents, regions, unknown and places without one.
+  """
+  isoCode: String
+
+  """Katakana reading of nameJa, to sort Japanese names by: 日本 reads ニホン."""
+  kana: String
+  name: String
+  nameEn: String
+  nameJa: String
+  parentId: ID
+  slug: String
+}
+
+type Disease implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+
+  """
+  Katakana reading of nameJa, to sort Japanese names by: 緑内障 reads リョクナイショウ.
+  """
+  kana: String
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+
+  """
+  Name of the site or publication that page belongs to: Merck Veterinary Manual.
+  """
+  sourceSiteNameEn: String
+  sourceSiteNameJa: String
+
+  """
+  Title of the page at the sourceUrl of the same language, as the page gives it.
+  """
+  sourceTitleEn: String
+  sourceTitleJa: String
+  sourceUrlEn: String
+  sourceUrlJa: String
+}
+
+type DiseaseConnection {
+  edges: [DiseaseEdge!]!
+  totalCount: Int!
+}
+
+type DiseaseEdge {
+  cursor: String!
+  node: Disease!
+}
+
+type Ear implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type EarConnection {
+  edges: [EarEdge!]!
+  totalCount: Int!
+}
+
+type EarEdge {
+  cursor: String!
+  node: Ear!
+}
+
+type Eye implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+
+  """The first of hexCodes. Null when the name stands for no single color."""
+  hexCode: String
+
+  """
+  The colors of the eye as #rrggbb, to draw a swatch with: two for eyes of different colors (heterochromia). Empty when the name stands for no single color.
+  """
+  hexCodes: [String!]!
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type EyeConnection {
+  edges: [EyeEdge!]!
+  totalCount: Int!
+}
+
+type EyeEdge {
+  cursor: String!
+  node: Eye!
+}
+
+type FederationCynologiqueInternationale implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  parentId: ID
+  slug: String
+}
+
+type Head implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type JapanKennelClub implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+"""
+A kennel club itself. The per-club group lists stay on their own types.
+"""
+type KennelClub implements Localized {
+  abbreviation: String!
+
+  """Null for an international federation such as the FCI."""
+  country(locale: String): Country
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Leg implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+interface Localized {
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+}
+
+type NewZealandKennelClub implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Pattern implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+
+  """
+  Katakana reading of nameJa, to sort Japanese names by: 牧羊犬 reads ボクヨウケン.
+  """
+  kana: String
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type PatternConnection {
+  edges: [PatternEdge!]!
+  totalCount: Int!
+}
+
+type PatternEdge {
+  cursor: String!
+  node: Pattern!
+}
+
+type Query {
+  americanKennelClub(id: ID, locale: String, slug: String): AmericanKennelClub
+  americanKennelClubs(locale: String): [AmericanKennelClub!]!
+  australianNationalKennelCouncil(id: ID, locale: String, slug: String): AustralianNationalKennelCouncil
+  australianNationalKennelCouncils(locale: String): [AustralianNationalKennelCouncil!]!
+  bodies(locale: String): [Body!]!
+  body(id: ID, locale: String, slug: String): Body
+  breed(id: ID, locale: String, slug: String): Breed
+  breedType(id: ID, locale: String, slug: String): BreedType
+  breedTypes(locale: String): [BreedType!]!
+  breeds(filter: String, locale: String, sort: String): [Breed!]!
+  breedsDiscoveryIndex(filter: String, locale: String!): BreedsDiscoveryIndex!
+  canadianKennelClub(id: ID, locale: String, slug: String): CanadianKennelClub
+  canadianKennelClubs(locale: String): [CanadianKennelClub!]!
+  coat(id: ID, locale: String, slug: String): Coat
+  coats(locale: String): [Coat!]!
+  color(id: ID, locale: String, slug: String): Color
+  colors(locale: String): [Color!]!
+  countries(locale: String): [Country!]!
+  country(id: ID, locale: String, slug: String): Country
+  disease(id: ID, locale: String, slug: String): Disease
+  diseases(locale: String): [Disease!]!
+  ear(id: ID, locale: String, slug: String): Ear
+  ears(locale: String): [Ear!]!
+  eye(id: ID, locale: String, slug: String): Eye
+  eyes(locale: String): [Eye!]!
+  federationCynologiqueInternationale(id: ID, locale: String, slug: String): FederationCynologiqueInternationale
+  federationCynologiqueInternationales(locale: String): [FederationCynologiqueInternationale!]!
+  head(id: ID, locale: String, slug: String): Head
+  heads(locale: String): [Head!]!
+  japanKennelClub(id: ID, locale: String, slug: String): JapanKennelClub
+  japanKennelClubs(locale: String): [JapanKennelClub!]!
+  kennelClub(id: ID, locale: String, slug: String): KennelClub
+  kennelClubList(locale: String): [KennelClub!]!
+  leg(id: ID, locale: String, slug: String): Leg
+  legs(locale: String): [Leg!]!
+  newZealandKennelClub(id: ID, locale: String, slug: String): NewZealandKennelClub
+  newZealandKennelClubs(locale: String): [NewZealandKennelClub!]!
+  pattern(id: ID, locale: String, slug: String): Pattern
+  patterns(locale: String): [Pattern!]!
+  role(id: ID, locale: String, slug: String): Role
+  roles(locale: String): [Role!]!
+  size(id: ID, locale: String, slug: String): Size
+  sizes(locale: String): [Size!]!
+  status(id: ID, locale: String, slug: String): Status
+  statuses(locale: String): [Status!]!
+  tail(id: ID, locale: String, slug: String): Tail
+  tails(locale: String): [Tail!]!
+  theKennelClub(id: ID, locale: String, slug: String): TheKennelClub
+  theKennelClubs(locale: String): [TheKennelClub!]!
+  unitedKennelClub(id: ID, locale: String, slug: String): UnitedKennelClub
+  unitedKennelClubs(locale: String): [UnitedKennelClub!]!
+}
+
+type Role implements Localized {
+  breedIds(
+    """
+    Also count the breeds filed under every row below this one, such as a continent's countries.
+    """
+    includeDescendants: Boolean = false
+  ): [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+
+  """
+  Katakana reading of nameJa, to sort Japanese names by: 牧羊犬 reads ボクヨウケン.
+  """
+  kana: String
+  name: String
+  nameEn: String
+  nameJa: String
+  parentId: ID
+  slug: String
+}
+
+type Size implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Status implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type Tail implements Localized {
+  breedIds: [Int!]!
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type TailConnection {
+  edges: [TailEdge!]!
+  totalCount: Int!
+}
+
+type TailEdge {
+  cursor: String!
+  node: Tail!
+}
+
+type TheKennelClub implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}
+
+type UnitedKennelClub implements Localized {
+  breeds(locale: String): BreedConnection!
+  description: String
+  descriptionEn: String
+  descriptionJa: String
+  id: ID!
+  name: String
+  nameEn: String
+  nameJa: String
+  slug: String
+}"
+`;

@@ -1,0 +1,35 @@
+name = "iiinu-api"
+main = "src/index.ts"
+# Keep this at or below the newest date the workerd under
+# @cloudflare/vitest-plugin supports, so the tests run at the production
+# date. graphql-yoga >= 5.24 needs FinalizationRegistry (enable_weak_ref, 2025-05-05).
+compatibility_date = "2026-12-08"
+compatibility_flags = ["nodejs_compat"]
+# Emit source maps with the bundle (scripts/deploy.ts uploads them to Sentry) and keep
+# them on Cloudflare for stack traces in Workers logs.
+upload_source_maps = true
+
+# Public endpoint. Wrangler turns workers.dev off unless it is named, so keep it
+# on as a fallback address; preview URLs stay off.
+routes = [{ pattern = "api.iiinu.io", custom_domain = true }]
+workers_dev = true
+preview_urls = false
+
+# Workers Logs keeps what the Worker writes to the console (the app logs only failures),
+# not a line for every request, so the volume stays within the included allowance.
+[observability]
+enabled = true
+
+[observability.logs]
+invocation_logs = false
+
+[vars]
+# Local-dev default only. Deploys set CACHE_VERSION from the committed SQL and
+# schema (worker/scripts/deploy.ts), so this value is never used in production.
+CACHE_VERSION = "1"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "iiinu-api"
+database_id = "6aa84fac-82a8-44c7-a896-07a5e0cd4acc"
+migrations_dir = "migrations"

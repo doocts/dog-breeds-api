@@ -1,0 +1,91 @@
+export default {
+  nameJa: "スピノーネ・イタリアーノ",
+  nameEn: "Spinone Italiano",
+  kana: "スピノーネ・イタリアーノ",
+  slug: "spinone-italiano",
+  minHeight: 58,
+  maxHeight: 70,
+  minWeight: 28,
+  maxWeight: 37,
+  sizeSlug: "large",
+  descriptionJa:
+    "スピノーネ・イタリアーノはイタリア原産の古い狩猟犬種です。粗く厚いワイヤー状の被毛が特徴で、どんな地形でも活躍する万能型。穏やかで愛情深く、家族に寄り添う優しい性格が魅力です。耐久力があり、冷たい水や藪の中でも果敢に働く姿は頼もしい存在。社交的で忍耐強く、子どもや他の動物とも上手く暮らせます。適度な運動と一貫したしつけで、素晴らしいコンパニオンとなります。",
+  descriptionEn:
+    "The Spinone Italiano is an ancient Italian hunting dog breed known for its rough, thick wiry coat. Versatile in all terrains, it excels as a pointer, tracker, and retriever. Sociable, docile, and patient with a gentle temperament, it forms strong bonds with family. Enduring and brave in cold water or thick brush, it makes a loyal companion. With regular exercise and consistent training, it thrives as a wonderful family pet.",
+  historyJa:
+    "スピノーネ・イタリアーノの血統は少なくともルネサンス期まで遡り、1470年頃のアンドレア・マンテーニャのフレスコ画にも似た犬が描かれています。イタリアのピエモンテ州を起源とし、17世紀の文献では優れた猟犬として称賛されていました。第二次世界大戦中にはパルチザンによって物資の運搬や索敵に使われ、その結果個体数が激減。1949年に犬種団体が設立され、1950年頃から本格的な再興が始まりました。その後、白い被毛を取り入れるためにポルスレーヌの血が加えられ、1955年にFCIの公認を受け、その古い血統が守られています。",
+  historyEn:
+    "The Spinone Italiano's lineage dates to at least the Renaissance, with a similar dog depicted in a fresco by Andrea Mantegna around 1470. Originating in Italy's Piedmont region, it was praised as an exceptional griffon-type hunter by writers in the 17th century. The breed was used by partisans during WWII to track enemies and carry supplies, which severely reduced its numbers. A dedicated revival effort began around 1950, with the Famiglia dello Spinone forming in 1949 to reconstitute the breed. It was officially recognized by the FCI in 1955, ensuring the survival of its ancient lineage.",
+  featuresJa:
+    "スピノーネ・イタリアーノは頑丈で筋肉質な体躯を持ち、体高58-70cm、体重28-37kgの大型犬です。粗く硬い平たい被毛は白単色、茶やオレンジの斑点入り、またはロアンが特徴。表情豊かな大きな目と長い垂れ耳、素朴なひげが印象的です。頭部は長く、鼻は大きく、強靭な骨格でどんな地形もこなします。泳ぎが得意で、持久力に優れた体型は狩猟に最適。全体的にスクエアに近いシルエットが安定感を与えます。",
+  featuresEn:
+    "The Spinone Italiano has a sturdy, muscular build with heights of 58-70 cm and weights of 28-37 kg. Its rough, thick, flat wiry coat comes in solid white, white with brown or orange markings, or roan. Expressive eyes, long drooping ears, and a rustic beard define its appearance. Long head, large nose, and powerful bone structure suit all terrains. Excellent swimmer with great endurance, its near-square outline provides stability.",
+  traitsJa:
+    "スピノーネ・イタリアーノは穏やかで忍耐強い性格です。家族に非常に忠実で愛情深く、社交的な一面が魅力。子どもや他のペットとも良好な関係を築きますが、防衛本能と警戒心が強く、見知らぬ人にはすぐには心を開かない面もあります。賢く訓練熱心ですが、時に頑固な一面も。狩猟本能が強く、持久力に富みます。一貫したリーダーシップでしつけると、従順で落ち着いた家庭犬として最適な存在となります。",
+  traitsEn:
+    "The Spinone Italiano is calm, patient, and sociable. Extremely loyal and affectionate with its family, it bonds deeply and is generally good with children and other pets. While friendly with those it knows, it can be wary of strangers and possesses a protective instinct. Intelligent and eager to please but sometimes stubborn, its strong hunting instincts and endurance shine through. With consistent leadership, it becomes an obedient and expressive, making an ideal and calm family companion.",
+  healthJa:
+    "スピノーネ・イタリアーノは一般的に丈夫ですが、股関節形成不全や肘関節形成不全に注意が必要です。目の問題では白内障や進行性網膜萎縮、神経障害では小脳萎縮症や特発性てんかんが報告されています。また、被毛や垂れ耳の構造から、皮膚炎や外耳炎にもかかりやすいです。2024年の英国の研究によると、平均寿命は11.9年。責任あるブリーダーは遺伝子検査を行い、定期的な健康診断と適切な管理で長く元気に暮らせます。",
+  healthEn:
+    "The Spinone Italiano is generally robust but prone to hip and elbow dysplasia. Eye issues like cataracts and progressive retinal atrophy can occur. Neurological conditions such as cerebellar abiotrophy and idiopathic epilepsy have also been identified in the breed. Due to its coat and ears, it can be susceptible to skin conditions and otitis externa. A 2024 UK study found a median lifespan of 11.9 years. Responsible breeders screen for genetic issues, and regular vet checks promote a long, healthy life.",
+  notesJa:
+    "スピノーネ・イタリアーノはイタリア語で棘を意味し、粗い被毛が藪を抜けるのに適しています。どんな地形でも働く万能性でヨーロッパのフィールドドッグとして名高い。耐水性が高く、冷たい水にも躊躇なく入ります。家族向けに穏やかですが、狩猟時には集中力を発揮。アメリカではSpinone Club of Americaが活動し、オリンピックイベントも開催。愛らしい表情と忠実さが人気です。",
+  notesEn:
+    "Spinone means 'thorn' in Italian, suiting its wiry coat for brush. Renowned as a versatile Continental field dog for all terrains. Highly water-resistant, entering cold water readily. Calm family dog but focused hunter. In America, the Spinone Club of America hosts events like the Olympics. Its endearing expression and loyalty endear it to owners.",
+  countrySlug: "italy",
+  originJa: "イタリア北部、ピエモンテ州を中心とした地域。",
+  originEn: "Northern Italy, centered around the Piedmont region.",
+  roleSlug: "pointer",
+  coatSlug: "wire",
+  earSlugs: ["drop"],
+  tailSlugs: ["dock"],
+  bodySlug: "square",
+  headSlug: "dolichocephalic",
+  legSlug: "moderate",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-1-continental-pointing-dogs",
+  fciNumber: "165",
+  fciProvisional: null,
+  americanKennelClubSlug: "sporting-group",
+  australianNationalKennelCouncilSlug: "group-3-gundogs",
+  canadianKennelClubSlug: "sporting-dogs",
+  theKennelClubSlug: "gundog",
+  newZealandKennelClubSlug: "gundogs",
+  unitedKennelClubSlug: "gun-dog",
+  isHumanReviewed: true,
+  updatedAt: "2026-12-19",
+  colorSlugs: [
+    "white",
+    "brown",
+    "fawn",
+    "other",
+    "white-and-orange",
+    "brown-and-white",
+    "brown-roan",
+    "orange-roan",
+  ],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["solid", "roan", "ticked"],
+  japanKennelClubSlug: "group-7-pointing-dogs",
+  lifeExpectancy: 12,
+  aliases: [
+    { nameJa: "イタリアン・スピノーネ", nameEn: "Italian Spinone" },
+    { nameEn: "Italian Wire-haired Pointer" },
+    { nameEn: "Italian Coarse-haired Pointer" },
+    { nameEn: "Italian Griffon" },
+    { nameJa: "スピノーネ" },
+    { nameEn: "Spinone" },
+    { nameJa: "イタリアン・コースヘアード・ポインター" },
+    { nameJa: "イタリアン・グリフォン" },
+  ],
+  diseaseSlugs: [
+    "hip-dysplasia",
+    "elbow-dysplasia",
+    "keratoconjunctivitis-sicca",
+    "cerebellar-abiotrophy",
+    "epilepsy",
+    "dermatitis",
+    "otitis-externa",
+  ],
+};

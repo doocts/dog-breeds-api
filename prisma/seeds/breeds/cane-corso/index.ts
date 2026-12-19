@@ -1,0 +1,87 @@
+export default {
+  nameJa: "イタリアン・コルソ・ドッグ",
+  nameEn: "Cane Corso",
+  kana: "イタリアン・コルソ・ドッグ",
+  slug: "cane-corso",
+  minHeight: 58,
+  maxHeight: 70,
+  minWeight: 40,
+  maxWeight: 50,
+  sizeSlug: "large",
+  descriptionJa:
+    "イタリアン・コルソ・ドッグは、イタリア原産のマスティフ系大型犬です。筋肉質で堂々とした体躯を持ち、護衛犬やコンパニオンとしてだけでなく、家畜の保護、大型動物の狩猟、牧牛犬としても活躍してきた長い歴史を有します。知能が高く忠実で、家族への献身的な愛情を示します。強い保護本能から、適切なしつけと社会化が欠かせません。短い被毛は手入れが容易で、活発な運動を好みます。経験豊富な飼い主に適した、威厳ある犬種です。",
+  descriptionEn:
+    "The Cane Corso is an Italian mastiff-type large dog with a muscular and imposing build. It has a long history as a guard dog, companion, and protector of livestock, and was also used for hunting large game and herding cattle. Known for high intelligence and loyalty to family, its strong protective instincts require proper training and socialization. The short coat is easy to maintain, and it thrives on active exercise. It is an ideal and dignified companion for experienced owners.",
+  historyJa:
+    "イタリアン・コルソ・ドッグは古代ローマの戦犬に起源を持ち、イタリア半島で狩猟、牧畜、財産警護に用いられ、特に南部のプーリア地方で保存されてきました。1960年代の社会変化に伴い希少化しましたが、1980年頃から残存個体による復活が始まり、1983年には犬種協会が設立されました。1994年にイタリアのケネルクラブで公認され、FCIには1996年に暫定登録、2007年に正式登録されました。2010年にはアメリカン・ケネルクラブでも公認され、現在は家庭犬や警護犬として世界的に人気です。",
+  historyEn:
+    "The Cane Corso originates from ancient Roman war dogs and was once found throughout the Italian peninsula. It was used for hunting, herding, and guarding property, with its lineage particularly preserved in Puglia. After the collapse of the share-cropping system in the 1960s, the breed became rare. A revival effort began around 1980 with surviving animals, and the Società Amatori Cane Corso was formed in 1983. It was recognized by the Italian Kennel Club in 1994, provisionally by the FCI in 1996 (full acceptance in 2007), and by the American Kennel Club in 2010. Today, it is popular worldwide as a family and guard dog.",
+  featuresJa:
+    "筋肉質で強靭ながらも優雅さを失わない体躯が特徴のイタリアン・コルソ・ドッグ。ナポリタン・マスティフとは近縁です。オスは体高62～70cm、体重45～50kg、メスは60～64cm、体重40～45kg程度。頭は大きく、頭頂部は平らで、目は卵型です。光沢のある短い被毛はアンダーコートを持ち、色はブラック、グレー、フォーンなど多様で、ブリンドル柄も見られます。広い胸郭と強靭な背中が威厳を際立たせ、力強さと洗練された美しさを兼ね備えています。",
+  featuresEn:
+    "The Cane Corso features a muscular, robust build that is powerful yet elegant, and is closely related to the Neapolitan Mastiff. Males stand 62-70 cm and weigh 45-50 kg; females are slightly smaller at 60-64 cm and 40-45 kg. The head is large with a flat cranium and oval eyes. Its short, dense, and lustrous coat comes in black, grey, fawn, and dark wheaten, sometimes with brindle patterns. Its broad chest and strong back convey majesty, combining power and refinement in its athletic movement.",
+  traitsJa:
+    "イタリアン・コルソ・ドッグは知能が高く訓練性に優れ、家族に対して穏やかで愛情深い性格です。保護本能が強く、静かに警戒を続けます。使役犬試験では、無害な見知らぬ人には平静を保ち、銃声に動じず、飼い主を攻撃者から守る防御的な姿勢が求められます。頑固な一面もありますが、一貫した指導で信頼を築けます。子供には優しく、家庭内では落ち着いています。社会化によりバランスの取れたパートナーとなり、経験ある飼い主に最適です。",
+  traitsEn:
+    "The Cane Corso is highly intelligent and trainable, gentle and affectionate with family. It possesses strong protective instincts and maintains a quiet vigilance. To pass working trials, it must show tranquility with harmless strangers, indifference to gunfire, and be defensively aggressive to protect its owner. While it can be stubborn, it builds deep trust with consistent guidance. It is typically kind to children and calm indoors. Wary of strangers, a well-socialized Cane Corso becomes a balanced companion best suited for experienced owners.",
+  healthJa:
+    "イタリアン・コルソ・ドッグは大型犬特有の股関節や肘関節の形成不全にかかりやすいです。その他、膝蓋骨脱臼、網膜異形成、胃捻転（鼓腸症）、甲状腺機能低下症、てんかん、また眼瞼内反・外反症やチェリーアイといった眼科疾患にも注意が必要です。2017年の研究では平均寿命は9.3年とされ、毛色によって異なり、ブラックブリンドルの個体が最も長寿（10.3年）でした。定期的な健康診断、体重管理、適度な運動が健康維持の鍵です。",
+  healthEn:
+    "Cane Corsos are prone to hip and elbow dysplasia. They also have an above-average susceptibility to patellar luxation, retinal dysplasia, bloat, hypothyroidism, epilepsy, and eye conditions like entropion, ectropion, and 'cherry eye'. A 2017 study found an average life span of 9.3 years, which varied by coat color, with black brindle dogs living the longest (10.3 years). Regular vet checks, weight control, and proper exercise are key. Choose puppies with health clearances from reputable breeders for the best chance at a long, healthy life.",
+  notesJa:
+    "イタリアン・コルソ・ドッグの被毛は短く手入れが簡単です。週1回のブラッシングで十分。運動量が多く、毎日1～2時間の散歩や遊びが必要です。強靭な体格ゆえ広いスペースが理想。食欲旺盛のため肥満防止に配慮を。断耳・断尾は伝統的に行われてきましたが、現在は規制される地域も増えています。家族の一員として深い絆を築ける犬種です。",
+  notesEn:
+    "Cane Corso's short coat requires minimal grooming, weekly brushing suffices. Needs 1-2 hours daily exercise like walks or play. Large build requires ample space. Vigorous appetite demands obesity prevention. Ear and tail docking traditional but increasingly regulated. Forms deep bonds as family member.",
+  countrySlug: "italy",
+  originJa: "イタリア南部のプーリア地方を中心とした地域。",
+  originEn: "Puglia region in southern Italy.",
+  roleSlug: "mastiff",
+  coatSlug: "short",
+  earSlugs: ["drop", "crapped"],
+  tailSlugs: ["dock", "straight"],
+  bodySlug: "rectangular",
+  headSlug: "brachycephalic",
+  legSlug: "moderate",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-2-molossian-type",
+  fciNumber: "343",
+  fciProvisional: null,
+  americanKennelClubSlug: "working-group",
+  australianNationalKennelCouncilSlug: "group-6-utility",
+  canadianKennelClubSlug: "miscellaneous-and-other-breeds",
+  theKennelClubSlug: null,
+  newZealandKennelClubSlug: "utility",
+  unitedKennelClubSlug: "guardian-dog",
+  isHumanReviewed: true,
+  updatedAt: "2026-12-20",
+  colorSlugs: ["black", "silver", "fawn", "red", "dark-wheaten"],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["solid", "brindle", "mask"],
+  japanKennelClubSlug: "group-2-pinscher-and-schnauzer-molossoid-swiss-mountain-dogs",
+  lifeExpectancy: 9.3,
+  aliases: [
+    { nameJa: "カネ・コルソ", nameEn: "Cane Corso" },
+    { nameJa: "イタリアン・マスティフ", nameEn: "Italian Mastiff" },
+    { nameJa: "カネ・コルソ・イタリアーノ", nameEn: "Cane Corso Italiano" },
+    { nameEn: "Italian Corso dog" },
+    { nameJa: "ブランキエロ・シチリアーノ", nameEn: "Branchiero Siciliano" },
+    { nameJa: "マチェッライオ・ハーディング・ドッグ", nameEn: "Macellaio Herding Dog" },
+    { nameJa: "ブッチリスク", nameEn: "Bucciriscu" },
+    { nameJa: "カラブリアン・カネ・コルソ", nameEn: "Calabrian Cane Corso" },
+    { nameJa: "カネ・ディ・プレサ", nameEn: "Cane di Presa" },
+  ],
+  diseaseSlugs: [
+    "hip-dysplasia",
+    "elbow-dysplasia",
+    "patellar-luxation",
+    "retinal-dysplasia",
+    "demodicosis",
+    "ectropion",
+    "entropion",
+    "gastric-dilatation-volvulus",
+    "hypothyroidism",
+    "epilepsy",
+    "cherry-eye",
+  ],
+};

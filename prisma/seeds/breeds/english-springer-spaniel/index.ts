@@ -1,0 +1,95 @@
+export default {
+  nameJa: "イングリッシュ・スプリンガー・スパニエル",
+  nameEn: "English Springer Spaniel",
+  kana: "イングリッシュ・スプリンガー・スパニエル",
+  slug: "english-springer-spaniel",
+  minHeight: 46,
+  maxHeight: 56,
+  minWeight: 16,
+  maxWeight: 25,
+  sizeSlug: "medium",
+  descriptionJa:
+    "イングリッシュ・スプリンガー・スパニエルはイギリス原産の鳥猟犬です。エネルギッシュで賢く、家族に優しい性格が魅力。この犬種の大きな特徴として、ドッグショー向けと実猟向けの系統が大きく分かれており、外見が異なるタイプが存在します。狩猟犬としての優秀な能力を持ちながら、家庭犬としても愛されています。活発な運動を好み、毎日の散歩や遊びが欠かせません。美しい被毛を保つための定期的なブラッシングも大切です。忠実で訓練しやすいため、アクティブな生活を共にするパートナーにぴったり。歴史あるスパニエル種として、今日も多くの愛好家に支持されています。",
+  descriptionEn:
+    "The English Springer Spaniel is a bird-hunting dog originating from England. Known for its energetic, intelligent, and family-friendly nature, it excels as both a hunting dog and a companion. A key feature of the breed is the significant divergence between show-bred and field-bred (working) lines, which can appear as two different types of dog but are registered as one. It thrives on active exercise like daily walks and play. Regular brushing maintains its beautiful coat. Loyal and highly trainable, it makes an ideal partner for active lifestyles. As a historic Spaniel breed, it remains popular among enthusiasts today.",
+  historyJa:
+    "イングリッシュ・スプリンガー・スパニエルは古くからイギリスの狩猟文化に根ざしています。16世紀の文献にもスパニエルは登場しますが、19世紀には同じ腹から生まれた犬を大きさで分け、小型の犬は「コッカー」、大型の犬は鳥を追い立てる（スプリングさせる）「スプリンガー」として区別していました。現在の犬種は19世紀のノーフォーク及びシュロップシャー・スパニエルを祖先とします。フィールドトライアルで注目を集め、1902年に正式に犬種として認定されました。猟犬としての実績を積み重ねつつ、家庭犬としての魅力も開花。探知犬や捜索救助の分野でも活躍する多才さを持ち、今日もガンドッグの代表格として親しまれています。",
+  historyEn:
+    "The English Springer Spaniel has deep roots in England's hunting traditions. Early mentions of spaniels date to the 16th century, but by 1801, land spaniels were being split into two types: the smaller 'Cocking Spaniel' and the larger 'Springing Spaniel', which often came from the same litter. The larger dogs were used to 'spring' or flush game birds. The modern breed descends from the Norfolk and Shropshire strains of the 19th century. It gained prominence in field trials and was officially recognized by The Kennel Club in 1902. While excelling as a hunting dog, it also became cherished as a family pet, with its versatility extending to detection work and search-and-rescue.",
+  featuresJa:
+    "中型犬で、筋肉質でバランスの取れた体躯を持ち、長い垂れ耳と明るい表情が特徴です。系統による違いも顕著で、ショータイプは骨太で被毛や耳がより長く、フィールドタイプはよりワイヤー質で被毛が短めです。ダブルコートの被毛は波状で、ブラック＆ホワイト、レバー＆ホワイトなどの美しい配色。耳や脚、尾の飾り毛が豊かで優雅な印象を与えます。活発な動きと耐久力に優れ、フィールドでの俊敏さが光ります。賢い目元と柔らかな口吻が愛らしい外見を際立たせています。",
+  featuresEn:
+    "A medium-sized dog with a muscular, balanced build. Distinctive long drop ears and a cheerful expression define its look. There are notable differences between types: show-bred dogs are heavier-boned with longer fur and more pendulous ears, while field-bred dogs are wirier with shorter, coarser coats. The double coat is wavy in colors like black & white or liver & white, with feathering on ears, legs, and tail. Agile and enduring in the field, its intelligent eyes and soft muzzle enhance its appealing appearance.",
+  traitsJa:
+    "明るく人懐っこい性格で、家族や子どもに優しく接します。遊び好きで忠実、訓練への意欲も高いです。エネルギッシュなので1日1〜2時間の運動が欠かせませんが、突発的に興奮することもあるため、初心者には不向きな側面もあります。狩猟本能が強いため、小動物には注意が必要です。早期の社会化としつけで、穏やかな家庭犬に育ちます。賢く感受性が豊かで、飼い主の感情を敏感に察知します。留守番が長い環境より、一緒に過ごす時間を大切にできる家庭向きです。",
+  traitsEn:
+    "Cheerful and affectionate, the English Springer Spaniel is gentle with family and children. Playful, loyal, and eager to learn, it requires 1-2 hours of daily exercise. However, its high energy and occasional excitability can be challenging for novice owners. Strong hunting instincts necessitate caution around small animals. Early socialization and consistent training yield a wonderful family dog. Intelligent and sensitive to owners' emotions, it thrives in homes offering companionship rather than long absences.",
+  healthJa:
+    "股関節形成不全や外耳炎、進行性網膜萎縮症などの眼疾患に注意が必要です。また、重症化しやすい慢性肝炎の好発犬種でもあります。原発性脂漏症やマラセチア皮膚炎といった皮膚疾患のリスクも指摘されています。垂れ耳のため湿気が溜まりやすく、定期的な耳掃除を心がけましょう。遺伝性疾患のスクリーニングが推奨されます。肥満防止のための適度な運動とバランスの良い食事で健康を維持し、異常を感じたら早期に獣医に相談を。適切なケアで長く元気に付き合えます。",
+  healthEn:
+    "Prone to hip dysplasia, ear infections (otitis externa), and eye conditions like progressive retinal atrophy. The breed also has a predisposition to chronic hepatitis, which can be severe. Several skin conditions are noted, including primary seborrhoea and Malassezia dermatitis. Droopy ears trap moisture, so regular cleaning is essential. Genetic screening is recommended. Maintain health with exercise and a balanced diet to prevent obesity. Consult a vet promptly for any issues. Proper care ensures a long, healthy life.",
+  notesJa:
+    "スパニエルらしいバネのある動きと優れた嗅覚が特徴。家庭とフィールドの両方で活躍します。毛の手入れをこまめに行い、抜け毛対策も。陽気で社交的なのでドッグスポーツにも適性。歴史ある猟犬として、現代でもその血統の誇り高さが感じられます。",
+  notesEn:
+    "Spaniel-like springy action and excellent scenting ability. Excels in home and field. Regular grooming manages shedding. Outgoing nature suits dog sports. Historic hunting lineage shines through today.",
+  countrySlug: "united-kingdom",
+  originJa: "イングランド",
+  originEn: "England",
+  roleSlug: "spaniel",
+  coatSlug: "double",
+  earSlugs: ["drop"],
+  tailSlugs: ["dock", "brush"],
+  bodySlug: "rectangular",
+  headSlug: "mesocephalic",
+  legSlug: "moderate",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-2-flushing-dogs",
+  fciNumber: "125",
+  fciProvisional: null,
+  americanKennelClubSlug: "sporting-group",
+  australianNationalKennelCouncilSlug: "group-3-gundogs",
+  canadianKennelClubSlug: "sporting-dogs",
+  theKennelClubSlug: "gundog",
+  newZealandKennelClubSlug: "gundogs",
+  unitedKennelClubSlug: "gun-dog",
+  japanKennelClubSlug: "group-8-retrievers-flushing-dogs-water-dogs",
+  lifeExpectancy: 13.5,
+  aliases: [
+    {
+      nameJa: "スプリンガー・スパニエル",
+      nameEn: "Springer Spaniel",
+    },
+    { nameEn: "Norfolk Spaniel" },
+    { nameEn: "Shropshire Spaniel" },
+    { nameJa: "スプリンガー", nameEn: "Springer" },
+    { nameJa: "スプリンギング・スパニエル", nameEn: "Springing Spaniel" },
+    { nameJa: "ウッド・スパニエル", nameEn: "Wood Spaniel" },
+  ],
+  diseaseSlugs: [
+    "hip-dysplasia",
+    "otitis-externa",
+    "progressive-retinal-atrophy",
+    "chronic-hepatitis",
+    "cancer",
+    "seborrhea",
+    "malassezia-dermatitis",
+    "acral-mutilation-syndrome",
+  ],
+  colorSlugs: [
+    "black",
+    "brown",
+    "white",
+    "tan",
+    "black-and-white",
+    "liver-and-white",
+    "blue-roan",
+    "liver-roan",
+    "black-white-and-tan",
+    "liver-white-and-tan",
+  ],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["bicolor", "tricolor", "ticked"],
+  isHumanReviewed: true,
+  updatedAt: "2026-12-20",
+};

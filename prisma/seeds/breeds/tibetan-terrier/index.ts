@@ -1,0 +1,100 @@
+export default {
+  nameJa: "チベタン・テリア",
+  nameEn: "Tibetan Terrier",
+  kana: "チベタン・テリア",
+  slug: "tibetan-terrier",
+  minHeight: 35,
+  maxHeight: 41,
+  minWeight: 8,
+  maxWeight: 13.5,
+  sizeSlug: "medium",
+  descriptionJa:
+    "チベタン・テリアはチベット原産の中型犬です。名前はテリアですが実際にはテリアグループに属さず、僧院で守護犬や伴侶犬として大切にされてきました。豊かな長毛と雪鞋のような足が特徴で、家族に忠実で感受性豊かな性格です。適度な運動と毎日のブラッシングで健康を保てます。活発ながらも穏やかで、室内飼いにも適した優しいパートナー。寺院の幸運の象徴として古くから愛されてきた歴史を持ちます。",
+  descriptionEn:
+    "The Tibetan Terrier is a medium-sized dog breed originating from Tibet. Despite its name, it is not a terrier but was kept in monasteries as a watchdog and companion. It features a profuse long coat and snowshoe-like feet, with a loyal and sensitive temperament. Regular exercise and daily grooming maintain its health. Energetic yet gentle, it suits indoor living as a devoted family member with a history as a symbol of good luck in temples.",
+  historyJa:
+    "チベタン・テリアは2000年以上前からチベットの僧院で神聖な幸運の象徴として、また遊牧民の牧羊犬として飼育されてきた犬種です。1922年にイギリス人医師のアグネス・グレイグ氏がチベットで子犬を贈られたことを機にヨーロッパへ紹介されました。その後、中国政府の政策により絶滅の危機に瀕しましたが、寺院や遊牧民が密かに保護したことや国外に輸出されていた個体のおかげで血統が守られました。アメリカへは1956年に導入され、現在は世界中で愛されています。",
+  historyEn:
+    "The Tibetan Terrier has been bred in Tibetan monasteries for over 2,000 years, serving as mascots, watchdogs, and companions. They were also used by nomads for herding and retrieving items on mountainsides. The breed was introduced to the West in 1922 when Dr. Agnes Greig, a British doctor, was gifted a puppy named 'Bunti' in Tibet. She began a breeding program in England, and the breed was later brought to the US in 1956 by Dr. Henry and Mrs. Alice Murphy. Despite facing extinction threats in its homeland, the breed survived thanks to dedicated breeders and its export abroad.",
+  featuresJa:
+    "体高35～41cm、体重8～13.5kgの中型犬で、がっしりとしたスクエアな体型は、ミニチュア版のビアデッド・コリーを思わせます。豊かで長いダブルコートは直毛またはウェーブがかっています。顔は毛で覆われていますが、長いまつげが大きく黒い瞳を保護し、視力は非常に良好です。最大の特徴は、指の間に毛が生えた広くて平らな足で、故郷の山岳地帯で天然のスノーシューとして機能します。飾り毛の豊富な尾は、背中の上でカールしています。",
+  featuresEn:
+    "A medium-sized dog with a square, sturdy build, the Tibetan Terrier weighs 8 to 13.5 kg and often resembles a miniaturized Bearded Collie. It features a long, profuse double coat that can be straight or wavy. A fall of hair covers the face, but long eyelashes protect the large, dark eyes, and the breed has excellent eyesight. One of its most unique features is its broad, flat feet with hair between the toes, which act as natural snowshoes in its native mountainous terrain. The tail is well-feathered and curls over the back.",
+  traitsJa:
+    "忠実で愛情深く、家族に献身的です。感受性が豊かで賢く、適度に活発。見知らぬ人には警戒しますが攻撃性はなく、徐々に親しみます。子供に優しく、他の犬とも上手くやれます。適度な運動を好み、吠え声が大きい傾向。頑固な面もありますが、訓練で良好な関係を築けます。孤独を嫌い、一緒に過ごす時間を大切にします。",
+  traitsEn:
+    "Loyal and affectionate, devoted to family. Sensitive, intelligent, and moderately energetic. Wary of strangers but not aggressive, warming up gradually. Gentle with children and compatible with other dogs. Likes regular exercise, tends to bark deeply. Can be stubborn but trainable. Dislikes solitude, thrives on companionship.",
+  healthJa:
+    "全体的に健康な犬種ですが、特定の遺伝性疾患に注意が必要です。進行性網膜萎縮症（PRA）や白内障といった眼疾患のほか、神経疾患である犬セロイドリポフスチン症（NCL）が知られており、これにはDNA検査が利用可能です。股関節形成不全や膝蓋骨脱臼も懸念されます。豊かな長毛は、皮膚トラブルを防ぐために毎日のブラッシングが欠かせません。2024年の英国での調査によると、平均寿命は約13.8年です。定期的な健康診断が長く健康な生活を支えます。",
+  healthEn:
+    "Generally a healthy breed, but can be prone to certain genetic conditions. These include eye problems like progressive retinal atrophy (PRA), cataracts, and canine neuronal ceroid lipofuscinosis (NCL), a neurological disease for which a DNA test is available. Hip dysplasia and patellar luxation are also concerns. The long coat requires daily brushing to prevent matting and skin issues. A 2024 UK study found the average lifespan to be around 13.8 years. Regular health screenings are recommended to ensure a long, healthy life.",
+  notesJa:
+    "名前に「テリア」とありますが、テリア種ではなく、ユーティリティまたはノン・スポーティング・グループに分類されます。別名ツァン・アプソ、ドキ・アプソとも呼ばれます。シーズー、ラサ・アプソ、チベタン・スパニエルなど、他の犬種の発展にも貢献したとされています。雪上歩行に適した足が特徴的。活発ですが十分な運動があればアパートでの生活にも適応可能で、抜け毛が少ないためアレルギーを持つ人にも選ばれることがあります。",
+  notesEn:
+    "Despite its name, the Tibetan Terrier is not a true terrier and belongs to the non-sporting or utility group. It is also known as the Tsang Apso or Dokhi Apso. The breed contributed to the development of others, including the Shih Tzu, Lhasa Apso, and Tibetan Spaniel. Its snowshoe-like feet are a key adaptation. While energetic, it can adapt to apartment living with sufficient exercise. Its low-shedding coat makes it a popular choice for some allergy sufferers.",
+  countrySlug: "china",
+  originJa: "チベット",
+  originEn: "Tibet",
+  roleSlug: "other",
+  coatSlug: "long",
+  earSlugs: ["drop"],
+  tailSlugs: ["curl", "brush"],
+  bodySlug: "square",
+  headSlug: "mesocephalic",
+  legSlug: "moderate",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-5-tibetan-breeds",
+  fciNumber: "209",
+  fciProvisional: null,
+  americanKennelClubSlug: "non-sporting-group",
+  australianNationalKennelCouncilSlug: "group-7-non-sporting",
+  canadianKennelClubSlug: "non-sporting-dogs",
+  theKennelClubSlug: "utility",
+  newZealandKennelClubSlug: "non-sporting",
+  unitedKennelClubSlug: "companion-dog",
+  japanKennelClubSlug: "group-9-companion-and-toy-dogs",
+  lifeExpectancy: 13.8,
+  aliases: [
+    {
+      nameJa: "ツァン・アプソ",
+      nameEn: "Tsang Apso",
+    },
+    {
+      nameJa: "ドキ・アプソ",
+      nameEn: "Dokhi Apso",
+    },
+    { nameJa: "ブテール・テリア", nameEn: "Bhuteer Terrier" },
+    { nameJa: "ティベターンセ・テリア", nameEn: "Tibetaanse Terrier" },
+    { nameJa: "ブータン・テリア", nameEn: "Bhutan Terrier" },
+    { nameJa: "ダージリン・テリア", nameEn: "Darjeeling Terrier" },
+  ],
+  diseaseSlugs: [
+    "progressive-retinal-atrophy",
+    "patellar-luxation",
+    "distichiasis",
+    "neuronal-ceroid-lipofuscinosis",
+    "cataracts",
+    "glaucoma",
+    "diabetes-mellitus",
+    "vestibular-disease",
+    "hip-dysplasia",
+  ],
+  isHumanReviewed: true,
+  updatedAt: "2026-12-20",
+  colorSlugs: [
+    "black",
+    "white",
+    "gold",
+    "brown",
+    "cream",
+    "fawn",
+    "red",
+    "silver",
+    "tan",
+    "other",
+    "blue",
+  ],
+  eyeSlugs: ["brown"],
+  patternSlugs: ["solid", "bicolor", "tricolor", "brindle", "tan", "other", "sable", "piebald"],
+};

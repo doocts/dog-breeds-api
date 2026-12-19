@@ -1,0 +1,80 @@
+export default {
+  nameJa: "バセンジー",
+  nameEn: "Basenji",
+  kana: "バセンジー",
+  slug: "basenji",
+  minHeight: 41,
+  maxHeight: 43,
+  minWeight: 9,
+  maxWeight: 11,
+  sizeSlug: "small",
+  descriptionJa:
+    "バセンジーは中央アフリカ原産の小型狩猟犬です。吠えずに独特のヨーデルを発し、猫のように自己清潔を保つ性質が魅力。コンパクトな体躯に知性と優雅さを備え、活発で好奇心旺盛です。濡れることを嫌い、周囲を観察するために後ろ足で立つ姿がしばしば見られます。運動能力が高く、登ることも得意です。定期的な運動と一貫したしつけが欠かせません。家族には忠実ですが独立心が強く、他の動物への狩猟本能に注意が必要です。",
+  descriptionEn:
+    "The Basenji is a small hunting dog from Central Africa. Known for its barkless yodel and cat-like self-grooming, it combines intelligence and elegance in a compact frame. Energetic and curious, it dislikes wet weather and can often be seen standing on its hind legs to survey its surroundings. This athletic breed is also a capable climber. It requires regular exercise and consistent training, remaining loyal to family but independent, with strong hunting instincts toward small animals.",
+  historyJa:
+    "バセンジーは、4500年以上前のエジプトの壁画にも似た姿が描かれている古代犬種で、中央アフリカのコンゴ地域で狩猟に用いられてきました。視覚と嗅覚を併用する能力を持っていました。19世紀にヨーロッパの探検家により再発見され、イギリスへ輸入が試みられましたが、1923年にはジステンパーで全滅するなど初期は失敗に終わります。1930年代にようやく基礎犬が確立され、1943年にはAKCに公認されました。遺伝的多様性を維持するため、1990年や2009年以降にアフリカからの新たな犬の血統登録が認められています。",
+  historyEn:
+    "The Basenji is an ancient breed, with depictions resembling it found in Egyptian murals from over 4,500 years ago. Originating in Central Africa's Congo region, it was used for hunting with both sight and scent. Rediscovered by European explorers in the 19th century, early attempts to import the breed to England failed due to disease, including a notable loss of six dogs to distemper in 1923. Foundation stock was finally established in England and the US in the 1930s, and the breed was officially recognized by the AKC in 1943. To maintain genetic diversity, the AKC stud book was reopened to new African imports in 1990 and again from 2009 to 2013.",
+  featuresJa:
+    "コンパクトで筋肉質なスクエア体型の犬種で、体高約41～46cm、体重9～11kg。短く光沢のある被毛は栗色の赤、黒、三色、ブリンドルなどで、足、胸、尾の先には必ず白が入ります。額のしわ、アーモンド形の目、優雅な首、そして立ち耳が特徴的です。固く巻いた尾は高い位置にあります。しなやかで長い脚は、速く疲れ知らずの伸びやかな歩様を可能にし、体は柔軟で優れた跳躍力を持っています。",
+  featuresEn:
+    "The Basenji has a compact, square, and muscular build, with a height of 41-46cm and weight of 9-11kg. Its short, glossy coat comes in chestnut red, black, tricolor, or brindle, always with white on the feet, chest, and tail tip. Key features include a wrinkled forehead, almond-shaped eyes, a gracefully carried neck, and erect ears. Its tightly curled tail is set high. Slender, long legs enable a swift, tireless, swinging stride, and its body is flexible, giving it excellent jumping ability.",
+  traitsJa:
+    "独立心が強く好奇心旺盛で、家族には愛情深いですが、見知らぬ人には距離を置くことがあります。特定の一人の人間と特に強い絆を築く傾向があります。賢い一方で、人間の命令に従う訓練は苦手とされますが、自分の目的を達成するための問題解決能力に長けています。猫のようにきれい好きで、雨など濡れることを嫌います。好奇心が強いときにはミーアキャットのように後ろ足で立つことも。狩猟本能が強いため、小動物との同居には注意が必要です。",
+  traitsEn:
+    "Independent, curious, and intelligent, the Basenji is affectionate with its family but can be reserved with strangers. It forms a particularly strong emotional bond with a single person. While clever, it is known for being challenging to train for commands, excelling instead at solving problems for its own benefit. With cat-like cleanliness, it dislikes wet weather and often grooms itself. This breed is an adept climber and may stand on its hind legs like a meerkat when curious. Its strong prey drive requires caution around small pets.",
+  healthJa:
+    "遺伝的に腎機能に影響するファンコニ症候群や、失明につながる進行性網膜萎縮症（PRA）が見られます。溶血性貧血にも注意が必要です。また、腸が弱く下痢を起こしやすい傾向があります。アフリカ原産のため寒さに弱く、冬の散歩では服を着せるなどの配慮が推奨されます。遺伝子検査や定期的な健康診断、特に眼や腎臓のチェックが、健康を維持するために重要です。",
+  healthEn:
+    "The breed is prone to several genetic conditions, including Fanconi syndrome, which affects kidney function, and progressive retinal atrophy (PRA), which can lead to blindness. Hemolytic anemia is also a concern. Due to a sensitive digestive system, they can be prone to diarrhea. Basenjis are also sensitive to cold weather and may require a coat in winter. Genetic testing and regular health screenings, particularly for eyes and kidneys, are essential for responsible breeding and ownership.",
+  notesJa:
+    "「吠えない犬」として有名で、興奮した際にはヨーデルのような独特の声を出します。オオカミやディンゴのように、雌は通常年に一度しか発情しないという原始的な特徴を保持しています。最高時速56kmに達するほどの俊足で、犬特有の体臭がほとんどないことでも知られています。その高い運動能力からアジリティなどのドッグスポーツにも向いており、活動的な家庭で生き生きと暮らします。",
+  notesEn:
+    "Famous as the 'barkless dog,' the Basenji produces a unique yodel-like sound when excited. A key primitive trait is that females typically only come into estrus once per year, similar to wild canids like the dingo. They are remarkably fast, capable of running up to 35 mph (56 km/h), and are also noted for lacking a typical 'dog smell.' Their athleticism makes them well-suited for activities like agility, and they thrive in an active home.",
+  countrySlug: "central-africa",
+  originJa: "中央アフリカ、コンゴ共和国を中心とした地域。",
+  originEn: "Central Africa, primarily the Republic of the Congo region.",
+  roleSlug: "hunt",
+  coatSlug: "short",
+  earSlugs: ["prick"],
+  tailSlugs: ["curl"],
+  bodySlug: "square",
+  headSlug: "dolichocephalic",
+  legSlug: "long",
+  breedTypeSlug: "purebred",
+  statusSlug: "existent",
+  federationCynologiqueInternationaleSlug: "section-6-primitive-type",
+  fciNumber: "043",
+  fciProvisional: null,
+  americanKennelClubSlug: "hound-group",
+  australianNationalKennelCouncilSlug: "group-4-hounds",
+  canadianKennelClubSlug: "hounds",
+  theKennelClubSlug: "hound",
+  newZealandKennelClubSlug: "hounds",
+  unitedKennelClubSlug: "sighthound-and-pariah",
+  japanKennelClubSlug: "group-5-spitz-and-primitive-types",
+  lifeExpectancy: 14,
+  aliases: [
+    { nameJa: "バセンジ", nameEn: "African Barkless Dog" },
+    { nameEn: "Congo Dog" },
+    { nameEn: "mbwa shenzi" },
+    { nameEn: "mbwa wa mwitu" },
+    { nameEn: "ango angari" },
+    { nameJa: "コンゴ・ドッグ" },
+    { nameJa: "ベルジャン・コンゴ・ドッグ", nameEn: "Belgian Congo Dog" },
+    { nameJa: "コンゴ・ブッシュ・ドッグ", nameEn: "Congo Bush Dog" },
+    { nameJa: "コンゴ・ハンティング・テリア", nameEn: "Congo Hunting Terrier" },
+    { nameJa: "アフリカン・ブッシュ・ドッグ", nameEn: "African Bush Dog" },
+    { nameJa: "アフリカン・バークレス・ドッグ" },
+    { nameJa: "バークレス・ドッグ", nameEn: "Barkless Dog" },
+    { nameJa: "ムブワ・ワ・ムウィトゥ" },
+    { nameJa: "ムブワ・ムクブワ", nameEn: "M'bwa M'kubwa" },
+  ],
+  diseaseSlugs: ["fanconi-syndrome", "progressive-retinal-atrophy", "anemia", "distemper"],
+  colorSlugs: ["black", "red", "tan", "white"],
+  eyeSlugs: ["other"],
+  patternSlugs: ["tricolor", "brindle"],
+  isHumanReviewed: true,
+  updatedAt: "2026-12-20",
+};

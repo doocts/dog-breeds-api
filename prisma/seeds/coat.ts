@@ -1,0 +1,112 @@
+import { seedMaster } from "./seed-master";
+
+export const coats = [
+  {
+    nameEn: "Unknown",
+    nameJa: "不明",
+    kana: "フメイ",
+    slug: "unknown",
+    descriptionJa: null,
+    descriptionEn: null,
+  },
+  {
+    nameEn: "Curly Coat",
+    nameJa: "カーリーコート",
+    kana: "カーリーコート",
+    slug: "curly",
+    descriptionJa: "カーリーやウェービーな被毛を持つ犬。定期的なグルーミングが必要な場合がある。",
+    descriptionEn: "Dogs with curly or wavy hair. Can require regular grooming.",
+  },
+  {
+    nameEn: "Double Coat",
+    nameJa: "ダブルコート",
+    kana: "ダブルコート",
+    slug: "double",
+    descriptionJa: "密な下毛と長い外毛を持つ犬。季節によっては大量に抜け毛が出ることがある。",
+    descriptionEn: "Dogs with a dense undercoat and longer outer coat. Can be seasonal shedders.",
+  },
+  {
+    nameEn: "Hairless",
+    nameJa: "ヘアレス",
+    kana: "ヘアレス",
+    slug: "hairless",
+    descriptionJa: "ほとんど毛がない犬。アレルギーを持つ人に理想的な犬種が多い。",
+    descriptionEn: "Dogs with virtually no hair or fur. Can be ideal for allergy sufferers.",
+  },
+  {
+    nameEn: "Long Coat",
+    nameJa: "ロングコート",
+    kana: "ロングコート",
+    slug: "long",
+    descriptionJa: "長く、しばしば流れるような被毛を持つ犬。定期的なグルーミングが必要。",
+    descriptionEn: '"Dogs with lengthy',
+  },
+  {
+    nameEn: "Medium Coat",
+    nameJa: "ミディアムコート",
+    kana: "ミディアムコート",
+    slug: "medium",
+    descriptionJa: "中程度の長さの被毛を持つ犬。グルーミングの必要性はさまざま。",
+    descriptionEn: "Dogs with moderate-length fur. Grooming needs can vary.",
+  },
+  {
+    nameEn: "Short Coat",
+    nameJa: "ショートコート",
+    kana: "ショートコート",
+    slug: "short",
+    descriptionJa: "短く、スリークな被毛を持つ犬。一般的に手入れが少なくて済む。",
+    descriptionEn: '"Dogs with short',
+  },
+  {
+    nameEn: "Silky Coat",
+    nameJa: "シルキーコート",
+    kana: "シルキーコート",
+    slug: "silky",
+    descriptionJa: "滑らかで光沢のある被毛を持つ犬。定期的なグルーミングが必要な場合がある。",
+    descriptionEn: '"Dogs with smooth',
+  },
+  {
+    nameEn: "Smooth Coat",
+    nameJa: "スムースコート",
+    kana: "スムースコート",
+    slug: "smooth",
+    descriptionJa: "短く、皮膚に密着した毛を持つ犬。手入れが少なくて済む。",
+    descriptionEn: '"Dogs with short',
+  },
+  {
+    nameEn: "Wire Coat (Rough Coat)",
+    nameJa: "ワイヤーコート（ラフコート）",
+    kana: "ワイヤーコート",
+    slug: "wire",
+    descriptionJa: "硬く、ざらついた被毛を持つ犬。独特な見た目を提供。",
+    descriptionEn: '"Dogs with hard',
+  },
+  {
+    nameEn: "Other",
+    nameJa: "その他",
+    kana: "ソノタ",
+    slug: "other",
+    descriptionJa: null,
+    descriptionEn: null,
+  },
+  {
+    nameEn: "Corded",
+    nameJa: "コーデッド",
+    kana: "コーデッド",
+    slug: "corded",
+    descriptionJa: null,
+    descriptionEn: null,
+  },
+  {
+    nameEn: "Wavy",
+    nameJa: "ウェーブ",
+    kana: "ウェーブ",
+    slug: "wavy",
+    descriptionJa: null,
+    descriptionEn: null,
+  },
+];
+
+const seedCoats = () => seedMaster("coats", "coat", coats);
+
+export default seedCoats;
