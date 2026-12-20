@@ -137,8 +137,9 @@ describe("breed seed files", async () => {
     expect([...KNOWN_ALIAS_OVERLAPS].filter((k) => !seen.has(k))).toEqual([]);
   });
 
-  it("set breedTypeSlug", () => {
-    for (const { dir, data } of breeds) expect(data.breedTypeSlug ?? null, dir).not.toBe(null);
+  it("set breedTypeSlug, except for legendary dogs, which are no kind of breed", () => {
+    for (const { dir, data } of breeds)
+      expect((data.breedTypeSlug ?? null) === null, dir).toBe(data.statusSlug === "legendary");
   });
 
   it("set updatedAt", () => {
@@ -149,10 +150,7 @@ describe("breed seed files", async () => {
     const unknown = (v: unknown) => v == null || v === "unknown";
     for (const { dir, data } of breeds) {
       const nameOnly =
-        data.breedTypeSlug !== "legendary" &&
-        data.statusSlug === "unidentified" &&
-        unknown(data.countrySlug) &&
-        unknown(data.roleSlug);
+        data.statusSlug === "unidentified" && unknown(data.countrySlug) && unknown(data.roleSlug);
       if (nameOnly) expect(data.breedTypeSlug, dir).toBe("unknown");
     }
   });

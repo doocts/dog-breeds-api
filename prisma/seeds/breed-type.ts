@@ -33,13 +33,6 @@ export const breedTypes = [
     descriptionJa:
       "既存の2犬種を意図的に掛け合わせたミックスで、正式な犬種としては認められていません。",
   },
-  {
-    slug: "legendary",
-    nameEn: "Legendary",
-    nameJa: "空想",
-    descriptionEn: "A dog known from myth, folklore or legend rather than as a real breed.",
-    descriptionJa: "実在の犬種ではなく、神話や民間伝承、伝説の中で語られてきた犬です。",
-  },
 ];
 
 const seedBreedTypes = () => seedMaster("breed types", "breedType", breedTypes);

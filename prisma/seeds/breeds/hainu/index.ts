@@ -44,8 +44,8 @@ export default {
   bodySlug: "other",
   headSlug: "mesocephalic",
   legSlug: "moderate",
-  breedTypeSlug: "legendary",
-  statusSlug: "unidentified",
+  breedTypeSlug: null,
+  statusSlug: "legendary",
   countrySlug: "japan",
   colorSlugs: ["other"],
   eyeSlugs: ["other"],
@@ -61,5 +61,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-20",
 };

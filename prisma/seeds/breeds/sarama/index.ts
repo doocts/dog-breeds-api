@@ -52,8 +52,8 @@ export default {
   bodySlug: "unknown",
   headSlug: "unknown",
   legSlug: "long",
-  breedTypeSlug: "legendary",
-  statusSlug: "unidentified",
+  breedTypeSlug: null,
+  statusSlug: "legendary",
   countrySlug: "india",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
@@ -69,5 +69,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-20",
 };

@@ -58,7 +58,7 @@ export default {
   bodySlug: null,
   headSlug: null,
   legSlug: null,
-  breedTypeSlug: 'unknown', // Required. Pick a value from the breedTypeSlug table below.
+  breedTypeSlug: 'unknown', // Required, except for legendary dogs. Pick a value from the breedTypeSlug table below.
   statusSlug: null,
   countrySlug: null,
 
@@ -99,7 +99,7 @@ The placeholders `［日本語の犬種名］` and `［かな表記］` stand fo
 | 10 | `lifeExpectancy` | number \| null | Stored as `Int?` (years). |
 | 11–24 | `descriptionJa` … `originEn` | string \| null | Long-text pairs. |
 | 25 | `diseaseSlugs` | string[] | `slug` values from [`../disease.ts`](../disease.ts). |
-| 26–34 | `sizeSlug` … `countrySlug` | string \| null | Must match a master `slug` exactly (`breedTypeSlug` is required; countries are in the country table). |
+| 26–34 | `sizeSlug` … `countrySlug` | string \| null | Must match a master `slug` exactly (`breedTypeSlug` is required except for legendary dogs; countries are in the country table). |
 | 35–39 | `colorSlugs` / `earSlugs` / `eyeSlugs` / `patternSlugs` / `tailSlugs` | string[] | `slug` values from the multi-value tables below. |
 | 40–42 | `federationCynologiqueInternationaleSlug`, `fciNumber`, `fciProvisional` | string \| null | The `Slug` connects to the FCI master; `fciNumber` / `fciProvisional` are scalar columns on `Breed`. |
 | 43–49 | `americanKennelClubSlug` … `japanKennelClubSlug` | string \| null | Connects to each kennel club master by `slug`. |
@@ -270,7 +270,7 @@ Roles form a hierarchy; the parent `slug` corresponds to the master's `parentId`
 
 ### `breedTypeSlug` — [`../breed-type.ts`](../breed-type.ts)
 
-Required for every breed.
+Required for every breed except legendary dogs (`statusSlug: "legendary"`), which are no kind of breed and keep `null`.
 
 | `slug` | nameEn | When to use |
 |---|---|---|
@@ -278,18 +278,18 @@ Required for every breed.
 | `purebred` | Purebred | Has a breed standard or is a historically fixed breed (including extinct breeds) |
 | `landrace` | Landrace | A regional or indigenous dog without a closed stud book |
 | `designer-cross` | Designer Cross | A deliberate cross of two existing breeds; not a recognized breed |
-| `legendary` | Legendary | A dog from myth, folklore or legend (for example Cerberus) |
 
 ### `statusSlug` — [`../status.ts`](../status.ts)
 
-| `slug` | nameEn |
-|---|---|
-| `unknown` | Unknown |
-| `extinct` | Extinct |
-| `existent` | Existent |
-| `endangered` | Endangered |
-| `rare` | Rare |
-| `unidentified` | Unidentified |
+| `slug` | nameEn | When to use |
+|---|---|---|
+| `unknown` | Unknown | |
+| `extinct` | Extinct | |
+| `existent` | Existent | |
+| `endangered` | Endangered | |
+| `rare` | Rare | |
+| `unidentified` | Unidentified | Recorded as a real dog, but nothing confirms that it exists or existed |
+| `legendary` | Legendary | A dog from myth, folklore or legend (for example Cerberus). Leave `breedTypeSlug` as `null` |
 
 ### `countrySlug` — country of origin
 

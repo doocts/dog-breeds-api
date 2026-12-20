@@ -48,8 +48,8 @@ export default {
   bodySlug: "other",
   headSlug: "unknown",
   legSlug: "long",
-  breedTypeSlug: "legendary",
-  statusSlug: "unidentified",
+  breedTypeSlug: null,
+  statusSlug: "legendary",
   countrySlug: "greece",
   colorSlugs: ["black"],
   eyeSlugs: ["unknown"],
@@ -65,5 +65,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-20",
 };
