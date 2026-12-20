@@ -1,8 +1,8 @@
 name: CI
 
 on:
+  # No paths filter: main requires this check, and a pull request that skips it could never merge.
   pull_request:
-    paths-ignore: ["**/*.md", "docs/**"]
   # On main these checks run inside the Deploy workflow.
   workflow_call:
 
