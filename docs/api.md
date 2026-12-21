@@ -1,6 +1,6 @@
-# Iiinu GraphQL API reference
+# Iiinu Dog Breeds API reference
 
-The Iiinu GraphQL API serves data on more than 1,000 dog breeds in English and Japanese.
+The Iiinu Dog Breeds API serves data on more than 1,000 dog breeds in English and Japanese.
 
 ---
 

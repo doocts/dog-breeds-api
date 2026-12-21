@@ -1,4 +1,4 @@
-# Contributing to Iiinu GraphQL API
+# Contributing to Iiinu Dog Breeds API
 
 This page covers the local setup, the pull request workflow and the code standards.
 
