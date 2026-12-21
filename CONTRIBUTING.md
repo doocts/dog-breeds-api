@@ -7,8 +7,8 @@ This page covers the local setup, the pull request workflow and the code standar
 ## Getting started
 
 ```bash
-git clone https://github.com/doocts/dog-breeds-api.git
-cd dog-breeds-api
+git clone https://github.com/doocts/iiinu-dog-breeds-api.git
+cd iiinu-dog-breeds-api
 pnpm install
 cp .env.example .env
 pnpm prisma:generate

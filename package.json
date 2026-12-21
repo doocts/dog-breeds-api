@@ -1,11 +1,11 @@
 {
-  "name": "dog-breeds-api",
+  "name": "iiinu-dog-breeds-api",
   "version": "1.0.0",
   "description": "Public GraphQL API for dog breed data in English and Japanese",
   "author": "Moro <moro@doocts.com>",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/doocts/dog-breeds-api.git"
+    "url": "git+https://github.com/doocts/iiinu-dog-breeds-api.git"
   },
   "private": true,
   "license": "MIT",
