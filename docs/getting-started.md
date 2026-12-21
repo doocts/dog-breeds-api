@@ -21,8 +21,8 @@ Node.js 25 and later don't include corepack. Install pnpm with `npm install --gl
 ## Install
 
 ```bash
-git clone https://github.com/doocts/dog-breeds-api.git
-cd dog-breeds-api
+git clone https://github.com/doocts/iiinu-dog-breeds-api.git
+cd iiinu-dog-breeds-api
 pnpm install
 ```
 

@@ -6,10 +6,10 @@
 
 <div align="center">
 
-[![Deploy](https://github.com/doocts/dog-breeds-api/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/doocts/dog-breeds-api/actions/workflows/deploy.yml)
-[![Stars](https://img.shields.io/github/stars/doocts/dog-breeds-api?style=flat-square)](https://github.com/doocts/dog-breeds-api/stargazers)
-[![Fork](https://img.shields.io/github/forks/doocts/dog-breeds-api?style=flat-square)](https://github.com/doocts/dog-breeds-api/fork)
-[![Issues](https://img.shields.io/github/issues/doocts/dog-breeds-api?style=flat-square)](https://github.com/doocts/dog-breeds-api/issues/new)
+[![Deploy](https://github.com/doocts/iiinu-dog-breeds-api/actions/workflows/deploy.yml/badge.svg?branch=main)](https://github.com/doocts/iiinu-dog-breeds-api/actions/workflows/deploy.yml)
+[![Stars](https://img.shields.io/github/stars/doocts/iiinu-dog-breeds-api?style=flat-square)](https://github.com/doocts/iiinu-dog-breeds-api/stargazers)
+[![Fork](https://img.shields.io/github/forks/doocts/iiinu-dog-breeds-api?style=flat-square)](https://github.com/doocts/iiinu-dog-breeds-api/fork)
+[![Issues](https://img.shields.io/github/issues/doocts/iiinu-dog-breeds-api?style=flat-square)](https://github.com/doocts/iiinu-dog-breeds-api/issues/new)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](./LICENSE)
 [![Contributor Covenant](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg?style=flat-square)](./CODE_OF_CONDUCT.md)
 
@@ -33,8 +33,8 @@ The endpoint is `https://api.iiinu.io/graphql`. Open it in a browser for an inte
 ## Quick start
 
 ```bash
-git clone https://github.com/doocts/dog-breeds-api.git
-cd dog-breeds-api
+git clone https://github.com/doocts/iiinu-dog-breeds-api.git
+cd iiinu-dog-breeds-api
 pnpm install
 cp .env.example .env
 pnpm prisma:generate

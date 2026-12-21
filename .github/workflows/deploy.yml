@@ -22,7 +22,7 @@ jobs:
   deploy:
     needs: ci
     # Forks have no production to release to.
-    if: github.repository == 'doocts/dog-breeds-api'
+    if: github.repository == 'doocts/iiinu-dog-breeds-api'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     environment: production
