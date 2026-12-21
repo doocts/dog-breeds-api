@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Guidance for coding agents (and people) contributing to the Iiinu GraphQL API. [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/](docs/) are the full references; this file is the short version.
+Guidance for coding agents (and people) contributing to the Iiinu Dog Breeds API. [CONTRIBUTING.md](CONTRIBUTING.md) and [docs/](docs/) are the full references; this file is the short version.
 
 ## The project
 

@@ -1,6 +1,6 @@
 # worker/
 
-Cloudflare Workers source for the Iiinu GraphQL API.
+Cloudflare Workers source for the Iiinu Dog Breeds API.
 
 To run the Worker with a local D1 database, see [Run the Worker locally](../docs/getting-started.md#run-the-worker-locally).
 

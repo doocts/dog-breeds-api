@@ -1,6 +1,6 @@
-![Iiinu API](./docs/logo.png)
+![Iiinu Dog Breeds API](./docs/logo.png)
 
-<h1 align="center">Iiinu GraphQL API</h1>
+<h1 align="center">Iiinu Dog Breeds API</h1>
 
 <p align="center"><em>A public GraphQL API for dog breed data in English and Japanese.</em></p>
 
@@ -17,20 +17,56 @@
 
 ## Overview
 
-The Iiinu GraphQL API serves structured data on more than 1,000 dog breeds in English and Japanese. [iiinu.io](https://iiinu.io) is a demo site built on it.
+The Iiinu Dog Breeds API serves structured data on more than 1,000 dog breeds, with every text in both English and Japanese.
 
-The endpoint is `https://api.iiinu.io/graphql`. Open it in a browser for an interactive playground.
+[iiinu.io](https://iiinu.io), a dog breed encyclopedia in Japanese and English, reads its breed data from this API alone, so anything you can see there you can also query here.
 
-## Stack
+## Use the API
 
-| Layer | Technology |
-|---|---|
-| Runtime | [Hono](https://hono.dev/) on Node.js (local) and Cloudflare Workers (production) |
-| GraphQL | [GraphQL Yoga](https://the-guild.dev/graphql/yoga-server) + [@graphql-tools/schema](https://the-guild.dev/graphql/tools) |
-| ORM | [Prisma](https://www.prisma.io/) |
-| Database | SQLite (local) and [Cloudflare D1](https://developers.cloudflare.com/d1/) (production) |
+The endpoint is `https://api.iiinu.io/graphql`.
 
-## Quick start
+- **No sign-up, no API key.** Send a query and get data back.
+- **Call it from any browser.** CORS allows every origin.
+- **No rate limit.** Cloudflare serves and caches the responses.
+
+Open the endpoint in a browser for a playground where you can browse the schema and run queries. From the command line:
+
+```bash
+curl https://api.iiinu.io/graphql \
+  -H 'content-type: application/json' \
+  -d '{"query":"{ breed(slug: \"shiba-inu\", locale: \"en\") { name country { name } } }"}'
+```
+
+### Example query
+
+```graphql
+query {
+  breed(slug: "shiba-inu", locale: "en") {
+    name
+    nameJa
+    description
+    country { name }
+    colors { edges { node { name } } }
+    isHumanReviewed
+  }
+}
+```
+
+For every type, query and limit, see the [API reference](./docs/api.md).
+
+## The data
+
+Each breed has its names, description, history, features, temperament and health notes in English and Japanese, along with:
+
+- Height, weight and life expectancy
+- Attributes to filter by, such as size, country of origin, role, coat colour and pattern, and the shape of the ears, tail and head
+- Diseases the breed is prone to
+- Its group in eight kennel clubs, including the FCI, the AKC, The Kennel Club and the Japan Kennel Club
+- Pictures
+
+Part of the data was written with the help of AI. A person has checked the breeds whose `isHumanReviewed` is `true`; treat the rest with care. If you find a mistake, please [open an issue](https://github.com/doocts/iiinu-dog-breeds-api/issues/new) or send a pull request: the data lives in [`prisma/seeds/`](./prisma/seeds/).
+
+## Run it locally
 
 ```bash
 git clone https://github.com/doocts/iiinu-dog-breeds-api.git
@@ -45,31 +81,7 @@ pnpm start:dev
 
 Then open the playground at `http://localhost:3000/graphql`. For the full setup, see [docs/getting-started.md](./docs/getting-started.md).
 
-## Example query
-
-```graphql
-query {
-  breeds(locale: "en", filter: "Shiba") {
-    name
-    description
-    country { name }
-    colors { edges { node { name } } }
-  }
-}
-```
-
-For every type and query, see the [API reference](./docs/api.md).
-
-## Documentation
-
-| Document | Description |
-|---|---|
-| [Getting started](./docs/getting-started.md) | Run the API and the Worker on your machine |
-| [Database](./docs/database.md) | Reset and seed the local database |
-| [API reference](./docs/api.md) | GraphQL types, queries and examples |
-| [Contributing](./CONTRIBUTING.md) | Workflow, checks and code standards |
-
-## Commands
+### Commands
 
 ```bash
 pnpm start:dev          # Start the local server and restart it on changes
@@ -83,6 +95,24 @@ pnpm test               # Vitest (Node)
 pnpm test:worker        # Vitest in workerd with a local D1
 ```
 
+## Stack
+
+| Layer | Technology |
+|---|---|
+| Runtime | [Hono](https://hono.dev/) on Node.js (local) and Cloudflare Workers (production) |
+| GraphQL | [GraphQL Yoga](https://the-guild.dev/graphql/yoga-server) + [@graphql-tools/schema](https://the-guild.dev/graphql/tools) |
+| ORM | [Prisma](https://www.prisma.io/) |
+| Database | SQLite (local) and [Cloudflare D1](https://developers.cloudflare.com/d1/) (production) |
+
+## Documentation
+
+| Document | Description |
+|---|---|
+| [API reference](./docs/api.md) | GraphQL types, queries and examples |
+| [Getting started](./docs/getting-started.md) | Run the API and the Worker on your machine |
+| [Database](./docs/database.md) | Reset and seed the local database |
+| [Contributing](./CONTRIBUTING.md) | Workflow, checks and code standards |
+
 ## License
 
-[MIT](./LICENSE)
+[MIT](./LICENSE). The license covers the source code and everything else in this repository, including the breed data and the pictures.
