@@ -34,7 +34,7 @@ export default {
   bodySlug: null,
   headSlug: null,
   legSlug: null,
-  breedTypeSlug: "unknown", // Required. Pick one from the breedTypeSlug table in ../README.md.
+  breedTypeSlug: "unknown", // Required, except for legendary dogs. Pick one from the breedTypeSlug table in ../README.md.
   statusSlug: null,
   countrySlug: null,
 

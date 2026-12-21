@@ -49,8 +49,8 @@ export default {
   bodySlug: "barrel",
   headSlug: "dolichocephalic",
   legSlug: "long",
-  breedTypeSlug: "legendary",
-  statusSlug: "unidentified",
+  breedTypeSlug: null,
+  statusSlug: "legendary",
   countrySlug: "norway",
   colorSlugs: ["black", "silver", "white", "red", "brown"],
   eyeSlugs: ["brown", "other"],
@@ -66,5 +66,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-20",
 };

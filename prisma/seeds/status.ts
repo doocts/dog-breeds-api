@@ -43,6 +43,13 @@ export const statuses = [
     descriptionJa: null,
     descriptionEn: null,
   },
+  {
+    nameEn: "Legendary",
+    nameJa: "空想",
+    slug: "legendary",
+    descriptionJa: "実在の犬種ではなく、神話や民間伝承、伝説の中で語られてきた犬です。",
+    descriptionEn: "A dog known from myth, folklore or legend rather than as a real breed.",
+  },
 ];
 
 const seedStatuses = () => seedMaster("statuses", "status", statuses);

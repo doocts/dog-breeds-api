@@ -224,8 +224,8 @@ A breed may not have every text yet. Then the `En` and `Ja` fields return `null`
 | `body` | `Body` | Body type |
 | `head` | `Head` | Head shape |
 | `leg` | `Leg` | Leg type |
-| `status` | `Status` | Breed recognition status |
-| `breedType` | `BreedType` | Purebred, landrace, designer cross, or legendary |
+| `status` | `Status` | Whether the breed exists today: existent, rare, endangered, extinct, unidentified, or legendary for dogs of myth and folklore |
+| `breedType` | `BreedType` | Purebred, landrace or designer cross. `null` for legendary dogs |
 
 #### Many-to-many relations
 
@@ -504,9 +504,9 @@ Fetch `breedsDiscoveryIndex` once when the page loads, and keep `breeds` and the
 | `head(id, slug, locale)` | `Head` | Single head shape by ID or slug |
 | `legs(locale)` | `[Leg!]!` | All leg types |
 | `leg(id, slug, locale)` | `Leg` | Single leg type by ID or slug |
-| `statuses(locale)` | `[Status!]!` | All status values |
+| `statuses(locale)` | `[Status!]!` | All status values (`unknown`, `extinct`, `existent`, `endangered`, `rare`, `unidentified`, `legendary`) |
 | `status(id, slug, locale)` | `Status` | Single status by ID or slug |
-| `breedTypes(locale)` | `[BreedType!]!` | All breed types (`unknown`, `purebred`, `landrace`, `designer-cross`, `legendary`) |
+| `breedTypes(locale)` | `[BreedType!]!` | All breed types (`unknown`, `purebred`, `landrace`, `designer-cross`) |
 | `breedType(id, slug, locale)` | `BreedType` | Single breed type by ID or slug |
 | `americanKennelClubs(locale)` | `[AmericanKennelClub!]!` | All AKC groups |
 | `americanKennelClub(id, slug, locale)` | `AmericanKennelClub` | Single AKC group by ID or slug |

@@ -53,8 +53,8 @@ export default {
   bodySlug: "rectangular",
   headSlug: "dolichocephalic",
   legSlug: "long",
-  breedTypeSlug: "legendary",
-  statusSlug: "unidentified",
+  breedTypeSlug: null,
+  statusSlug: "legendary",
   countrySlug: "north-europe",
   colorSlugs: ["black"],
   eyeSlugs: ["other"],
@@ -70,5 +70,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-20",
 };
