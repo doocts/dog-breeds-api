@@ -7,7 +7,8 @@ export default {
   maxHeight: 39,
   minWeight: 9,
   maxWeight: 10,
-  sizeSlug: "medium",
+  sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ウェルシュ・テリアはウェールズ原産の小型犬種です。ワイヤー状の硬い被毛を持ち、黒とタン、またはグリズルとタンの色合いが特徴。長方形の頭部にひげと眉毛が印象的で、活発で遊び好きな性格が魅力です。知能が高く家族に忠実、警戒心も強い優れた番犬でもあります。十分な運動が必要で、アクティブな家庭にぴったり。定期的な毛の手入れが欠かせません。",
   descriptionEn:
@@ -68,5 +69,5 @@ export default {
   eyeSlugs: ["brown"],
   patternSlugs: ["tan", "saddle"],
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
 };

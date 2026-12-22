@@ -8,6 +8,7 @@ export default {
   minWeight: 4.5,
   maxWeight: 8.1,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ローシェンはドイツ語で「小さなライオン」を意味する、コンパクトで活発な愛玩犬種です。伝統的なライオンカットが特徴で、非脱毛性でアレルギー持ちの方にも適しています。愛情深く陽気な性格で、家族の一員として欠かせない存在となります。賢く訓練しやすく、適度な運動で満足する点も魅力。平均寿命は14〜16年と長く、健康的な生活を共に楽しめます。",
   descriptionEn:

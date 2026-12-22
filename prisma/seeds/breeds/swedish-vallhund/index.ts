@@ -7,11 +7,12 @@ export default {
   maxHeight: 35,
   minWeight: 11,
   maxWeight: 16,
-  sizeSlug: "small",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
-    "スウェーディッシュ・ヴァルフントは、スウェーデン原産の小型で頑丈な牧畜犬です。長い体躯に短い脚を持ち、狼のような外見が特徴的。バイキング時代から牛の牧畜に用いられてきた歴史を持ち、活発で賢く、家族に忠実な性格です。警戒心が強く優れた番犬としても活躍します。ダブルコートは灰色や赤系統の色合い。十分な運動と精神的な刺激を与えれば、愛情深い家庭犬となります。",
+    "スウェーディッシュ・ヴァルフントは、スウェーデン原産の中型で頑丈な牧畜犬です。長い体躯に短い脚を持ち、狼のような外見が特徴的。バイキング時代から牛の牧畜に用いられてきた歴史を持ち、活発で賢く、家族に忠実な性格です。警戒心が強く優れた番犬としても活躍します。ダブルコートは灰色や赤系統の色合い。十分な運動と精神的な刺激を与えれば、愛情深い家庭犬となります。",
   descriptionEn:
-    "The Swedish Vallhund is a small, sturdy herding dog from Sweden with a long body, short legs, and wolf-like appearance. Originating from the Viking era for cattle herding, it is energetic, intelligent, and loyal to family. Alert and confident, it makes an excellent watchdog. The double coat comes in gray or red shades. With ample exercise and mental stimulation, it becomes an affectionate family companion.",
+    "The Swedish Vallhund is a medium-sized, sturdy herding dog from Sweden with a long body, short legs, and wolf-like appearance. Originating from the Viking era for cattle herding, it is energetic, intelligent, and loyal to family. Alert and confident, it makes an excellent watchdog. The double coat comes in gray or red shades. With ample exercise and mental stimulation, it becomes an affectionate family companion.",
   historyJa:
     "スウェーディッシュ・ヴァルフントは、8世紀か9世紀にスウェーデンのヴァストゲートランド地方で誕生した古い犬種です。バイキングが牧牛や番犬として使役したとされ、ウェルシュ・コーギーやランカシャー・ヒーラーとの密接な関係が指摘されています。バイキングが英国にヴァルフントを持ち込んだという説と、逆にコーギーをスウェーデンに持ち帰ったという説があります。1940年代に絶滅の危機に瀕しましたが、ビョルン・フォン・ローゼンらの努力で復活。1943年にスウェーデン・ケネルクラブに公認され、現在は様々なドッグスポーツで活躍しています。",
   historyEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["silver", "red", "brown", "greyish-brown", "greyish-yellow", "reddish-brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "sable"],

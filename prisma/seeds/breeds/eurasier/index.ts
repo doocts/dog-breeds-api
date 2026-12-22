@@ -7,19 +7,20 @@ export default {
   maxHeight: 60,
   minWeight: 18,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
-    "ユーラシアはドイツ原産のスピッツ系中型犬です。厚いダブルコートが特徴で、穏やかで落ち着いた性格を持ち、家族に深い愛情を注ぎます。見知らぬ人には控えめながら、攻撃性はなく静かな警戒心を示します。家族との密接な接触を好み、ケネル飼いには不向きです。知能が高くポジティブな訓練に素直に応じ、子供や他の犬とも良好な関係を築きやすい優れたコンパニオン犬です。",
+    "ユーラシアはドイツ原産のスピッツ系大型犬です。厚いダブルコートが特徴で、穏やかで落ち着いた性格を持ち、家族に深い愛情を注ぎます。見知らぬ人には控えめながら、攻撃性はなく静かな警戒心を示します。家族との密接な接触を好み、ケネル飼いには不向きです。知能が高くポジティブな訓練に素直に応じ、子供や他の犬とも良好な関係を築きやすい優れたコンパニオン犬です。",
   descriptionEn:
-    "The Eurasier is a medium-sized Spitz-type dog from Germany with a thick double coat. It has a calm, well-balanced temperament, showing deep loyalty to family while being reserved with strangers. It thrives on close family contact and is not suited for kennels. Intelligent and responsive to positive training, it gets along well with children and other dogs, making an excellent companion.",
+    "The Eurasier is a large Spitz-type dog from Germany with a thick double coat. It has a calm, well-balanced temperament, showing deep loyalty to family while being reserved with strangers. It thrives on close family contact and is not suited for kennels. Intelligent and responsive to positive training, it gets along well with children and other dogs, making an excellent companion.",
   historyJa:
     "ユーラシアは1960年代にドイツでユリウス・ヴィプフェルによって作出されました。彼はチャウチャウとウルフシュピッツを交配し、後にサモエドを加えて、これらの犬種の最良の資質を組み合わせることを目指しました。当初は「ウルフ・チャウ」と呼ばれていましたが、後に「ユーラシア」と改名され、1973年にFCIによって公認されました。特筆すべきは、ノーベル賞受賞者のコンラート・ローレンツがこの犬種の熱心な愛好家であり、創始者の一人から子犬を譲り受け、その性格を「犬の中で最も素晴らしい」と評したことです。",
   historyEn:
     "The Eurasier was developed in 1960s Germany by Julius Wipfel, who crossed the Chow Chow and Wolfspitz, later adding the Samoyed. The goal was to combine the best qualities of these breeds. Initially called the 'Wolf-Chow,' the breed was renamed 'Eurasier' and recognized by the FCI in 1973. Notably, Nobel Laureate Konrad Lorenz was a great admirer of the breed, obtaining a puppy from one of the founders and considering her character to be the best he had ever known in a dog.",
   featuresJa:
-    "ユーラシアはバランスの取れた中型のスピッツタイプの犬です。オスは体高52-60cm、体重23-32kg、メスは体高48-56cm、体重18-26kg。厚いダブルコートは、密なアンダーコートと中長毛のガードヘアで構成されています。頭部はくさび形で、立ち耳と暗い色の目をしています。チャウチャウから受け継いだ顕著な特徴として、舌がピンク色、青黒色、または斑点模様であることが挙げられます。尾は背負い尾です。純白、白斑、レバー色以外のすべての毛色が許可されています。",
+    "ユーラシアはバランスの取れた大型のスピッツタイプの犬です。オスは体高52-60cm、体重23-32kg、メスは体高48-56cm、体重18-26kg。厚いダブルコートは、密なアンダーコートと中長毛のガードヘアで構成されています。頭部はくさび形で、立ち耳と暗い色の目をしています。チャウチャウから受け継いだ顕著な特徴として、舌がピンク色、青黒色、または斑点模様であることが挙げられます。尾は背負い尾です。純白、白斑、レバー色以外のすべての毛色が許可されています。",
   featuresEn:
-    "Eurasiers are balanced, medium-sized Spitz-type dogs. Males are 52-60 cm tall and weigh 23-32 kg; females are 48-56 cm and 18-26 kg. They have a thick double coat with a dense undercoat and medium-long guard hairs. The head is wedge-shaped with prick ears and dark eyes. A notable characteristic, inherited from the Chow Chow, is that the tongue may be pink, blue-black, or spotted. The tail is carried over the back. All coat colors are permitted except for pure white, white patches, or liver.",
+    "Eurasiers are balanced, large Spitz-type dogs. Males are 52-60 cm tall and weigh 23-32 kg; females are 48-56 cm and 18-26 kg. They have a thick double coat with a dense undercoat and medium-long guard hairs. The head is wedge-shaped with prick ears and dark eyes. A notable characteristic, inherited from the Chow Chow, is that the tongue may be pink, blue-black, or spotted. The tail is carried over the back. All coat colors are permitted except for pure white, white patches, or liver.",
   traitsJa:
     "ユーラシアは自信に満ち、穏やかで落ち着いた気質を持ち、家族と強い絆を築きます。注意深く警戒心がありますが、見知らぬ人には臆病さや攻撃性を見せることなく控えめです。この資質を育むには、家族との密接な触れ合いと、一貫性のある理解に基づいた訓練が不可欠です。厳しい言葉に非常に敏感で、ポジティブな強化が最も効果的です。ケネル環境には不向きですが、その優しく知的な性質は、優れたセラピードッグとしての素質も示しています。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "non-sporting",
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other", "fawn", "red", "wolf-grey", "black", "black-and-tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["other", "solid", "bicolor"],

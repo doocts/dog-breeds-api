@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 20,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ピカルディー・スパニエルはフランス原産の狩猟犬種です。穏やかで愛情深い性格を持ち、室内では落ち着き屋さん。一方、外では活発に動き回ります。波状の厚い被毛が特徴で、過酷な天候下でも活躍します。体高56～61cm、体重20～25kgの中大型犬。子供や家族に優しく、訓練性も高いです。毎日十分な運動を心がけ、健康管理を怠らないことが大切です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["brown", "black", "silver", "white", "tan"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["solid", "ticked", "spot"],

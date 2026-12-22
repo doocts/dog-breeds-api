@@ -7,17 +7,17 @@ export default {
   maxHeight: 48,
   minWeight: 7,
   maxWeight: 9,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
-    "ヘア・インディアン・ドッグは、カナダ北部原産の絶滅した犬種です。ヘア・インディアン族が狩猟に用いた中型犬で、コヨーテの速さと犬の従順さを併せ持っていました。細長い吻と立ち耳、ブッシュテールが特徴。19世紀に伝統狩猟の衰退と他犬種との交雑により姿を消しました。",
+    "ヘア・インディアン・ドッグは、カナダ北部原産の絶滅した犬種です。ヘア・インディアン族が狩猟に用いた小型犬で、コヨーテの速さと犬の従順さを併せ持っていました。細長い吻と立ち耳、ブッシュテールが特徴。19世紀に伝統狩猟の衰退と他犬種との交雑により姿を消しました。",
   descriptionEn:
-    "The Hare Indian Dog is an extinct breed from northern Canada. Used by the Hare Indians for hunting, this medium-sized dog combined coyote speed with dog-like docility. It featured a slender muzzle, erect ears, and bushy tail. It vanished in the 19th century due to declining traditional hunting and interbreeding with other dogs.",
+    "The Hare Indian Dog is an extinct breed from northern Canada. Used by the Hare Indians for hunting, this small dog combined coyote speed with dog-like docility. It featured a slender muzzle, erect ears, and bushy tail. It vanished in the 19th century due to declining traditional hunting and interbreeding with other dogs.",
   historyJa:
     "ヘア・インディアン・ドッグは、カナダ北西部のヘア・インディアン族（Slavey族）が育種した犬種です。グレートベア湖周辺からマッケンジー川域にかけて、ベア、山岳、ドッグリブ、クリ、スレーブ、チペワ族にも用いられました。コヨーテやコヨドッグの可能性が指摘され、追跡狩猟に特化。原住民の狩猟法衰退と他犬との交雑により19世紀に絶滅。交易所での毛皮運搬やそり犬としても活躍しました。",
   historyEn:
     "The Hare Indian Dog was bred by the Hare Indians (Slavey) in northwest Canada, around Great Bear Lake to Mackenzie River. Also used by Bear, Mountain, Dogrib, Cree, Slave, and Chippewa tribes. Possibly a coydog or domesticated coyote, specialized in coursing game. Extinct in the 19th century from declining aboriginal hunting and interbreeding. Also served as trap line and sled dogs at trading posts.",
   featuresJa:
-    "中型で細身の体躯を持ち、小さな頭部に細長い吻、幅広の立ち耳が特徴です。脚は細く長く、雪上での機動性に優れていました。尾は太くブッシュ状で、右腰にカール。厚い長毛の二重被毛は凍寒に耐え、白地にタンやフェーン、グレー・黒のマーキングが標準。広い毛深い足は深雪追跡に適していました。コヨーテに似た鋭敏さと犬の温厚さを併せ持つ姿。",
+    "小型で細身の体躯を持ち、小さな頭部に細長い吻、幅広の立ち耳が特徴です。脚は細く長く、雪上での機動性に優れていました。尾は太くブッシュ状で、右腰にカール。厚い長毛の二重被毛は凍寒に耐え、白地にタンやフェーン、グレー・黒のマーキングが標準。広い毛深い足は深雪追跡に適していました。コヨーテに似た鋭敏さと犬の温厚さを併せ持つ姿。",
   featuresEn:
     "Medium-sized with slender build, small head, narrow elongated muzzle, and broad erect ears. Legs slender and long for mobility on snow. Tail thick, bushy, curling over right hip. Thick long double coat for freezing temperatures, typically white with tan/fawn markings, grey/black around eyes. Wide hairy feet suited deep snow pursuit. Combined coyote sharpness with dog temperament.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "silver", "tan", "white"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid", "tan", "parti"],

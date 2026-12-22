@@ -7,7 +7,7 @@ export default {
   maxHeight: 75,
   minWeight: 35,
   maxWeight: 55,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "カラカハン・ドッグはブルガリア原産の古い護畜犬種です。遊牧民の羊飼いが家畜を守るために用いてきた犬で、勇敢さと忠誠心が特徴。家族や財産をしっかり守りますが、独立心が強くしっかりしたしつけが必要です。広い敷地で自然に働く姿が理想的です。",
   descriptionEn:
@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Karakachan Dog's history dates back to around 3000 BC. Developed by Thracian nomadic shepherds, the Karakachans, in the Balkans to guard livestock from wolves and bears. During Bulgaria's 1940s communist era, collectivization nearly caused extinction, but preservation efforts revived it. Officially recognized as a Bulgarian native breed in 2005. Still used as livestock guardians today.",
   featuresJa:
-    "カラカハン・ドッグは大型で筋肉質な体躯を持ち、体高は雄60-75cm、体重35-55kg程度。厚い二重被毛は白地に黒や茶の斑が入りやすく、冬の雪や夜間の識別を助けます。頭部は大きく力強く、耳は立ち耳、尾はブラシ状。持久力と敏捷性に優れ、縄張り意識が強いです。知能が高く、独立した判断力がありますが、頑固な一面も。",
+    "カラカハン・ドッグは超大型で筋肉質な体躯を持ち、体高は雄60-75cm、体重35-55kg程度。厚い二重被毛は白地に黒や茶の斑が入りやすく、冬の雪や夜間の識別を助けます。頭部は大きく力強く、耳は立ち耳、尾はブラシ状。持久力と敏捷性に優れ、縄張り意識が強いです。知能が高く、独立した判断力がありますが、頑固な一面も。",
   featuresEn:
     "The Karakachan Dog is large and muscular, with males 60-75 cm tall and 35-55 kg. Thick double coat often white with black or brown markings for visibility in snow or night. Large strong head, prick ears, brush tail. Exceptional endurance and agility, highly territorial. Intelligent and independent but can be stubborn.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "silver", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

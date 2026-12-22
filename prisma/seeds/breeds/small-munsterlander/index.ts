@@ -34,6 +34,7 @@ export default {
   originJa: "ドイツ、ミュンスター地方",
   originEn: "Germany, Munster region",
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   roleSlug: "pointer",
   coatSlug: "medium",
   earSlugs: ["drop"],

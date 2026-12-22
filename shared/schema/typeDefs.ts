@@ -144,6 +144,8 @@ ${MASTERS.map(masterType).join("")}
     maxWeight: Float
     lifeExpectancy: Float
 ${breedRelationFields}
+    "The size the American Kennel Club gives the breed, or else The Royal Kennel Club. \`size\` comes from the weight instead. Null when neither club lists the breed."
+    kennelClubSize: Size
     media: [BreedMedia!]!
     diseases(locale: String): DiseaseConnection!
     aliases: [BreedAlias!]!

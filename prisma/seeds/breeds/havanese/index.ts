@@ -8,6 +8,7 @@ export default {
   minWeight: 3,
   maxWeight: 6,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ハバニーズはキューバ原産の小型犬種です。長く柔らかなシルキーコートが特徴で、陽気で社交的な性格が魅力。家族に寄り添うコンパニオンとして最適です。適度な運動と頻繁なブラッシングを好みます。知能が高くしつけやすい一方、遺伝性疾患に注意が必要です。都会的な生活にも適応し、愛らしい表情で日常を彩ります。",
   descriptionEn:

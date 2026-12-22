@@ -7,17 +7,17 @@ export default {
   maxHeight: 76,
   minWeight: 39,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
-    "カシミール・シープドッグは、インドのカシミール地方で家畜を守るために古くから飼育されてきた大型の護畜犬です。強靭な体躯と厚い二重被毛を持ち、厳しい山岳地帯の寒冷気候に適応しています。忠実で勇敢な性格が特徴で、家族や家畜を狼や豹などの捕食者から守ります。遊牧民のバカールワル族とともに何世紀にもわたり共生し、独立心が強く訓練には忍耐が必要です。知能が高く学習能力に優れていますが、他の犬に対して警戒心が強い傾向があります。適切な社交化により穏やかな一面も見せます。希少な犬種で、絶滅の危機が指摘されています。",
+    "カシミール・シープドッグは、インドのカシミール地方で家畜を守るために古くから飼育されてきた超大型の護畜犬です。強靭な体躯と厚い二重被毛を持ち、厳しい山岳地帯の寒冷気候に適応しています。忠実で勇敢な性格が特徴で、家族や家畜を狼や豹などの捕食者から守ります。遊牧民のバカールワル族とともに何世紀にもわたり共生し、独立心が強く訓練には忍耐が必要です。知能が高く学習能力に優れていますが、他の犬に対して警戒心が強い傾向があります。適切な社交化により穏やかな一面も見せます。希少な犬種で、絶滅の危機が指摘されています。",
   descriptionEn:
-    "The Kashmir Sheepdog is a large livestock guardian breed from the Kashmir region of India, bred for centuries to protect livestock in harsh Himalayan conditions. It features a robust, muscular build with a thick double coat suited to cold climates. Known for loyalty and bravery, it defends family and herds from predators like wolves and leopards alongside Bakarwal nomads. Independent and intelligent, it requires patient training. Wary of other dogs, proper socialization reveals its gentle side. This rare breed faces extinction risks.",
+    "The Kashmir Sheepdog is a giant livestock guardian breed from the Kashmir region of India, bred for centuries to protect livestock in harsh Himalayan conditions. It features a robust, muscular build with a thick double coat suited to cold climates. Known for loyalty and bravery, it defends family and herds from predators like wolves and leopards alongside Bakarwal nomads. Independent and intelligent, it requires patient training. Wary of other dogs, proper socialization reveals its gentle side. This rare breed faces extinction risks.",
   historyJa:
     "カシミール・シープドッグは、インドのカシミール地方、ジャンム・カシミール州やヒマーチャル・プラデーシュ州、ピル・パンジャル山脈、ラダック地域原産の古代犬種です。バカールワル族、グッジャル族、ガッディ族などの遊牧民が羊や山羊の群れを守るために繁殖してきました。チベタン・マスティフの血を引くと考えられ、何世紀にもわたり厳しい山岳地帯で家畜や集落を保護。インド警察でも使用されることがあります。最近の研究で絶滅危惧種に指定する声が高まっています。中央アジア起源の可能性も指摘され、歴史は2000年以上に及びます。",
   historyEn:
     "The Kashmir Sheepdog originated in India's Kashmir region, including Jammu and Kashmir, Himachal Pradesh, Pir Panjal Range, and Ladakh. Bred by Bakarwal, Gujjar, and Gaddi nomads to guard sheep and goats from predators for centuries. Likely descended from the Tibetan Mastiff, it has protected livestock and settlements in harsh mountains. Used by Indian police; recent studies highlight extinction risks. Possible Central Asian roots with over 2000 years of history.",
   featuresJa:
-    "カシミール・シープドッグは筋肉質で深胸、広い肩と長い脚を持つ強靭な体躯です。大型頭部に強力な首、ミディアムレングスの厚い平坦な二重被毛が特徴で、厳しい気候や捕食者から守ります。最も一般的な毛色はブラック、ブラック・アンド・タン、フェーン、レッド。トライカラーやパイボールドも見られます。体高は61～76cm程度、体重は39～59kgの大型犬。垂れ耳、アーモンド形の茶色い目、豊かな尾を持ち、チベタン・マスティフの中型版のような威厳ある外見です。敏捷で山岳地帯を軽々と移動します。",
+    "カシミール・シープドッグは筋肉質で深胸、広い肩と長い脚を持つ強靭な体躯です。大型頭部に強力な首、ミディアムレングスの厚い平坦な二重被毛が特徴で、厳しい気候や捕食者から守ります。最も一般的な毛色はブラック、ブラック・アンド・タン、フェーン、レッド。トライカラーやパイボールドも見られます。体高は61～76cm程度、体重は39～59kgの超大型犬。垂れ耳、アーモンド形の茶色い目、豊かな尾を持ち、チベタン・マスティフの中型版のような威厳ある外見です。敏捷で山岳地帯を軽々と移動します。",
   featuresEn:
     "The Kashmir Sheepdog has a muscular, deep-chested build with broad shoulders, long legs, powerful neck, and large head. Medium-length thick, flat double coat in black, black-and-tan, fawn, red, with some tricolor or piebald. Height 61-76cm, weight 39-59kg. Drop ears, almond-shaped brown eyes, plush tail; resembles a medium Tibetan Mastiff. Agile for rugged terrain.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "fawn", "red", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor", "parti"],

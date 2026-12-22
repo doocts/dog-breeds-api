@@ -8,6 +8,7 @@ export default {
   minWeight: 18,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "オランダのフリースラント州原産のシュタバイフーンは、希少な鳥猟犬種です。多才な狩猟能力を持ち、穏やかで愛情深い性格が魅力。家族に忠実で、子どもや他の動物とも優しく接します。定期的な運動と精神的な刺激が健康を保つ鍵です。",
   descriptionEn:

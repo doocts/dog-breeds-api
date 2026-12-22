@@ -8,6 +8,7 @@ export default {
   minWeight: 3.5,
   maxWeight: 4.5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "オーストラリアン・シルキー・テリアは、小型で活発なテリア犬種です。長く平らで光沢のあるシルキーな被毛が特徴で、青とタンの美しい色合いをしています。コンパクトな体躯ながらも警戒心が強く、家族を守る勇敢な一面を持っています。知能が高く遊び好きですが、定期的なブラッシングと運動が必要です。適度な刺激を与えれば、忠実で愛情深い良きコンパニオンとなります。",
   descriptionEn:

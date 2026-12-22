@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 16,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ドレーファーはスウェーデン原産のセントハウンドです。短い脚と長い体躯を持ち、鹿や野ウサギ、キツネなどの狩猟に優れています。頑丈で筋肉質な体格に、垂れ耳と短い被毛が特徴。活発で友好的な性格から、訓練次第で優れた家庭犬としても活躍します。スウェーデンでは人気の狩猟犬種です。",
   descriptionEn:

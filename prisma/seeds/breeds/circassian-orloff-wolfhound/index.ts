@@ -41,7 +41,7 @@ export default {
   originJa: "チェルケス地方",
   originEn: "Circassian region",
   diseaseSlugs: ["hip-dysplasia", "dilated-cardiomyopathy", "gastric-dilatation-volvulus"],
-  sizeSlug: "giant",
+  sizeSlug: "large",
   roleSlug: "sight",
   coatSlug: "short",
   earSlugs: ["semi-prick"],
@@ -66,5 +66,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
 };

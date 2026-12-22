@@ -8,6 +8,7 @@ export default {
   minWeight: 7,
   maxWeight: 8,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "レークランド・テリアはイングランドのレイク・ディストリクト原産の小型テリアです。コンパクトで頑丈な体躯に、硬くワイヤー状の被毛が特徴。独立心旺盛な一面もありますが、家族全員と良好な関係を築ける、活発で愛情深い性格で知られています。かつてはキツネ狩りの名犬として活躍し、現在は人気の家庭犬です。勇敢で知的ですが、十分な運動と一貫した訓練が求められます。",
   descriptionEn:

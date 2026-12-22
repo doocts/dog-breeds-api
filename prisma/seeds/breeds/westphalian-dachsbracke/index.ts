@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 15,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ウェストファリアン・ダックスブラッケはドイツ原産の短足セントハウンドです。小型から中型の体躯を持ち、優れた嗅覚で獲物を追跡します。コンパクトで力強い印象を与え、ノウサギやキツネ、イノシシ狩りに適した猟犬。家族に対して友好的で愛情深い性格が魅力です。短い脚で穴や茂みを潜り抜け、長時間追跡できる持久力があります。毛色は赤から黄色基調に黒のサドルと白のブラッケン標識。FCIで公認された希少な犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "yellow", "black", "white", "tan-and-white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "tan", "saddle"],

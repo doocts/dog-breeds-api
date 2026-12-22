@@ -8,6 +8,7 @@ export default {
   minWeight: 4.5,
   maxWeight: 11.5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ボストン・テリアはアメリカ原産の小型犬で、タキシードのような白黒の美しい被毛と、丸く大きな目が印象的なコンパクトな犬種です。友好的で愛情深い性格から「アメリカン・ジェントルマン」と呼ばれ、家族の一員として最適です。活発ながらも室内飼いに適し、賢くしつけやすい点も魅力。短頭種特有の呼吸器系の問題に注意が必要ですが、適切なケアで長く健康に付き合えます。",
   descriptionEn:

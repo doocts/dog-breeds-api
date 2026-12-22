@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 16,
   maxWeight: 27,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "イタリアン・パードッグはイタリアで開発された希少な作業犬です。1980年代中盤にルイジ・ランジェラ氏がバイオメカニクスと遺伝研究に基づく厳格な繁殖プログラムで作出しました。強靭で多用途な体格を持ち、警備や農場作業に適しています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

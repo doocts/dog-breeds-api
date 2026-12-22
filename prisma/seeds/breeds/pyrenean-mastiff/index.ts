@@ -8,6 +8,7 @@ export default {
   minWeight: 60,
   maxWeight: 90,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "ピレニアン・マスティフはスペインのアラゴン地方原産の大型家畜守護犬です。ピレネー山脈の厳しい環境で羊の群れを狼や熊から守るために古くから用いられてきました。白を基調とした厚い被毛を持ち、穏やかで愛情深い性格が特徴。家族を守る強い本能を有しつつ、日常では落ち着いた優しい一面を見せます。希少な犬種として知られ、独立心が強いため一貫したしつけが求められます。",
   descriptionEn:

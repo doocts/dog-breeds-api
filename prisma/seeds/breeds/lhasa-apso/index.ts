@@ -8,6 +8,7 @@ export default {
   minWeight: 5,
   maxWeight: 7,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ラサ・アプソはチベット原産の小型犬種です。長い豪華な被毛と警戒心の強い性格が特徴で、昔は宮殿や寺院の番犬として活躍しました。家族には忠実で愛情深い一方、見知らぬ人には距離を置きます。定期的なブラッシングが欠かせず、独立心が強いため一貫したしつけが必要です。長寿で、20歳近くまで生きる個体も少なくありません。適度な運動と社会化で、穏やかな家庭犬となります。",
   descriptionEn:

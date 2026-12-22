@@ -8,6 +8,7 @@ export default {
   minWeight: 6,
   maxWeight: 7.5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ケアーン・テリアは、スコットランド高地原産の小型テリア犬種です。岩場の石積みから害獣を追い出す働きを担った先祖を持ち、勇猛で頑丈な体格が特徴。活発で好奇心旺盛、家族に愛情深く寄り添います。今日では家庭犬として人気で、遊び好きで長寿な一面も魅力です。",
   descriptionEn:

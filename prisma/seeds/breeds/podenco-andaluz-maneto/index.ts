@@ -7,17 +7,17 @@ export default {
   maxHeight: 35,
   minWeight: 8.5,
   maxWeight: 11.5,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
-    "スペイン南部のアンダルシア地方原産の小型猟犬、ポデンコ・アンダルース・マネート。短い脚と大きな立ち耳が特徴的なダックスフントのようなポデンコです。忠実で人懐っこい性格を持ち、2004年にスペインで固有犬種として認められました。ウサギ狩猟に優れ、活発で愛らしいコンパニオンとしても人気です。",
+    "スペイン南部のアンダルシア地方原産の中型猟犬、ポデンコ・アンダルース・マネート。短い脚と大きな立ち耳が特徴的なダックスフントのようなポデンコです。忠実で人懐っこい性格を持ち、2004年にスペインで固有犬種として認められました。ウサギ狩猟に優れ、活発で愛らしいコンパニオンとしても人気です。",
   descriptionEn:
-    "The Podenco Andaluz Maneto is a small hunting dog from Andalusia, southern Spain. Known for its short legs and large upright ears resembling a Dachshund Podenco. Loyal and friendly, it was recognized as an indigenous breed in Spain in 2004. Excellent for rabbit hunting and a lively, affectionate companion.",
+    "The Podenco Andaluz Maneto is a medium-sized hunting dog from Andalusia, southern Spain. Known for its short legs and large upright ears resembling a Dachshund Podenco. Loyal and friendly, it was recognized as an indigenous breed in Spain in 2004. Excellent for rabbit hunting and a lively, affectionate companion.",
   historyJa:
-    "ポデンコ・アンダルース・マネートは、アンダルシアのカディスやマラガ周辺で生まれた小型ポデンコです。19世紀の写真や絵画に類似の犬が描かれており、古くから存在したと考えられます。2004年にスペインで固有犬種として認定され、RSCE（スペイン王立犬種連盟）で認められています。ポデンコ・アンダルースの中型から派生した短脚変種で、主に密集した藪や狭い峡谷でのウサギ、うずら、キジ狩りに使われます。FCI未公認ながら、地元で愛される希少犬種です。",
+    "ポデンコ・アンダルース・マネートは、アンダルシアのカディスやマラガ周辺で生まれた中型ポデンコです。19世紀の写真や絵画に類似の犬が描かれており、古くから存在したと考えられます。2004年にスペインで固有犬種として認定され、RSCE（スペイン王立犬種連盟）で認められています。ポデンコ・アンダルースの中型から派生した短脚変種で、主に密集した藪や狭い峡谷でのウサギ、うずら、キジ狩りに使われます。FCI未公認ながら、地元で愛される希少犬種です。",
   historyEn:
     "The Podenco Andaluz Maneto originated in Andalusia around Cadiz and Malaga. Dogs resembling it appear in 19th-century photos and paintings. Recognized as an indigenous breed in Spain in 2004 by the RSCE. Derived from medium-sized Podenco Andaluz, it's a short-legged variety used for hunting rabbits, partridge, and quail in dense brush and narrow canyons. Not recognized by FCI but cherished locally.",
   featuresJa:
-    "体高30〜35cm、体重8.5〜11.5kgの小型犬。短く滑らかな被毛はシナモン色や白とのバイカラー。体に対して脚が短く、大きな三角形で立ち耳が特徴です。引き締まった体躯と鋭い感覚を持ち、俊敏な動きで獲物を追います。ダックスフント・ポデンコとも称され、活発で頑丈な猟犬らしい外見。尾は中長く、表情豊かな顔立ちが愛らしい印象を与えます。",
+    "体高30〜35cm、体重8.5〜11.5kgの中型犬。短く滑らかな被毛はシナモン色や白とのバイカラー。体に対して脚が短く、大きな三角形で立ち耳が特徴です。引き締まった体躯と鋭い感覚を持ち、俊敏な動きで獲物を追います。ダックスフント・ポデンコとも称され、活発で頑丈な猟犬らしい外見。尾は中長く、表情豊かな顔立ちが愛らしい印象を与えます。",
   featuresEn:
     "Height 30-35 cm, weight 8.5-11.5 kg. Short smooth coat in cinnamon or bicolor with white. Short legs relative to body, large triangular upright ears. Athletic build with keen senses and agile movement for hunting. Known as Dachshund Podenco, with medium-length tail and expressive face.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],

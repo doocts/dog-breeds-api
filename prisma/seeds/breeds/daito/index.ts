@@ -7,7 +7,7 @@ export default {
   maxHeight: 50,
   minWeight: 10,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "大東犬は沖縄の大東諸島、特に南大東島原産の希少な地犬です。短足でガニ股、ピンと立つ耳が愛らしい外見を持ち、かつては島の野生動物の狩猟や番犬として活躍しました。2014年時点で約50頭しか確認されておらず、絶滅危惧種として保存活動が進められています。沖縄の亜熱帯気候に適応した丈夫な体質ですが、遺伝的多様性が低いため健康管理が欠かせません。近年は観光PRとしても注目を集め、島の伝統文化を象徴する存在です。飼育には専門的な知識が必要で、家族として迎える場合は早期の社会化が大切です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Daito has long shared life with people on Okinawa's Daito Islands, centered on Minami-Daito Island. It was valued for hunting wild boar and guarding in the island's harsh environment. Its distinctive short-legged build is thought to be an adaptation to the local terrain. After World War II, population decline and modernization drastically reduced numbers, bringing it near extinction. Thanks to local residents and preservation groups, it survives, with about 50 individuals noted in 2014. Protection efforts continue, and it can be seen at places like Okinawa Children's Country, preserved as the island's precious heritage.",
   featuresJa:
-    "大東犬の特徴は短い脚とガニ股の体型、ピンと立った三角耳です。体高は40〜50cm程度、体重10〜18kgの小型犬で、筋肉質ながら愛らしいシルエットが魅力。被毛は短く滑らかで、黒・茶・黄などの単色や混色が見られます。頭部は中庸で表情豊か、尾は適度にカーブします。全体的にバランスが良く、敏捷性に富んだ体躯は狩猟向き。亜熱帯気候ゆえの耐久力があり、被毛の手入れは簡単です。このユニークな外見は大東諸島の風土を反映したものです。",
+    "大東犬の特徴は短い脚とガニ股の体型、ピンと立った三角耳です。体高は40〜50cm程度、体重10〜18kgの中型犬で、筋肉質ながら愛らしいシルエットが魅力。被毛は短く滑らかで、黒・茶・黄などの単色や混色が見られます。頭部は中庸で表情豊か、尾は適度にカーブします。全体的にバランスが良く、敏捷性に富んだ体躯は狩猟向き。亜熱帯気候ゆえの耐久力があり、被毛の手入れは簡単です。このユニークな外見は大東諸島の風土を反映したものです。",
   featuresEn:
-    "The Daito's hallmarks are short legs, bow-legged stance, and erect triangular ears. Standing 40-50cm tall and weighing 10-18kg, this small dog has a muscular yet endearing silhouette. The coat is short and smooth in colors like black, brown, or yellow, solid or mixed. The head is moderate with expressive features, and the tail curves gently. Well-balanced and agile, its build suits hunting. Durable in subtropical climates, grooming is straightforward. This unique appearance reflects the Daito Islands' environment.",
+    "The Daito's hallmarks are short legs, bow-legged stance, and erect triangular ears. Standing 40-50cm tall and weighing 10-18kg, this medium-sized dog has a muscular yet endearing silhouette. The coat is short and smooth in colors like black, brown, or yellow, solid or mixed. The head is moderate with expressive features, and the tail curves gently. Well-balanced and agile, its build suits hunting. Durable in subtropical climates, grooming is straightforward. This unique appearance reflects the Daito Islands' environment.",
   traitsJa:
     "大東犬は警戒心が強く勇敢で、家族やテリトリーを守る本能に優れています。狩猟犬としての粘り強さとスタミナを持ち、独立心旺盛ながら飼い主には忠実です。初対面の人や犬には慎重ですが、適切な社会化で穏やかになります。遊戯心があり、室内でも活発に動き回ります。しつけには根気が必要で、一貫したリーダーシップが鍵です。静かな環境を好み、騒々しい場所ではストレスを感じやすい傾向があります。愛情深い一面も見せ、静かな絆を築けます。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

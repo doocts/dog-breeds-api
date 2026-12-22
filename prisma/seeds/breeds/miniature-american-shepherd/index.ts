@@ -7,11 +7,12 @@ export default {
   maxHeight: 46,
   minWeight: 9,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
-    "ミニチュア・アメリカン・シェパードは小型の牧羊犬種です。知能が高く訓練しやすく、活発で忠実な性格が魅力。コンパクトな体躯ながら本物の牧畜作業犬としての資質を持ち、家族の良き伴侶となります。適度な運動と精神的な刺激を与えることで、健康的に過ごせます。",
+    "ミニチュア・アメリカン・シェパードは中型の牧羊犬種です。知能が高く訓練しやすく、活発で忠実な性格が魅力。コンパクトな体躯ながら本物の牧畜作業犬としての資質を持ち、家族の良き伴侶となります。適度な運動と精神的な刺激を与えることで、健康的に過ごせます。",
   descriptionEn:
-    "The Miniature American Shepherd is a small herding dog breed that is highly intelligent and trainable. Despite its compact size, it possesses true herding instincts and makes an affectionate, loyal companion. Regular exercise and mental stimulation are essential for its well-being.",
+    "The Miniature American Shepherd is a medium-sized herding dog breed that is highly intelligent and trainable. Despite its compact size, it possesses true herding instincts and makes an affectionate, loyal companion. Regular exercise and mental stimulation are essential for its well-being.",
   historyJa:
     "1960年代にカリフォルニアの牧場主が小型のオーストラリアン・シェパードを交配して作出され、当初はミニチュア・オーストラリアン・シェパードと呼ばれていました。犬種公認への道は複雑で、MASCUSAなどの団体が関わり、既存のAKC犬種との類似性から一時的にノース・アメリカン・シェパードへと改名された歴史があります。この動きは愛好家の間で意見が分かれました。最終的に2015年にアメリカン・ケンネル・クラブ（AKC）で、2019年には国際畜犬連盟（FCI）で正式に公認されました。知性と敏捷性からドッグスポーツでも人気です。",
   historyEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "red", "blue", "tan", "white", "blue-merle", "red-merle"],
   eyeSlugs: ["brown", "blue"],
   patternSlugs: ["solid", "tan", "merle", "tricolor"],

@@ -8,6 +8,7 @@ export default {
   minWeight: 12,
   maxWeight: 13,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "フィニッシュ・スピッツはフィンランド原産の中型犬種です。狐のような顔立ちと鮮やかな赤金色の被毛が特徴的。活発で忠実な性格を持ち、狩猟犬として獲物の位置を独特の鳴き声で知らせる役割を果たしてきました。家族に愛情深く、子供とも良好な関係を築きますが、警戒心が強く吠え声が大きい点に注意が必要です。定期的な運動と精神的な刺激を与えることで、健康的で幸せなパートナーとなります。",
   descriptionEn:

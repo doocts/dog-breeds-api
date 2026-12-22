@@ -7,11 +7,12 @@ export default {
   maxHeight: 27,
   minWeight: 2,
   maxWeight: 7,
-  sizeSlug: "toy",
+  sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "狆は優雅で愛らしい小型犬種です。シルキーな長毛と特徴的な平らな顔立ちが印象的。猫のようなしなやかな動きと明るい性格を持ち、静かな室内生活に適しています。貴族的な気品を備え、家族に寄り添う忠実なコンパニオンとして人気です。穏やかで遊び好きな一面もあり、日常を楽しく彩ります。",
   descriptionEn:
-    "The Japanese Chin is an elegant and charming toy breed with a silky, profuse coat and distinctive flat face. Known for cat-like graceful movements and a bright personality, they thrive in quiet indoor environments. With aristocratic bearing, they make loyal companions devoted to their families. Gentle yet playful, they bring joy to daily life.",
+    "The Japanese Chin is an elegant and charming small breed with a silky, profuse coat and distinctive flat face. Known for cat-like graceful movements and a bright personality, they thrive in quiet indoor environments. With aristocratic bearing, they make loyal companions devoted to their families. Gentle yet playful, they bring joy to daily life.",
   historyJa:
     "狆は古代中国の短吻種が祖先とされ、日本に渡来した犬種です。『続日本紀』には、天平四年（732年）に新羅から聖武天皇へ贈られたという記録が残っています。日本の皇族や貴族の膝上犬として大切にされ、江戸時代には徳川綱吉にも愛玩されました。1853年にはペリー提督により数頭がアメリカへ渡り、ヴィクトリア女王にも献上されています。第二次大戦で数が激減しましたが、戦後に海外から再輸入され、現在も幸運の象徴として愛されています。",
   historyEn:
@@ -86,5 +87,5 @@ export default {
   eyeSlugs: ["black"],
   patternSlugs: ["bicolor", "sable"],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

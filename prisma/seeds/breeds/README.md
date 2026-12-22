@@ -182,6 +182,14 @@ If the value is `null` or the key is omitted, [`breed.ts`](../breed.ts) creates 
 | `small` | Small Breeds |
 | `toy` | Toy Breeds |
 
+Choose the size from the weight: take the midpoint of `minWeight` and `maxWeight`, or the one of them that is set. Under 4 kg is `toy`, 4 to under 10 kg `small`, 10 to under 25 kg `medium`, 25 to under 45 kg `large`, and 45 kg or more `giant`. One scale for every breed keeps the sizes comparable; kennel clubs label only some breeds, and on scales of their own.
+
+With no weight, use the size the American Kennel Club gives the breed in its breed list (XSmall → `toy`, Small → `small`, Medium → `medium`, Large → `large`, XLarge → `giant`), then the size on the breed's page at The Royal Kennel Club. With neither, keep the current value.
+
+### `kennelClubSizeSlug` — [`../size.ts`](../size.ts)
+
+The size a kennel club gives the breed, on the same scale as `sizeSlug`. Use the American Kennel Club's breed list (XSmall → `toy`, Small → `small`, Medium → `medium`, Large → `large`, XLarge → `giant`). If the AKC doesn't list the breed, use the size on its page at The Royal Kennel Club, and pick by the weight when the RKC's size spans two of ours. Leave the field out when neither club lists the breed. It can differ from `sizeSlug`, which follows the weight: the AKC calls the Pembroke Welsh Corgi small, while its weight makes it medium.
+
 ### `roleSlug` — [`../role.ts`](../role.ts)
 
 Roles form a hierarchy; the parent `slug` corresponds to the master's `parentId`.

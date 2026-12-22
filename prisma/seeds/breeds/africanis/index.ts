@@ -54,17 +54,17 @@ export default {
   maxWeight: 45,
   lifeExpectancy: null,
   descriptionJa:
-    "アフリカニスは、南部アフリカの広大な大地で自然淘汰を経て育まれた、古代の面影を色濃く残すランドレース（土着犬）です。特定の目的のために人の手で作出されたのではなく、厳しい環境を生き抜く中で知恵と強さを身につけてきました。中型で引き締まったしなやかな体つきは、優れた身体能力の証。短い被毛はさまざまな色合いを見せ、一つとして同じ見た目の犬はいません。性格は忠実で愛情深く、家族に対しては素晴らしい伴侶となります。遊び好きで賢く、縄張り意識も持ち合わせているため、番犬としても頼もしい存在です。近年までその価値が見過ごされがちでしたが、今ではアフリカの生きた遺産として、その野性的な魅力と優れた適応力が高く評価されています。",
+    "アフリカニスは、南部アフリカの広大な大地で自然淘汰を経て育まれた、古代の面影を色濃く残すランドレース（土着犬）です。特定の目的のために人の手で作出されたのではなく、厳しい環境を生き抜く中で知恵と強さを身につけてきました。大型で引き締まったしなやかな体つきは、優れた身体能力の証。短い被毛はさまざまな色合いを見せ、一つとして同じ見た目の犬はいません。性格は忠実で愛情深く、家族に対しては素晴らしい伴侶となります。遊び好きで賢く、縄張り意識も持ち合わせているため、番犬としても頼もしい存在です。近年までその価値が見過ごされがちでしたが、今ではアフリカの生きた遺産として、その野性的な魅力と優れた適応力が高く評価されています。",
   descriptionEn:
-    "The Africanis is a landrace dog, shaped by natural selection in the vast landscapes of Southern Africa, retaining many of its ancient characteristics. Rather than being bred for a specific purpose by humans, it has acquired wisdom and strength through surviving in harsh environments. Its medium-sized, lean, and agile body is a testament to its excellent physical abilities. The short coat comes in a variety of colors, making each dog unique. Loyal and affectionate, they make wonderful companions for their families. Playful and intelligent, with a strong territorial instinct, they also serve as reliable guard dogs. Although their value was often overlooked in the past, they are now highly regarded as a living heritage of Africa, celebrated for their wild charm and remarkable adaptability.",
+    "The Africanis is a landrace dog, shaped by natural selection in the vast landscapes of Southern Africa, retaining many of its ancient characteristics. Rather than being bred for a specific purpose by humans, it has acquired wisdom and strength through surviving in harsh environments. Its large, lean, and agile body is a testament to its excellent physical abilities. The short coat comes in a variety of colors, making each dog unique. Loyal and affectionate, they make wonderful companions for their families. Playful and intelligent, with a strong territorial instinct, they also serve as reliable guard dogs. Although their value was often overlooked in the past, they are now highly regarded as a living heritage of Africa, celebrated for their wild charm and remarkable adaptability.",
   historyJa:
     "アフリカニスの起源は、はるか昔の古代にまで遡ると考えられています。その祖先は古代エジプトの犬とされ、ナイル川流域の遺跡からは非常に古い犬の化石も発見されています。何千年もの時をかけて、アフリカ大陸を移動する人々と共に暮らし、6世紀頃には南アフリカの地に到達したと推測されます。彼らは特定の犬種として管理されることなく、自然な形で繁殖を繰り返す「ランドレース」として存在し続けました。集落の近くで暮らしながら、狩りの手伝いをしたり、家畜を外敵から守ったりと、人々の生活に欠かせないパートナーとしての役割を果たしてきたのです。ヨーロッパからの入植者によって迫害された悲しい歴史もありますが、20世紀末からはその価値が見直され、アフリカニス協会が設立されるなど、この貴重な犬種を保護し後世に伝えようとする活動が続けられています。",
   historyEn:
     "The origins of the Africanis are thought to trace back to ancient times. Its ancestors are believed to be ancient Egyptian dogs, and very old canine fossils have been discovered at archaeological sites in the Nile River basin. Over thousands of years, they lived alongside migrating peoples across the African continent, and it is presumed they reached the lands of Southern Africa around the 6th century. They continued to exist as a 'landrace,' reproducing naturally without being managed as a specific breed. Living near human settlements, they played an indispensable role as partners in people's lives, assisting in hunting and protecting livestock from predators. Although they faced a sad history of persecution by European settlers, their value has been reassessed since the late 20th century, leading to the establishment of the Africanis Society and other efforts to protect and preserve this precious breed for future generations.",
   featuresJa:
-    "アフリカニスの姿は、無駄がなく機能的です。体高は約50cmから62cm、体重は25kgから45kgほどの中型犬に分類されます。筋肉質でありながらも軽快で、すらりとした体型が特徴。顔は細長いマズルを持ち、知的な印象を与えます。耳は多くが立ち耳で、周囲の音を敏感に捉えることができます。尾は優雅なカーブを描く鎌尾。被毛は短く密生しており、手入れがしやすいのも魅力の一つです。毛色はブラウン、ブラック、ホワイトといった単色のほか、ブリンドル（虎毛）など、あらゆる色や模様の組み合わせが見られ、その多様性はランドレースならではの証と言えるでしょう。その姿は、アフリカの厳しい自然環境に適応するために磨き上げられた、究極の機能美を体現しています。",
+    "アフリカニスの姿は、無駄がなく機能的です。体高は約50cmから62cm、体重は25kgから45kgほどの大型犬に分類されます。筋肉質でありながらも軽快で、すらりとした体型が特徴。顔は細長いマズルを持ち、知的な印象を与えます。耳は多くが立ち耳で、周囲の音を敏感に捉えることができます。尾は優雅なカーブを描く鎌尾。被毛は短く密生しており、手入れがしやすいのも魅力の一つです。毛色はブラウン、ブラック、ホワイトといった単色のほか、ブリンドル（虎毛）など、あらゆる色や模様の組み合わせが見られ、その多様性はランドレースならではの証と言えるでしょう。その姿は、アフリカの厳しい自然環境に適応するために磨き上げられた、究極の機能美を体現しています。",
   featuresEn:
-    "The appearance of the Africanis is streamlined and functional. With a height of about 50 to 62 cm and a weight of 25 to 45 kg, it is classified as a medium-sized dog. It is characterized by a muscular yet agile and slender build. The face has a long, slender muzzle, giving it an intelligent impression. The ears are often pricked, allowing them to sensitively capture surrounding sounds. The tail is a sickle tail that forms a graceful curve. The coat is short and dense, which is one of its appealing, low-maintenance features. Coat colors include solid colors like brown, black, and white, as well as brindle and various other combinations of colors and patterns. This diversity is a hallmark of a landrace. Its form embodies the ultimate functional beauty, honed to adapt to the harsh natural environment of Africa.",
+    "The appearance of the Africanis is streamlined and functional. With a height of about 50 to 62 cm and a weight of 25 to 45 kg, it is classified as a large dog. It is characterized by a muscular yet agile and slender build. The face has a long, slender muzzle, giving it an intelligent impression. The ears are often pricked, allowing them to sensitively capture surrounding sounds. The tail is a sickle tail that forms a graceful curve. The coat is short and dense, which is one of its appealing, low-maintenance features. Coat colors include solid colors like brown, black, and white, as well as brindle and various other combinations of colors and patterns. This diversity is a hallmark of a landrace. Its form embodies the ultimate functional beauty, honed to adapt to the harsh natural environment of Africa.",
   traitsJa:
     "アフリカニスは非常に賢く、飼い主家族に対して深い忠誠心と愛情を示します。もともと独立して生き抜いてきた歴史から、自立心旺盛で状況判断能力に優れていますが、心を許した相手にはとても従順です。縄張り意識が強く、見知らぬ人や物音には警戒するため、頼もしい番犬としての素質も十分にあります。一方で、適切に社会化されれば、他の犬や子どもたちとも穏やかに過ごすことができる社交性も持ち合わせています。遊び好きでエネルギッシュなため、日々の運動は欠かせません。自然の中で培われた鋭い観察眼とタフな精神力は、この犬種の大きな魅力。しっかりとした信頼関係を築くことで、何ものにも代えがたい最高のパートナーとなってくれるでしょう。",
   traitsEn:
@@ -80,7 +80,7 @@ export default {
   originJa: "南部アフリカ",
   originEn: "Southern Africa",
   diseaseSlugs: [],
-  sizeSlug: "medium",
+  sizeSlug: "large",
   roleSlug: "work",
   coatSlug: "short",
   earSlugs: ["prick"],
@@ -105,5 +105,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

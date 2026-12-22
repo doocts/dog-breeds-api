@@ -7,7 +7,7 @@ export default {
   maxHeight: 65,
   minWeight: 13,
   maxWeight: 34,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ラブラドゥードルはラブラドール・レトリーバーとプードルを交配したハイブリッド犬です。低アレルギー性の被毛と友好的な性格が魅力で、抜け毛が少なくアレルギーを持つご家庭にも適しています。知能が高く訓練しやすい一方、エネルギッシュな性質から毎日の運動が欠かせません。家族の一員として穏やかに寄り添う優れたコンパニオンドッグです。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "cream", "gold"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

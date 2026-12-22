@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ヴォルピーノ・イタリアーノはイタリア原産の小型スピッツタイプの犬種です。ふわふわの長い被毛と活発で陽気な性格が魅力。古代から存在し、貴族から庶民まで愛されてきました。忠実で愛情深く、家族の一員として最適です。警戒心が強く優れた番犬としても活躍します。小柄ながらエネルギッシュで、毎日の遊びや運動を楽しみます。知能が高く訓練しやすいため、ドッグスポーツにも向いています。",
   descriptionEn:

@@ -7,19 +7,20 @@ export default {
   maxHeight: 80,
   minWeight: 55,
   maxWeight: 75,
-  sizeSlug: "large",
+  sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
-    "グレート・ピレニーズは、フランスのピレネー山脈原産の大型犬種です。厚い白い二重被毛に覆われ、荘厳で優雅な姿が特徴。家畜を守る護衛犬として長い歴史を持ち、穏やかで忠実な性格が家族を優しく見守ります。独立心が強く、しっかりとしたしつけが大切です。",
+    "グレート・ピレニーズは、フランスのピレネー山脈原産の超大型犬種です。厚い白い二重被毛に覆われ、荘厳で優雅な姿が特徴。家畜を守る護衛犬として長い歴史を持ち、穏やかで忠実な性格が家族を優しく見守ります。独立心が強く、しっかりとしたしつけが大切です。",
   descriptionEn:
-    "The Great Pyrenees is a large breed originating from the Pyrenees Mountains of France. Covered in a thick white double coat, it has a majestic and elegant appearance. Bred as a livestock guardian dog with a long history, it offers a calm and loyal temperament that gently protects families. Independent by nature, consistent training is essential.",
+    "The Great Pyrenees is a giant breed originating from the Pyrenees Mountains of France. Covered in a thick white double coat, it has a majestic and elegant appearance. Bred as a livestock guardian dog with a long history, it offers a calm and loyal temperament that gently protects families. Independent by nature, consistent training is essential.",
   historyJa:
     "グレート・ピレニーズは、数千年前からピレネー山脈で家畜を守ってきた護衛犬です。アジア起源の白い山岳犬がローマ時代に持ち込まれ、その基礎となったとされます。17世紀にはルイ14世の宮廷で王室犬として愛され、マリー・アントワネットや英国のヴィクトリア女王も所有していました。19世紀にはレオンベルガーの作出にも貢献。しかし、オオカミの絶滅と共に頭数が激減し、20世紀初頭には絶滅の危機に瀕しました。フランスの貴族ベルナール・セナック＝ラグランジュ氏の尽力により保護され、1923年に犬種標準が確立。今日でも作業犬として世界中で愛されています。",
   historyEn:
     "The Great Pyrenees has guarded flocks in the Pyrenees Mountains for thousands of years, likely descending from Asian white mountain dogs introduced in Roman times. In the 17th century, it gained favor in Louis XIV's court, becoming the Royal Dog of France and a guardian of châteaux. The breed also contributed to the development of the Leonberger in the 1830s. After wolves were eradicated from the Pyrenees, the breed's numbers dwindled, nearing extinction by the early 20th century. It was saved by French aristocrat Bernard Senac-Lagrange, who established a breed club and the first standard in 1923, ensuring its survival as a working dog worldwide.",
   featuresJa:
-    "グレート・ピレニーズはがっしりとした大型犬で、オスは体高70～80cm、メスは65～75cm、体重は55～75kgに及びます。長く厚い二重被毛は主に白く、頭部や体の一部にウルフグレーやタンの斑が入ることも。V字型の頭部に黒い鼻と垂れ耳、鋭く知的な表情が優雅さを際立たせます。後足に狼爪が二本ずつあり、力強く敏捷な体躯は山岳での護衛に適しています。被毛のボリュームが優しい印象を与えます。",
+    "グレート・ピレニーズはがっしりとした超大型犬で、オスは体高70～80cm、メスは65～75cm、体重は55～75kgに及びます。長く厚い二重被毛は主に白く、頭部や体の一部にウルフグレーやタンの斑が入ることも。V字型の頭部に黒い鼻と垂れ耳、鋭く知的な表情が優雅さを際立たせます。後足に狼爪が二本ずつあり、力強く敏捷な体躯は山岳での護衛に適しています。被毛のボリュームが優しい印象を与えます。",
   featuresEn:
-    "The Great Pyrenees is a robust large dog, with males standing 70-80 cm tall and females 65-75 cm, weighing 55-75 kg. It has a long, thick double coat primarily white, sometimes marked with wolf-grey or tan on the head and up to a third of the body. V-shaped head, black nose, drop ears, and an intelligent expression convey elegance. Double dewclaws on hind legs, strong yet agile build suited for mountain guarding. The voluminous coat gives a gentle impression.",
+    "The Great Pyrenees is a robust giant dog, with males standing 70-80 cm tall and females 65-75 cm, weighing 55-75 kg. It has a long, thick double coat primarily white, sometimes marked with wolf-grey or tan on the head and up to a third of the body. V-shaped head, black nose, drop ears, and an intelligent expression convey elegance. Double dewclaws on hind legs, strong yet agile build suited for mountain guarding. The voluminous coat gives a gentle impression.",
   traitsJa:
     "グレート・ピレニーズは穏やかで優しい気性を持ち、家族に深い愛情を注ぎます。独立心が強く、護衛本能から見知らぬ人や動物に警戒を示しますが、子どもや家畜には優しく接します。頑固な一面があり、一貫したリーダーシップあるしつけが欠かせません。鳴き声でテリトリーを守り、落ち着いた態度で家庭の守護者となります。精神的な刺激と適度な運動で、信頼できるコンパニオンに育ちます。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "badger", "silver", "tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["other", "piebald"],

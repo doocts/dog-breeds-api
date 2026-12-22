@@ -7,11 +7,12 @@ export default {
   maxHeight: 76,
   minWeight: 37,
   maxWeight: 62,
-  sizeSlug: "large",
+  sizeSlug: "giant",
+  kennelClubSizeSlug: "large",
   descriptionJa:
-    "クーバースはハンガリー原産の護畜犬です。純白の厚い被毛に覆われた堂々とした大型犬で、家畜を守る勇敢さと家族への深い忠誠心が特徴。知性が高く独立心も強い一方、適切な訓練で優れた家族犬となります。定期的な運動と社交化が欠かせません。耐寒性に優れ、広大な土地で活躍する姿が本来の姿です。",
+    "クーバースはハンガリー原産の護畜犬です。純白の厚い被毛に覆われた堂々とした超大型犬で、家畜を守る勇敢さと家族への深い忠誠心が特徴。知性が高く独立心も強い一方、適切な訓練で優れた家族犬となります。定期的な運動と社交化が欠かせません。耐寒性に優れ、広大な土地で活躍する姿が本来の姿です。",
   descriptionEn:
-    "The Kuvasz is a Hungarian livestock guardian dog. This majestic large breed features a thick white coat, bravery in protecting livestock, and profound loyalty to family. Intelligent and independent, they excel as family companions with proper training. Regular exercise and socialization are essential. They thrive in open spaces with excellent cold tolerance.",
+    "The Kuvasz is a Hungarian livestock guardian dog. This majestic giant breed features a thick white coat, bravery in protecting livestock, and profound loyalty to family. Intelligent and independent, they excel as family companions with proper training. Regular exercise and socialization are essential. They thrive in open spaces with excellent cold tolerance.",
   historyJa:
     "クーバースの起源は、9世紀頃にマジャール人がカルパチア盆地に持ち込んだ家畜保護犬に遡ります。15世紀にはマティアス王が護衛犬として多数飼育するなど、王侯貴族に重用されました。しかし、第二次世界大戦の終結までに、その忠誠心と防衛本能から敵兵に殺され、ハンガリー国内では30頭未満にまで激減し絶滅の危機に瀕しました。戦後、熱心なブリーダーたちの努力により復興しましたが、その過程でグレート・ピレニーズなど他犬種の血が導入された可能性も指摘されています。",
   historyEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "ivory-white", "cream"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

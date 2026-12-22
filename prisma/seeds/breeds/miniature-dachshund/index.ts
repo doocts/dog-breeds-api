@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ミニチュア・ダックスフントはドイツ原産の小型ハウンドで、長く低い体型と短い脚が特徴です。スムース、ロング、ワイアーの3種類の被毛を持ち、勇敢で好奇心旺盛な性格が魅力。元来アナグマ猟に使われた狩猟犬ですが、家族に愛される愛玩犬としても人気です。小柄ながら筋肉質で力強い体躯を持ち、胸囲30～35cmが標準サイズ。活発で警戒心が強く、しつけ次第で素晴らしいコンパニオンとなります。",
   descriptionEn:

@@ -7,19 +7,20 @@ export default {
   maxHeight: 76,
   minWeight: 45,
   maxWeight: 60,
-  sizeSlug: "large",
+  sizeSlug: "giant",
+  kennelClubSizeSlug: "large",
   descriptionJa:
-    "ブラック・ロシアン・テリアは大型で力強い作業犬です。重厚な骨格と粗い黒い被毛が特徴。勇気があり自信に満ち、知能も高い犬種です。守護と保護のために育種され、見知らぬ人に対して自然と警戒心を示します。ソ連時代に軍事用として開発された歴史を持ち、忠実で家族を守る本能が強い存在です。定期的な運動と被毛の手入れが欠かせません。経験ある飼い主に適した、頼もしいパートナーとなります。",
+    "ブラック・ロシアン・テリアは超大型で力強い作業犬です。重厚な骨格と粗い黒い被毛が特徴。勇気があり自信に満ち、知能も高い犬種です。守護と保護のために育種され、見知らぬ人に対して自然と警戒心を示します。ソ連時代に軍事用として開発された歴史を持ち、忠実で家族を守る本能が強い存在です。定期的な運動と被毛の手入れが欠かせません。経験ある飼い主に適した、頼もしいパートナーとなります。",
   descriptionEn:
-    "The Black Russian Terrier is a large, immensely powerful worker with heavy bone and coarse all-black coat. Known for courage, confidence, and intelligence, bred to guard and protect, naturally aloof with strangers. Developed in the Soviet Union for military use, with a strong instinct to protect family. Requires regular exercise and grooming. Ideal steady companion for experienced owners.",
+    "The Black Russian Terrier is a giant, immensely powerful worker with heavy bone and coarse all-black coat. Known for courage, confidence, and intelligence, bred to guard and protect, naturally aloof with strangers. Developed in the Soviet Union for military use, with a strong instinct to protect family. Requires regular exercise and grooming. Ideal steady companion for experienced owners.",
   historyJa:
     "ブラック・ロシアン・テリアは1950年代ごろ、ソ連の国営犬舎「レッド・スター」で開発されました。軍用多目的作業犬として、ジャイアント・シュナウザーを基礎に、エアデール・テリア、ロットワイラー、ニューファンドランド、コーカシアン・シェパード、ボルゾイ、グレート・デーンなど多数の犬種を交配。過酷な気候に耐え独立して働く犬が生まれ、軍施設や刑務所の警備で活躍しました。1984年にFCIで公認され、ソ連崩壊後は世界的にワーキングドッグやコンパニオンとして認知されています。",
   historyEn:
     "The Black Russian Terrier was developed in the USSR during the late 1940s and 1950s at the state-owned Red Star (Krasnaya Zvezda) Kennel. Created as a versatile military working dog, its lineage is a cross of about seventeen breeds, including the Giant Schnauzer, Airedale Terrier, Rottweiler, Newfoundland, Caucasian Shepherd Dog, and South Russian Shepherd Dog. Designed for harsh climates and independent work, it guarded military sites and prisons. The first breed standard was published in 1958 and adopted by the FCI in 1984. Post-Soviet era, it gained worldwide recognition as a working and companion dog.",
   featuresJa:
-    "ブラック・ロシアン・テリアは頑強で大型、バランスの取れた敏捷性と力強さを備えます。重い骨格と発達した筋肉が際立ち、体長は体高よりやや長いのが特徴です。被毛は黒一色か灰色の混じる黒の粗いダブルコートで、通常5～15cmにトリミングされ、顔には特徴的なひげと眉毛を形成します。肌は引き締まり弾力性があり、極寒にも耐えます。雄は力強くがっしり、雌はやや細身で、動きは滑らかで流れるような歩様を示します。",
+    "ブラック・ロシアン・テリアは頑強で超大型、バランスの取れた敏捷性と力強さを備えます。重い骨格と発達した筋肉が際立ち、体長は体高よりやや長いのが特徴です。被毛は黒一色か灰色の混じる黒の粗いダブルコートで、通常5～15cmにトリミングされ、顔には特徴的なひげと眉毛を形成します。肌は引き締まり弾力性があり、極寒にも耐えます。雄は力強くがっしり、雌はやや細身で、動きは滑らかで流れるような歩様を示します。",
   featuresEn:
-    "The Black Russian Terrier is robust, large, and powerful with large bones and well-developed muscles. Its body is slightly longer than tall. The hard, dense double coat is black or black with gray hairs, and should be trimmed to 5-15 cm, forming a characteristic beard and eyebrows on the face. Its tight, elastic skin helps it endure harsh climates. Males are massive and powerful, while females are slightly smaller. The breed moves with a smooth, fluid gait.",
+    "The Black Russian Terrier is robust, giant, and powerful with large bones and well-developed muscles. Its body is slightly longer than tall. The hard, dense double coat is black or black with gray hairs, and should be trimmed to 5-15 cm, forming a characteristic beard and eyebrows on the face. Its tight, elastic skin helps it endure harsh climates. Males are massive and powerful, while females are slightly smaller. The breed moves with a smooth, fluid gait.",
   traitsJa:
     "ブラック・ロシアン・テリアは落ち着き自信に満ち、勇気があり自己主張の強い性格です。知能が高く訓練適性に優れ、家族に深く忠実です。見知らぬ人には警戒し保護本能を発揮しますが、脅威が去れば落ち着きます。一人の人物と非常に強い絆を築くことが多く、施設などに預けられる環境にはなじみにくい側面があります。早期の社会化と一貫した指導が大切で、経験豊富な飼い主に最適な守護者です。子どもとの関わりは監視下で行うのが望ましいでしょう。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "black-with-gray-hairs"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

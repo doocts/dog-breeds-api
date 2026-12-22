@@ -7,7 +7,8 @@ export default {
   maxHeight: 72,
   minWeight: 20,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "イビザン・ハウンドはスペイン・バレアレス諸島原産の優雅なハウンドです。細身で長身の体躯に大きな立ち耳が特徴的。スムースとワイヤーの2種類の被毛を持ち、赤やファウン、白の組み合わせが美しい。速さと跳躍力に優れ、ウサギ狩りの名手として知られています。知能が高く家族思いですが、独立心も強い性格です。毎日たっぷりの運動を必要とする活発な犬種。穏やかで子犬のような遊び心が魅力です。",
   descriptionEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["cream", "fawn", "red", "white"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["solid", "bicolor"],

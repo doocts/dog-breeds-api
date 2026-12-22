@@ -7,7 +7,7 @@ export default {
   maxHeight: 50,
   minWeight: 22,
   maxWeight: 36,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "パティはタミル文明に由来するインド原産の在来犬種です。タミル語で家畜管理犬を意味するキダイ・ナアイ、キダーリ・ナアイとも呼ばれます。タミル地方の伝統的な牧羊犬として知られ、頑健な体格と実用性が特徴。主なケネルクラブからの公認はなく、希少な存在です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Patti dog originates from the Tamil Nadu region in India, with roots in the ancient Tamil civilization. It has long accompanied pastoral communities, used for herding sheep and managing livestock. Documented at places like the Anangu-Komba Conservation Center, it continues its traditional roles. Lacking recognition from major international kennel clubs, it remains largely unknown outside its native area. Maintaining purebred lines locally is a challenge.",
   featuresJa:
-    "パティは中型で背の高い体躯を持ち、体高は40〜50cm、体重22〜36kg程度です。被毛は短く、独特の質感があります。色はタン（薄茶）基調で、黒いマズルと白い足先が特徴的。耳は垂れ気味で、尾は細長く鞭状。頭部は中程度の長さで、脚は強靭に発達し、長時間の牧畜作業に適した持久力豊かな体型です。屋外生活に耐える頑丈さが際立ちます。",
+    "パティは大型で背の高い体躯を持ち、体高は40〜50cm、体重22〜36kg程度です。被毛は短く、独特の質感があります。色はタン（薄茶）基調で、黒いマズルと白い足先が特徴的。耳は垂れ気味で、尾は細長く鞭状。頭部は中程度の長さで、脚は強靭に発達し、長時間の牧畜作業に適した持久力豊かな体型です。屋外生活に耐える頑丈さが際立ちます。",
   featuresEn:
-    "The Patti is a medium-sized, tall dog standing 40-50cm at the shoulder and weighing 22-36kg. It has short hair with a unique texture. Coloration is primarily tan with a black muzzle and white paws. Ears are drop-style, tail long and whip-like. The head is moderately proportioned, legs strongly developed for endurance in herding tasks. Its sturdy build suits outdoor pastoral life.",
+    "The Patti is a large, tall dog standing 40-50cm at the shoulder and weighing 22-36kg. It has short hair with a unique texture. Coloration is primarily tan with a black muzzle and white paws. Ears are drop-style, tail long and whip-like. The head is moderately proportioned, legs strongly developed for endurance in herding tasks. Its sturdy build suits outdoor pastoral life.",
   traitsJa:
     "パティは忠実で勇敢な性格を持ち、牧畜民の生活を支える頼もしいパートナーです。知能が高く訓練しやすい一方、独立心も強いため、しっかりとしたしつけが大切。家族には穏やかで愛情深く、見知らぬ者には警戒心を示します。牧羊や家畜管理の本能が強く、活発な運動を好みます。屋外での作業に最適な忍耐力と集中力が魅力です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["tan", "black", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

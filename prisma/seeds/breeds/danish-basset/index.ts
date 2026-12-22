@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 8,
   maxWeight: 16,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ダニッシュ・バセットはデンマーク原産の短足セントハウンド犬種です。優れた嗅覚を活かした狩猟犬として開発され、希少な存在ながら独特の魅力を持っています。垂れ耳と頑丈な体躯が特徴で、穏やかな性格が家族に寄り添います。手入れのしやすさと持久力が評価されています。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Danish Basset was developed in the 20th century in Holstebro, Denmark, by breeder Fran Chris Chang Fransen. It incorporates bloodlines from the German Westphalian Dachsbracke, Swedish Småland Hound, and Swiss Bernese Basset to create a short-legged hound suited to local terrain. Also known as Danish Dachsbracke or Strellufstover, it was used primarily for tracking rabbits and foxes. It remains a rare breed under preservation in Denmark.",
   featuresJa:
-    "体高32〜38cm、体重8〜16kgの小型犬で、長方形の体型と短い脚が特徴です。短い滑らかな被毛は手入れしやすく、垂れ耳が印象的な大型頭部を持ちます。低姿勢の体躯は密林での追跡に適し、力強いシルエットがセントハウンドらしいバランスを保っています。頑丈な骨格ながら動きやすい構造です。",
+    "体高32〜38cm、体重8〜16kgの中型犬で、長方形の体型と短い脚が特徴です。短い滑らかな被毛は手入れしやすく、垂れ耳が印象的な大型頭部を持ちます。低姿勢の体躯は密林での追跡に適し、力強いシルエットがセントハウンドらしいバランスを保っています。頑丈な骨格ながら動きやすい構造です。",
   featuresEn:
-    "Standing 32-38 cm tall and weighing 8-16 kg, this small breed has a rectangular body and short legs. Its short, smooth coat is easy to maintain, with prominent drooping ears on a large head. The low-slung build suits tracking in dense brush, forming a powerful silhouette typical of scenthounds. Sturdy boning supports agile movement.",
+    "Standing 32-38 cm tall and weighing 8-16 kg, this medium-sized breed has a rectangular body and short legs. Its short, smooth coat is easy to maintain, with prominent drooping ears on a large head. The low-slung build suits tracking in dense brush, forming a powerful silhouette typical of scenthounds. Sturdy boning supports agile movement.",
   traitsJa:
     "穏やかで愛情深い性格を持ち、家族に忠実です。強い嗅覚狩猟本能から臭いに集中しやすいため、しつけには根気が必要です。独立心が強く頑固な一面もありますが、警戒心は低く穏やかな家庭犬として適します。他の犬とも良好な関係を築きやすいです。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

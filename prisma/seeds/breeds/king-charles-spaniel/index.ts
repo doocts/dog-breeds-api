@@ -7,11 +7,12 @@ export default {
   maxHeight: 29,
   minWeight: 3.6,
   maxWeight: 6.4,
-  sizeSlug: "toy",
+  sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "キング・チャールズ・スパニエルは、シルキーな長いコートが特徴の小型犬種です。穏やかで愛情深い性格を持ち、家族の一員として優れたコンパニオンとなります。平らな顔立ちに大きな丸い目、長い垂れ耳が愛らしい印象を与えます。主に4つの毛色があり、静かな環境での生活に適しています。ただし健康管理に注意が必要です。飼い主との強い絆を築き、常にそばにいたいと思う犬種です。初心者にも扱いやすい一面があります。",
   descriptionEn:
-    "The King Charles Spaniel is a small toy breed with a silky long coat. Known for its gentle and affectionate nature, it makes an excellent companion for families. Featuring a flat face, large round eyes, and long floppy ears, it has a charming appearance. Four main coat colors are recognized. It thrives in quiet environments but requires careful health monitoring. This breed forms strong bonds with owners and prefers constant companionship. Suitable even for novice owners.",
+    "The King Charles Spaniel is a small breed with a silky long coat. Known for its gentle and affectionate nature, it makes an excellent companion for families. Featuring a flat face, large round eyes, and long floppy ears, it has a charming appearance. Four main coat colors are recognized. It thrives in quiet environments but requires careful health monitoring. This breed forms strong bonds with owners and prefers constant companionship. Suitable even for novice owners.",
   historyJa:
     "キング・チャールズ・スパニエルは、16世紀に東アジアからヨーロッパに伝わった小型スパニエルが起源とされます。メアリー1世の時代から王族に愛され、特にチャールズ2世が常に連れていたことからその名が付きました。19世紀のヴィクトリア朝時代には、パグなどとの交配により顔を短くすることが流行し、本来の姿が失われかけました。20世紀初頭、よりマズルの長い犬種を復元する動きからキャバリア・キング・チャールズ・スパニエルが誕生。1903年に英国ケネルクラブが4つのトイ・スパニエル種を統合し、1945年に正式な犬種として認められ、現在も人気の愛玩犬です。",
   historyEn:
@@ -19,7 +20,7 @@ export default {
   featuresJa:
     "体高23〜29cm、体重3.6〜6.4kgの小型犬です。コートはシルキーな長毛で、Blenheim（栗色と白）、トライカラー（黒・白・タン）、ブラック・アンド・タン、ルビーの4つの毛色があります。大きなドーム型の頭部と、上向きの短いマズルが特徴で、マズルの長さには個体差が見られます。目は大きく、暗褐色の丸い形をしています。耳は低い位置にあり、飾り毛が豊富です。体型はコビー（ずんぐりした体型）で脚は短め。定期的な被毛の手入れが大切です。",
   featuresEn:
-    "Standing 23-29 cm tall and weighing 3.6-6.4 kg, this toy breed has a silky long coat in four distinct color patterns: Blenheim (chestnut and white), Tricolour (black, white, and tan), Black and Tan, and Ruby (solid red). A key feature is its large, domed head and short, upturned muzzle, which can vary significantly in length between individuals. The eyes are large, dark brown, and round. Its long, low-set ears are covered in feathering. The body is cobby with short legs, contributing to its charming appearance. Regular grooming is essential to maintain its coat.",
+    "Standing 23-29 cm tall and weighing 3.6-6.4 kg, this small breed has a silky long coat in four distinct color patterns: Blenheim (chestnut and white), Tricolour (black, white, and tan), Black and Tan, and Ruby (solid red). A key feature is its large, domed head and short, upturned muzzle, which can vary significantly in length between individuals. The eyes are large, dark brown, and round. Its long, low-set ears are covered in feathering. The body is cobby with short legs, contributing to its charming appearance. Regular grooming is essential to maintain its coat.",
   traitsJa:
     "家族に対しては非常に愛情深く、穏やかな性格の犬種です。子供や他のペットとも良好な関係を築けますが、見知らぬ人には少し距離を置くことがあります。物静かで落ち着いており、運動量も少ないためアパートでの生活や高齢者のパートナーとしても最適です。知能が高く、優しい性質を持っています。孤独を嫌い、長時間ひとりで過ごすことには向きません。遊び好きでありながら、膝の上でくつろぐことを好み、その顔の構造から大きないびきをかくことでも知られています。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "brown",

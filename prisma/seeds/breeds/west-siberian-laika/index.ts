@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ウエスト・シベリアン・ライカはロシアの西シベリア原産のスパイツ系狩猟犬です。厚い二重被毛が特徴で、厳しい寒冷地での狩猟に適しています。ヘラジカやクマなどの大型獣から小動物まで幅広く追跡・樹上させる能力を持ちます。勇敢で忠実な性格ながら、見知らぬ人には警戒心が強いです。高い知能と運動量を必要とするため、経験ある飼い主向き。適切な訓練で優れた家族犬にもなります。",
   descriptionEn:
@@ -25,7 +25,7 @@ export default {
   traitsEn:
     "Deeply affectionate and loyal to its family, the West Siberian Laika is a 'bark pointer,' using its voice to alert hunters to the location of game. This instinct makes it naturally vocal. It is wary of strangers and can be protective, showing a strong hunting drive and keen senses. Intelligent and independent yet eager to please, it is trainable but requires significant mental stimulation and physical exercise. Suppressing its natural tendency to bark can lead to stress and behavioral issues.",
   healthJa:
-    "特異な遺伝性疾患の報告は限定的ですが、大型犬に一般的な関節疾患や、厚い被毛が湿気で蒸れることによる皮膚炎には注意が必要です。その他、眼疾患や心臓系のトラブルも考慮すべきでしょう。寒冷地に適応した犬種のため、温暖な気候では熱中症対策が欠かせません。定期的な健康診断と適度な運動で頑健さを維持し、繁殖の際は親犬の健康状態を確認することが大切です。",
+    "特異な遺伝性疾患の報告は限定的ですが、関節疾患や、厚い被毛が湿気で蒸れることによる皮膚炎には注意が必要です。その他、眼疾患や心臓系のトラブルも考慮すべきでしょう。寒冷地に適応した犬種のため、温暖な気候では熱中症対策が欠かせません。定期的な健康診断と適度な運動で頑健さを維持し、繁殖の際は親犬の健康状態を確認することが大切です。",
   healthEn:
     "While generally a robust breed, specific genetic data is limited. Potential concerns include joint diseases like hip dysplasia and dermatitis, which can occur if the dense undercoat remains damp. Like other breeds, eye and heart conditions should be monitored. Its thick coat is suited for cold, so care must be taken to prevent overheating in warm climates. Regular check-ups and health certifications for breeding parents are recommended.",
   notesJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "silver", "red", "black", "fawn", "wolf-grey"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["solid", "tan", "piebald", "sable"],

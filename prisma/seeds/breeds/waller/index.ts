@@ -7,7 +7,7 @@ export default {
   maxHeight: 65,
   minWeight: 26,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ウォーラーはドイツのヴェスターヴァルト地方原産の若い牧羊犬です。活発で知的な性格が魅力で、家族との絆を深く築きながら強い仕事意欲を示します。健康と性格を重視した独自の育種プログラムにより、多様な外見を持ちつつ頑健な体質を保っています。初心者にも適したコントロールしやすく、喜びに満ちたパートナーとして活躍します。屋外活動を好み、知的な遊びにも熱心に応じます。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "Breeding of the Waller began in 1994 in Germany's Westerwald region, named after the local nickname for inhabitants. Using Briard and Australian Shepherd as foundation breeds, the goal was a healthy, well-tempered family dog. Not recognized by the FCI, the 1st Wäller Club of Germany oversees breeding, prioritizing genetic diversity over appearance to avoid inbreeding and promote vitality.",
   featuresJa:
-    "中型で洗練された体型を持ち、オスは体高55〜65cm、メスは50〜60cm、体重はそれぞれ27〜30kg、26〜29kgです。被毛は中長毛からほぼ短毛まで、滑らか、ウェーブ、またはシャギー状と多様。密生した毛並みが活動的なシルエットを隠し、抱き心地の良い印象を与えます。運動神経に優れ、日常のあらゆる活動でバランスの取れた動きを見せます。健康的なプロポーションが、牧羊犬らしい敏捷性と優雅さを兼ね備えています。",
+    "大型で洗練された体型を持ち、オスは体高55〜65cm、メスは50〜60cm、体重はそれぞれ27〜30kg、26〜29kgです。被毛は中長毛からほぼ短毛まで、滑らか、ウェーブ、またはシャギー状と多様。密生した毛並みが活動的なシルエットを隠し、抱き心地の良い印象を与えます。運動神経に優れ、日常のあらゆる活動でバランスの取れた動きを見せます。健康的なプロポーションが、牧羊犬らしい敏捷性と優雅さを兼ね備えています。",
   featuresEn:
-    "Medium-sized and elegant, males stand 55-65 cm at the withers, females 50-60 cm, with weights of 27-30 kg and 26-29 kg respectively. Coat varies from medium to long, all colors, smooth, wavy, or shaggy. Dense fur conceals a dynamic, athletic build, giving a cuddly appearance that belies its balanced, animated movement inherited from herding lines.",
+    "Large and elegant, males stand 55-65 cm at the withers, females 50-60 cm, with weights of 27-30 kg and 26-29 kg respectively. Coat varies from medium to long, all colors, smooth, wavy, or shaggy. Dense fur conceals a dynamic, athletic build, giving a cuddly appearance that belies its balanced, animated movement inherited from herding lines.",
   traitsJa:
     "明るく制御しやすく、喜びに満ちた性格です。人懐っこく、飼い主の願いに喜んで応じる強い意志を持ち、褒め言葉でモチベーションが上がります。知能が高く、持久力があり、知育ゲームやトリックの学習を楽しみます。家族に忠実で、屋外活動を共に好む活発さがあります。ストレス耐性が高く、環境適応力に優れています。適切な刺激を与えれば、感謝深い理想的な家庭犬となります。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["cream", "fawn", "silver", "red", "tan", "white", "yellow"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

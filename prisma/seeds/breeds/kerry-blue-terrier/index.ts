@@ -8,6 +8,7 @@ export default {
   minWeight: 10,
   maxWeight: 15,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ケリー・ブルー・テリアはアイルランド原産のテリア犬種です。特徴的な青みがかった柔らかい巻き毛が魅力で、筋肉質でコンパクトな体格を持ちます。忠実で活発、家族に愛情深い性格が人気です。農場犬として多才に活躍した歴史を持ち、現在は家庭犬やショードッグとして親しまれています。定期的なグルーミングと十分な運動が欠かせません。",
   descriptionEn:

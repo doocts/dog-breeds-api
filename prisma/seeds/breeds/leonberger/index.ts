@@ -8,6 +8,7 @@ export default {
   minWeight: 45,
   maxWeight: 77,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "ドイツ原産のレオンベルガーは、ライオンのようなたてがみと黒いマスクが印象的な超大型犬です。穏やかで家族思いの性格を持ち、知性と忠誠心に富んでいます。水かきのある足で優れた泳ぎ手でもあり、作業犬やファミリードッグとして活躍します。しっかりとした社会化と訓練が鍵。遺伝疾患への注意も必要です。",
   descriptionEn:

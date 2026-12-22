@@ -7,19 +7,20 @@ export default {
   maxHeight: 39,
   minWeight: 9,
   maxWeight: 13,
-  sizeSlug: "small",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
-    "アメリカン・コッカー・スパニエルは、陽気で愛情深い性格が魅力の小型犬種です。長い垂れ耳とシルキーな被毛が特徴的で、家族の一員として穏やかな日常を共に過ごせます。定期的なブラッシングと耳のケアが欠かせず、適度な運動で健康を保てます。知能が高くしつけやすいため、初心者にもおすすめです。狩猟本能を残しつつ、現代ではコンパニオンとして人気を集めています。子どもや他のペットとも仲良く、温かな家庭環境にぴったりです。",
+    "アメリカン・コッカー・スパニエルは、陽気で愛情深い性格が魅力の中型犬種です。長い垂れ耳とシルキーな被毛が特徴的で、家族の一員として穏やかな日常を共に過ごせます。定期的なブラッシングと耳のケアが欠かせず、適度な運動で健康を保てます。知能が高くしつけやすいため、初心者にもおすすめです。狩猟本能を残しつつ、現代ではコンパニオンとして人気を集めています。子どもや他のペットとも仲良く、温かな家庭環境にぴったりです。",
   descriptionEn:
-    "The American Cocker Spaniel is a cheerful and affectionate small dog breed with distinctive long, floppy ears and a silky coat. They make excellent family companions, requiring regular brushing and ear care. Intelligent and easy to train, they suit beginners well. Retaining hunting instincts, they thrive as modern companions, getting along with children and other pets in warm home environments.",
+    "The American Cocker Spaniel is a cheerful and affectionate medium-sized dog breed with distinctive long, floppy ears and a silky coat. They make excellent family companions, requiring regular brushing and ear care. Intelligent and easy to train, they suit beginners well. Retaining hunting instincts, they thrive as modern companions, getting along with children and other pets in warm home environments.",
   historyJa:
     "アメリカン・コッカー・スパニエルの祖先はスペインの猟犬で、1620年にメイフラワー号でアメリカ大陸に渡った犬がその起源とされます。19世紀後半、ウッドコック猟のためにイギリスから輸入されたイングリッシュ・コッカー・スパニエルを基に、アメリカで独自の犬種として発展しました。1878年には「キャプテン」という名の犬がAKCに初登録され、1881年には犬種クラブが設立。1946年にイングリッシュ種とは別の犬種として正式に認定されました。1940年代、50年代、そして80年代にはアメリカで最も人気の犬種となり、トルーマンやニクソンといった大統領にも愛された歴史を持ちます。ウェストミンスター展で4度のベストインショーに輝くなど、ショーの世界でも高く評価されています。",
   historyEn:
     "The American Cocker Spaniel's ancestry traces back to Spanish hunting dogs, with the first spaniels arriving in America on the Mayflower in 1620. The breed developed in the United States during the late 19th century from English Cocker Spaniels imported for hunting woodcock. The first Cocker Spaniel, a dog named Captain, was registered with the AKC in 1878, and the American Spaniel Club was formed in 1881. By the 1920s, American breeders had developed a distinct type, and in 1946, the AKC officially recognized it as a separate breed from its English cousin. The breed's popularity soared, making it the most popular in the U.S. during the 1940s, 50s, and again in the 80s. It has been owned by presidents like Truman and Nixon and has won Best in Show at Westminster four times.",
   featuresJa:
-    "体高はオス約39cm、メス約37cm、体重5〜13kgの小型犬です。丸みを帯びた頭部に大きな瞳、長い垂れ耳が愛らしい表情を際立たせます。被毛は中長のシルキーな質感で、白・黒・茶・ベージュ・灰色・赤などの多彩な色合いが魅力。密生したアンダーコートがあり、藪の中を駆け抜ける狩猟適性を保っています。優雅な体躯と活発な動きが調和し、家庭犬としての洗練された美しさを感じさせます。",
+    "体高はオス約39cm、メス約37cm、体重5〜13kgの中型犬です。丸みを帯びた頭部に大きな瞳、長い垂れ耳が愛らしい表情を際立たせます。被毛は中長のシルキーな質感で、白・黒・茶・ベージュ・灰色・赤などの多彩な色合いが魅力。密生したアンダーコートがあり、藪の中を駆け抜ける狩猟適性を保っています。優雅な体躯と活発な動きが調和し、家庭犬としての洗練された美しさを感じさせます。",
   featuresEn:
-    "Standing about 39 cm for males and 37 cm for females, with weights of 5-13 kg, this small dog has a rounded head, large expressive eyes, and long floppy ears. The medium-length silky coat comes in colors like white, black, brown, beige, gray, and red. Dense undercoat supports its flushing heritage, blending elegant form with lively movement for refined companion appeal.",
+    "Standing about 39 cm for males and 37 cm for females, with weights of 5-13 kg, this medium-sized dog has a rounded head, large expressive eyes, and long floppy ears. The medium-length silky coat comes in colors like white, black, brown, beige, gray, and red. Dense undercoat supports its flushing heritage, blending elegant form with lively movement for refined companion appeal.",
   traitsJa:
     "明るく陽気で、人懐っこい性格が最大の魅力です。家族への愛情が深く、常に寄り添いたがります。遊び好きで活発ながら、穏やかで優しい一面も持ち、子どもや他犬とも良好な関係を築けます。知能が高く褒め言葉に敏感で、ポジティブなしつけが効果的です。また、「食いしん坊」と言われるほど食べ物への関心が強く、しつけに活かすこともできます。甘えん坊ゆえに孤独を嫌い、不安を感じやすい傾向があるため、毎日の散歩と精神的な交流で、バランスの取れた幸せなパートナーとなります。",
   traitsEn:
@@ -56,7 +57,7 @@ export default {
   newZealandKennelClubSlug: "gundogs",
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "silver", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

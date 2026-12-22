@@ -7,7 +7,7 @@ export default {
   maxHeight: 43,
   minWeight: 7,
   maxWeight: 14,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "シベリア極東地方原産のノースイースタリー・ホーリング・ライカは、ロシアン・ライカの一種です。古くから地元で猟犬として活躍し、厳しい自然環境に適応した頑強な体格が特徴。狩猟能力の高さと耐久力で知られています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

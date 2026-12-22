@@ -38,7 +38,7 @@ const runCounted = async (query: string): Promise<CountedRun> => {
 
 /** A fragment, as clients write it: the relations must be found through it. */
 const RELATIONS = `fragment Relations on Breed {
-  size { slug } country { slug } role { slug } body { slug }
+  size { slug } kennelClubSize { slug } country { slug } role { slug } body { slug }
   media { url } aliases { nameEn } diseases { edges { node { slug name } } }
   colors { edges { node { slug } } } ears { totalCount } eyes { totalCount }
   patterns { totalCount } tails { totalCount }
@@ -66,6 +66,9 @@ beforeAll(async () => {
       `INSERT INTO "Body" (id, nameEn, nameJa, slug) VALUES (1, 'Square', '四角', 'square')`,
     ),
     env.DB.prepare(
+      `INSERT INTO "Size" (id, nameEn, nameJa, slug) VALUES (2, 'Medium', '中型', 'medium')`,
+    ),
+    env.DB.prepare(
       `INSERT INTO "Disease" (id, nameEn, nameJa, slug) VALUES (1, 'Hip dysplasia', '股関節形成不全', 'hip-dysplasia')`,
     ),
   ];
@@ -73,8 +76,8 @@ beforeAll(async () => {
     const slug = `breed-${id}`;
     statements.push(
       env.DB.prepare(
-        `INSERT INTO "Breed" (id, nameEn, nameJa, slug, countrySlug, sizeSlug, bodySlug)
-         VALUES (?, ?, ?, ?, 'japan', 'small', 'square')`,
+        `INSERT INTO "Breed" (id, nameEn, nameJa, slug, countrySlug, sizeSlug, kennelClubSizeSlug, bodySlug)
+         VALUES (?, ?, ?, ?, 'japan', 'small', 'medium', 'square')`,
       ).bind(id, slug, slug, slug),
       env.DB.prepare(`INSERT INTO "_BreedToColor" ("A", "B") VALUES (?, 1)`).bind(id),
       env.DB.prepare(`INSERT INTO "BreedAlias" (nameEn, breedSlug) VALUES (?, ?)`).bind(
@@ -114,6 +117,7 @@ describe("database queries of a breed list", () => {
     expect(breeds.find((breed) => breed.slug === "breed-1299")).toEqual({
       slug: "breed-1299",
       size: { slug: "small" },
+      kennelClubSize: { slug: "medium" },
       country: { slug: "japan" },
       role: null,
       body: { slug: "square" },
@@ -128,6 +132,7 @@ describe("database queries of a breed list", () => {
     });
     expect(breeds.find((breed) => breed.slug === "poodle")).toMatchObject({
       size: null,
+      kennelClubSize: null,
       media: [],
       aliases: [],
       diseases: { edges: [] },

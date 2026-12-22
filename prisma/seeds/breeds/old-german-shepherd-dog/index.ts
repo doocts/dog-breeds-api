@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 15,
   maxWeight: 30,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "オールド・ジャーマン・シェパード・ドッグはドイツ原産の希少な牧羊犬です。かつての優秀な作業犬として知られ、ジャーマン・シェパード・ドッグの原種にあたります。知性と忠誠心に優れ、牧羊や牧牛に適した能力を発揮します。地域ごとのバリエーションが見られましたが、能力重視の繁殖が特徴です。現代でも一部でその血統が守られています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "silver", "red", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

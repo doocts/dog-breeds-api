@@ -7,7 +7,8 @@ export default {
   maxHeight: 63,
   minWeight: 20,
   maxWeight: 27,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "フレンチ・スパニエルはフランスとカナダ原産の優れた狩猟犬種です。穏やかで愛情深く、家族の良き伴侶となります。ポインティングとリトリービングに秀で、フィールドでも家庭でも活躍します。筋肉質でエレガントな体躯を持ち、白地に茶色のマークが入った美しい被毛が特徴。知性が高く訓練しやすく、活発な運動を好みます。子どもや他の犬とも上手に付き合い、忠実なパートナーとして信頼されます。",
   descriptionEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["tan", "bicolor"],

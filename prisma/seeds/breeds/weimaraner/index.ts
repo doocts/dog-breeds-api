@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 40,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ワイマラナーはドイツ原産の狩猟犬種です。美しい銀灰色の被毛と優雅な体躯が特徴で、グレーゴーストとも呼ばれます。高い運動能力と知能を持ち、活発な性格が魅力です。十分な運動と精神的な刺激を与えることで、忠実で愛情深いパートナーとなります。家族の一員として迎えるには、アクティブな生活が欠かせません。",
   descriptionEn:

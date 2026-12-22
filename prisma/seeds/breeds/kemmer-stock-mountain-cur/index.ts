@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 18,
   maxWeight: 45,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "テネシー州原産のケマー・ストック・マウンテン・カーは、優れた狩猟能力を持つツリーイング・ドッグです。リス狩猟に特化した系統で、勇敢さと知能の高さが特徴。家族の守護者としても信頼できます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["yellow", "black", "blue"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

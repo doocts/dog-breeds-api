@@ -7,7 +7,7 @@ export default {
   maxHeight: 31,
   minWeight: 3.6,
   maxWeight: 6.3,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "プリンス・チャールズ・スパニエルは、英国原産の小型トイ犬種です。キング・チャールズ・スパニエルに含まれる4つの毛色バリエーションの一つで、トライカラーの被毛が特徴。シルキーな長毛を持ち、丸い頭部と大きな暗い目、短いマズルが優美な表情を生み出します。穏やかで愛情深い性格が魅力で、家族のそばで静かに寄り添うコンパニオンとして適しています。運動量は少なく室内生活にぴったりですが、狩猟本能が残るため小動物に注意が必要です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],

@@ -8,6 +8,7 @@ export default {
   minWeight: 28,
   maxWeight: 37,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "スピノーネ・イタリアーノはイタリア原産の古い狩猟犬種です。粗く厚いワイヤー状の被毛が特徴で、どんな地形でも活躍する万能型。穏やかで愛情深く、家族に寄り添う優しい性格が魅力です。耐久力があり、冷たい水や藪の中でも果敢に働く姿は頼もしい存在。社交的で忍耐強く、子どもや他の動物とも上手く暮らせます。適度な運動と一貫したしつけで、素晴らしいコンパニオンとなります。",
   descriptionEn:

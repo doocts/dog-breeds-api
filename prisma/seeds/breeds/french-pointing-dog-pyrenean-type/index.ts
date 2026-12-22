@@ -7,13 +7,14 @@ export default {
   maxHeight: 58,
   minWeight: 17,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "フレンチ・ピレニアン・ポインターは、フランス原産の優れた狩猟犬です。細身で敏捷な体躯を持ち、美しい斑点模様の被毛が特徴。穏やかで愛情深い性格から、家族の良き伴侶としても人気があります。高い運動欲求を満たすことが大切です。",
   descriptionEn:
     "The French Pointing Dog Pyrenean Type is a French hunting dog known for its slim, agile build and beautiful speckled coat. Gentle and affectionate, it makes an excellent family companion while excelling in the field with its energetic hunting abilities.",
   historyJa:
-    "この犬種は15世紀頃からフランス南部、特にピレネー地方で狩猟犬として活躍してきました。古いガンドッグの血統を受け継ぎ、19世紀末にガスクーニュ型とピレネー型の2系統に分かれました。ピレネー型は小型で速く、狩猟家に愛される存在です。現在もフランスで人気のポインターとして知られています。",
+    "この犬種は15世紀頃からフランス南部、特にピレネー地方で狩猟犬として活躍してきました。古いガンドッグの血統を受け継ぎ、19世紀末にガスクーニュ型とピレネー型の2系統に分かれました。ピレネー型はより小型で速く、狩猟家に愛される存在です。現在もフランスで人気のポインターとして知られています。",
   historyEn:
     "Originating in southern France around the 15th century, this breed descends from ancient gun dogs. By the late 19th century, it split into Gascogne (larger) and Pyrenean (smaller, faster) types. The Pyrenean type remains popular among French hunters and has gained fans abroad.",
   featuresJa:
@@ -56,7 +57,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 14,
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["roan", "parti", "tan"],

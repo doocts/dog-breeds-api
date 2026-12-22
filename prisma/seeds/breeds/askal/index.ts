@@ -60,7 +60,7 @@ export default {
   originJa: "フィリピン",
   originEn: "Philippines",
   diseaseSlugs: [],
-  sizeSlug: "large",
+  sizeSlug: "medium",
   roleSlug: "other",
   coatSlug: "short",
   earSlugs: ["other"],
@@ -85,5 +85,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

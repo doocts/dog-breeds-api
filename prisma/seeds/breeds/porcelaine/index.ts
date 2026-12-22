@@ -7,7 +7,8 @@ export default {
   maxHeight: 58,
   minWeight: 25,
   maxWeight: 28,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ポルスレーヌはフランス原産のセントハウンドで、優れた嗅覚と美しい白い被毛が特徴です。狩猟犬として小型獣を追うのに適し、家族の伴侶としても穏やかで愛情深い性格が魅力。活動的な日常を好み、十分な運動で健康を保てます。短い毛並みのお手入れは簡単ですが、持久力の高さから長時間の散歩が欠かせません。珍しい犬種ゆえに、飼い主は専門知識を深めると良いでしょう。",
   descriptionEn:
@@ -17,9 +18,9 @@ export default {
   historyEn:
     "The Porcelaine is an old French hound with origins debated between the 17th and 18th centuries in the Franche-Comté region. One theory suggests it descends from the royal King's White Hounds, crossed with the Talbot Hound, Billy, and Harrier. Another points to English Harriers, Swiss Laufhounds, and the extinct Montaimboeuf. The breed nearly vanished during the French Revolution but was meticulously reconstructed in the 19th century using Swiss hounds and Billys. Prized for its keen scenting ability, it was traditionally used to hunt hares, roe deer, and boar. Its name, meaning 'porcelain,' refers to its shiny, statuette-like coat.",
   featuresJa:
-    "ポルスレーヌは中型で優雅な体躯を持ち、体高53～58cm、体重25～28kg程度です。被毛は非常に短く、光沢のある白地にオレンジやレモンの斑が入ることがあります。肌の黒い斑点が透けて見えるのも特徴です。鼻は黒く鼻孔が広く、耳は長く垂れています。目は暗色で表情豊か。首は長く、喉元にはわずかなデューラップ（たるみ）が見られます。すらりとした長い脚を持ち、尾は付け根が太く先細りになります。持久力に富み、群れでの狩猟を得意とします。",
+    "ポルスレーヌは大型で優雅な体躯を持ち、体高53～58cm、体重25～28kg程度です。被毛は非常に短く、光沢のある白地にオレンジやレモンの斑が入ることがあります。肌の黒い斑点が透けて見えるのも特徴です。鼻は黒く鼻孔が広く、耳は長く垂れています。目は暗色で表情豊か。首は長く、喉元にはわずかなデューラップ（たるみ）が見られます。すらりとした長い脚を持ち、尾は付け根が太く先細りになります。持久力に富み、群れでの狩猟を得意とします。",
   featuresEn:
-    "The Porcelaine is a medium-sized, elegant hound standing 53-58 cm tall and weighing 25-28 kg. It has a short, fine white coat, sometimes with orange or lemon spots, and the skin's black mottling is often visible through the fur. Key features include a black nose with wide nostrils, long drooping ears, and dark, expressive eyes. A long neck with a slight dewlap leads to a lean body with long legs. The tail is thick at the base and tapers to a point. Bred for endurance, it hunts in packs with a superior scenting ability.",
+    "The Porcelaine is a large, elegant hound standing 53-58 cm tall and weighing 25-28 kg. It has a short, fine white coat, sometimes with orange or lemon spots, and the skin's black mottling is often visible through the fur. Key features include a black nose with wide nostrils, long drooping ears, and dark, expressive eyes. A long neck with a slight dewlap leads to a lean body with long legs. The tail is thick at the base and tapers to a point. Bred for endurance, it hunts in packs with a superior scenting ability.",
   traitsJa:
     "ポルスレーヌは活発で独立心の強い猟犬で、飼い主の指示がなくても獲物を追跡できるよう育種されてきました。狩猟時には集中力を発揮しますが、家庭では愛情深く穏やかで、室内では驚くほど静かに過ごします。早期に社会化すれば、子供や他の犬とも良好な関係を築けるでしょう。追跡中は美しい鳴き声を上げますが、家では物静かです。知能が高く訓練に応じやすいものの、その持久力を満たすには十分な運動が不可欠です。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "fawn", "orange", "lemon"],
   eyeSlugs: ["black", "brown"],
   patternSlugs: ["solid", "spot", "ticked"],

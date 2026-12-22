@@ -7,11 +7,11 @@ export default {
   maxHeight: 58,
   minWeight: 28,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
-    "アルトワ・ハウンドはフランス北部原産のセントハウンドです。鋭い嗅覚を活かしたパックハンティングに特化した中型犬種で、ウサギやノロジカ、シカ、イノシシなどを追います。穏やかで家族思いの性格を持ち、狩猟の場では勇敢に活躍します。持久力が高く、群れで協調して働く習性があります。短毛で手入れが簡単な点も魅力です。現在は希少な犬種ですが、狩猟犬としての伝統を保っています。",
+    "アルトワ・ハウンドはフランス北部原産のセントハウンドです。鋭い嗅覚を活かしたパックハンティングに特化した大型犬種で、ウサギやノロジカ、シカ、イノシシなどを追います。穏やかで家族思いの性格を持ち、狩猟の場では勇敢に活躍します。持久力が高く、群れで協調して働く習性があります。短毛で手入れが簡単な点も魅力です。現在は希少な犬種ですが、狩猟犬としての伝統を保っています。",
   descriptionEn:
-    "The Artois Hound is a scent hound originating from northern France. This medium-sized breed excels in pack hunting, tracking small game like hares, roe deer, deer, and wild boar with its keen sense of smell. It has a calm and family-oriented temperament, showing bravery in the field. Known for high stamina and pack coordination, it has a short coat that's easy to maintain. Though rare today, it preserves its hunting heritage.",
+    "The Artois Hound is a scent hound originating from northern France. This large breed excels in pack hunting, tracking small game like hares, roe deer, deer, and wild boar with its keen sense of smell. It has a calm and family-oriented temperament, showing bravery in the field. Known for high stamina and pack coordination, it has a short coat that's easy to maintain. Though rare today, it preserves its hunting heritage.",
   historyJa:
     "アルトワ・ハウンドの歴史は少なくとも17世紀まで遡り、1609年の書簡にもその名が記されています。フランスのアルトワ地方で育種され、アンリ4世やルイ13世にも寵愛されました。19世紀にイギリスの猟犬との交雑が進み純血性が失われかけ、ル・クートゥール・ド・カントルーのような専門家が純血種の希少性を指摘。エルネスト・ルヴェールなどのブリーダーが復元を試みました。世界大戦で個体数が激減しましたが、1970年代にオードレシー氏を中心とする愛好家が、コンデ公の血統を含む僅かな個体を基に再構築に成功。現在はフランスで狩猟犬として飼育されています。",
   historyEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 12,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "fawn", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],

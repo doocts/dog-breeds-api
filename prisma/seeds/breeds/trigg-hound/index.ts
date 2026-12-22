@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 16,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "トリッグ・ハウンドはアメリカン・フォックスハウンドの変種で、ケンタッキー州で開発された狩猟犬です。優れた嗅覚と持久力を持ち、キツネ狩りに特化しています。長く垂れた耳、短い滑らかな被毛が特徴で、主に集団での狩猟に用いられます。家庭犬としては珍しく、エネルギッシュな性格から活発な飼い主に適します。忠実で賢く、しつけ次第で優れたパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "tan", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

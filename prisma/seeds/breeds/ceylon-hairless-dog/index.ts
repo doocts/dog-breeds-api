@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 16,
   maxWeight: 43,
-  sizeSlug: "small",
+  sizeSlug: "large",
   descriptionJa:
     "セイロン・ヘアレス・ドッグはスリランカ原産の希少な無毛犬種です。遺伝的突然変異による滑らかな肌が特徴で、古代から現地で特別な存在として扱われてきました。活発で忠実な性格を持ち、家族に深い愛情を示します。無毛ゆえの皮膚ケアが飼育のポイント。温かい気候を好み、運動を十分に与えることで健康を保てます。主要な血統登録団体からの認定はなく、保存が課題となっています。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Ceylon Hairless Dog originates from Sri Lanka (formerly Ceylon). Indigenous people used it for hunting, pest control, and companionship over centuries. Genetic mutation caused hairlessness, creating its distinctive look. Sri Lankan lore reveres it as sacred. It lacks formal recognition from major kennel clubs, limiting global awareness. Today, its rarity draws attention to preservation needs. Confirmed existence outside origin is scarce, placing it at extinction risk.",
   featuresJa:
-    "完全無毛の滑らかな肌が最大の特徴です。体高56〜66cm、体重16〜43kgの中型犬で、細長い長方形ボディに長い脚が印象的。頭部は細長く、立ち耳を持ちます。尾にはわずかなブラシ状毛が生える場合も。肌色は黒、灰色、ピンク調で、しわが少なく引き締まった体躯。スリランカの熱帯環境に適応したスリムなシルエットが美しく、優雅な動きを見せます。",
+    "完全無毛の滑らかな肌が最大の特徴です。体高56〜66cm、体重16〜43kgの大型犬で、細長い長方形ボディに長い脚が印象的。頭部は細長く、立ち耳を持ちます。尾にはわずかなブラシ状毛が生える場合も。肌色は黒、灰色、ピンク調で、しわが少なく引き締まった体躯。スリランカの熱帯環境に適応したスリムなシルエットが美しく、優雅な動きを見せます。",
   featuresEn:
-    "Completely hairless with smooth skin as the hallmark trait. Measuring 56-66 cm in height and 16-43 kg, it's a medium-sized dog with a slender rectangular body and long legs. The head is elongated with erect ears. The tail may have slight brush hair. Skin tones include black, gray, and pink, with minimal wrinkles and a taut build. Adapted to Sri Lanka's tropics, it exhibits an elegant, streamlined silhouette and graceful movement.",
+    "Completely hairless with smooth skin as the hallmark trait. Measuring 56-66 cm in height and 16-43 kg, it's a large dog with a slender rectangular body and long legs. The head is elongated with erect ears. The tail may have slight brush hair. Skin tones include black, gray, and pink, with minimal wrinkles and a taut build. Adapted to Sri Lanka's tropics, it exhibits an elegant, streamlined silhouette and graceful movement.",
   traitsJa:
     "活発で好奇心旺盛、家族への忠実さが際立ちます。スリランカ先住民との共生から強い絆を形成し、警戒心を持ちつつしつけで穏やかになります。狩猟本能が残るため運動量を確保。賢く学習意欲が高く、トレーニングに応じやすい性格です。無毛のため寒さに弱く、温かい環境を好みます。室内飼育に向き、適度な刺激で幸せを感じる優等生です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

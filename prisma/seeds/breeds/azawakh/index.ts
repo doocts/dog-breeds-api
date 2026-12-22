@@ -7,7 +7,8 @@ export default {
   maxHeight: 74,
   minWeight: 15,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "アザワクは西アフリカのサヘル地域原産のサイトハウンドです。細身で優雅な体躯を持ち、狩猟と守護の役割を担ってきました。トゥアレグ族をはじめとする遊牧民とともに暮らし、過酷な砂漠環境で鍛えられた耐久力と速さが特徴。家族には深い忠誠心を示し、見知らぬ人には警戒心を保ちます。短い被毛は手入れが容易で、活発な運動を好む性質です。独立心が強く、穏やかな環境でその気高さを発揮します。",
   descriptionEn:
@@ -56,7 +57,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "red", "other", "sandy", "brown", "blue-fawn", "grizzle", "blue", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["parti", "brindle", "other", "mask"],

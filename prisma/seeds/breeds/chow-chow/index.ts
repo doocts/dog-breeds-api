@@ -73,7 +73,8 @@ export default {
     "pemphigus-foliaceus",
     "cranial-cruciate-ligament-rupture",
   ],
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   roleSlug: "work",
   coatSlug: "double",
   earSlugs: ["prick"],
@@ -98,5 +99,5 @@ export default {
   unitedKennelClubSlug: "northern-breed",
   japanKennelClubSlug: "group-5-spitz-and-primitive-types",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

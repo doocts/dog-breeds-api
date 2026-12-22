@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 59,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "秋田犬は日本原産の大型犬種です。筋肉質で二重被毛を持ち、威厳と勇気、忠誠心で知られています。家族の守護者として尊ばれ、健康と長寿の象徴ともされています。早期の社会化としっかりしたしつけが大切で、経験豊富な飼い主さんに適した伴侶犬です。狩猟や番犬の歴史を持ち、独立心が強い性格が魅力です。",
   descriptionEn:

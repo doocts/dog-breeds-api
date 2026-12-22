@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "アメリカン・フォックスハウンドはアメリカ原産のセントハウンドです。キツネ狩りに特化した持久力と鋭い嗅覚を持ち、優雅で筋肉質な体躯が特徴。友好的で穏やかな性格ながら、独立心が強く十分な運動を必要とします。家族や他の犬と良好に過ごせますが、嗅覚本能からリード必須。バージニア州の州犬としても知られています。",
   descriptionEn:

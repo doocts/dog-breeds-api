@@ -7,7 +7,7 @@ export default {
   maxHeight: 55,
   minWeight: 15,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "バスケットメーカー・ドッグは、アメリカ原産の古いインディアン・ドッグの一つです。バスケットメーカー族によって飼育され、多目的に活躍した歴史を持ちます。猟犬、運搬役、番犬、時には食用としても用いられました。すでに絶滅しており、その姿は遺跡から見つかった犬の遺骸によって知られています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

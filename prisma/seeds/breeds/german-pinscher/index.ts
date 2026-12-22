@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 20,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ジャーマン・ピンシャーはドイツ原産の中型犬種です。スリムで洗練された体型に、短く滑らかな被毛が特徴。元来のネズミ捕りとしての敏捷性と知性を併せ持ち、活発で警戒心の強い性格が魅力です。家族への忠誠心が深く、適度な運動と精神的な刺激を与えることで、素晴らしいコンパニオン犬となります。体高45～50cm、体重14～20kgのサイズ感は、アクティブな生活に適しています。",
   descriptionEn:

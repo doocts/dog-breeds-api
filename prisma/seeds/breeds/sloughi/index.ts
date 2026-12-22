@@ -7,7 +7,8 @@ export default {
   maxHeight: 72,
   minWeight: 16,
   maxWeight: 29,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "スルーギは北アフリカ原産のサイトハウンド犬種です。優雅で洗練された体躯を持ち、砂漠や山岳地帯での狩猟に長けた速さと持久力が特徴。砂色や赤系などの滑らかな短毛で覆われ、家族には愛情深く忠実ですが、見知らぬ人には控えめな態度を示します。運動量が多く、静かな環境を好むため、アクティブな飼い主に適したパートナーです。古代からベルベル族やベドウィン人に大切にされてきた歴史ある犬種。日常のお世話は簡単ですが、十分な散策と精神的な刺激が必要です。",
   descriptionEn:
@@ -56,7 +57,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "red", "sandy"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "mask"],

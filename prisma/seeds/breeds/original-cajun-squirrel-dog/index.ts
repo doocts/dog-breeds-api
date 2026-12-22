@@ -7,9 +7,9 @@ export default {
   maxHeight: 46,
   minWeight: 9,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
-    "アメリカ南部原産の希少なツリーイング・ドッグ、オリジナル・ケージャン・スクウィレル・ドッグは、リス狩りに特化した小型犬です。視覚・嗅覚・聴覚を駆使して獲物を木に追い立てる能力に優れています。忠実で訓練しやすく、家族の良きコンパニオンとなります。",
+    "アメリカ南部原産の希少なツリーイング・ドッグ、オリジナル・ケージャン・スクウィレル・ドッグは、リス狩りに特化した中型犬です。視覚・嗅覚・聴覚を駆使して獲物を木に追い立てる能力に優れています。忠実で訓練しやすく、家族の良きコンパニオンとなります。",
   descriptionEn:
     "The Original Cajun Squirrel Dog is a rare treeing dog from the southern US, specialized in squirrel hunting. It excels at using sight, smell, and hearing to tree game. Loyal and easily trainable, it makes a great family companion.",
   historyJa:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Original Cajun Squirrel Dog, also known as Old Cajun Squirrel Dog, was modernized in the 1970s by Robert Kemmer through crossing Kemmer Stock Mountain Cur with Bounce Mountain Feist and Mullins Feist lines. Known as Kemmer Hybrid, it requires at least 25% Cur and up to 75% approved Feist blood. Developed for squirrel and small game hunting, it traces roots to Appalachian settlers. It remains rare with limited formal registration.",
   featuresJa:
-    "小型で頑丈な体躯を持ち、体高30～46cm、体重9～14kg程度です。黄色や黄白、ブリンドル、赤みがかった色合いが主流で、時折黒白も見られます。短めの被毛に柔らかい下毛があり、手入れが簡単。株肥満型の体型で、活発な動きに適した筋肉質です。耳の形状は柔軟で、尾は活発に振るわせます。リスを木に追い立てるツリーイングに特化した敏捷性と鋭い感覚器官が魅力です。",
+    "中型で頑丈な体躯を持ち、体高30～46cm、体重9～14kg程度です。黄色や黄白、ブリンドル、赤みがかった色合いが主流で、時折黒白も見られます。短めの被毛に柔らかい下毛があり、手入れが簡単。株肥満型の体型で、活発な動きに適した筋肉質です。耳の形状は柔軟で、尾は活発に振るわせます。リスを木に追い立てるツリーイングに特化した敏捷性と鋭い感覚器官が魅力です。",
   featuresEn:
-    "This small, stocky dog stands 30-46 cm tall and weighs 9-14 kg. Common colors are yellow, yellow with white, brindle, blue brindle, or reddish, occasionally black and white. It has a medium coat with soft undercoat, easy to groom. Compact build supports active hunting, with agility for treeing squirrels using keen senses.",
+    "This medium-sized, stocky dog stands 30-46 cm tall and weighs 9-14 kg. Common colors are yellow, yellow with white, brindle, blue brindle, or reddish, occasionally black and white. It has a medium coat with soft undercoat, easy to groom. Compact build supports active hunting, with agility for treeing squirrels using keen senses.",
   traitsJa:
     "活発で警戒心が強く、賢く訓練しやすい性格です。家族や子供に優しく、他のペットとも上手くやれますが、早期の社会化が重要。狩猟本能が強いため、獲物を見つけると200ヤードほど離れて執拗に追います。忠実な番犬としても優秀。自信あるリーダーシップと十分な運動・精神刺激が必要です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["yellow", "red", "black", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor", "brindle"],

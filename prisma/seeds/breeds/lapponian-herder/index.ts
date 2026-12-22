@@ -7,7 +7,8 @@ export default {
   maxHeight: 51,
   minWeight: 25,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ラポニアン・ハーダーはフィンランド原産のスピッツタイプの牧畜犬です。トナカイの群れを管理するためにサーミ人によって開発され、寒冷な北極圏の環境に適応した頑健な体格が特徴。立ち耳と厚い二重被毛を持ち、黒や茶色を基調とした美しい毛色が魅力です。穏やかで忠実な性格が家族にも適しており、作業意欲の高さと知能の良さで多様な役割を果たします。持久力と敏捷性を兼ね備え、現代でも優れた労働犬として評価されています。",
   descriptionEn:
@@ -17,9 +18,9 @@ export default {
   historyEn:
     "The Lapponian Herder descends from ancient Spitz-type dogs used by the Sami people for reindeer herding in northern Scandinavia. The breed's numbers were severely depleted during World War II, prompting post-war revitalization efforts. Initial breeding programs crossed the remaining dogs with Karelian Bear Dogs, German Shepherds, and Collies. In 1966, the Finnish Kennel Club officially recognized the breed, separating it from the longer-coated Finnish Lapphund. Its unique genetics fall under the mitochondrial DNA sub-clade d1, the result of a post-domestication hybridization between a female wolf and male dogs, a lineage shared with other Sami-related breeds.",
   featuresJa:
-    "体高より体長がやや長い、がっしりとした長方形の体型を持つ中型犬です。骨格は頑丈で筋肉質ですが、重々しい印象はありません。頭部は長めで、瞳は暗色の楕円形。耳は基部が広い中くらいの長さの立ち耳で、垂れ耳は欠点とされます。オスとメスは外見上、明確に区別できることが望ましいです。尾は背中に巻かないふさふさしたブラシ状。厳しい寒さに耐える二重被毛は中くらいの長さで、優れた敏捷性と持久力を支えています。",
+    "体高より体長がやや長い、がっしりとした長方形の体型を持つ大型犬です。骨格は頑丈で筋肉質ですが、重々しい印象はありません。頭部は長めで、瞳は暗色の楕円形。耳は基部が広い中くらいの長さの立ち耳で、垂れ耳は欠点とされます。オスとメスは外見上、明確に区別できることが望ましいです。尾は背中に巻かないふさふさしたブラシ状。厳しい寒さに耐える二重被毛は中くらいの長さで、優れた敏捷性と持久力を支えています。",
   featuresEn:
-    "A medium-sized dog with a rectangular body that is longer than it is tall, the Lapponian Herder has sturdy bone and musculature without appearing heavy. The head is elongated, with dark, oval eyes. Its ears are medium-length, wide-based, and pricked; drop ears are a disqualifying fault. Males and females should be distinctly different in appearance. The tail is bushy and low-set, not curling over the back. Its weather-resistant double coat is medium to long, suited for Arctic conditions, and allows for great agility and endurance.",
+    "A large dog with a rectangular body that is longer than it is tall, the Lapponian Herder has sturdy bone and musculature without appearing heavy. The head is elongated, with dark, oval eyes. Its ears are medium-length, wide-based, and pricked; drop ears are a disqualifying fault. Males and females should be distinctly different in appearance. The tail is bushy and low-set, not curling over the back. Its weather-resistant double coat is medium to long, suited for Arctic conditions, and allows for great agility and endurance.",
   traitsJa:
     "穏やかで友好的、従順でありながらエネルギッシュな性格です。作業中はよく吠えますが、普段は落ち着きがあります。家族には忠実で愛情深く、子供とも良い関係を築きますが、見知らぬ人には警戒心を見せることがあります。知能が高く訓練性能に優れ、アジリティ、カーティング、マッシング、服従訓練、追跡競技など多様なドッグスポーツで才能を発揮します。心身のバランスを保つため、毎日の十分な運動と知的刺激が不可欠な、活動的な飼い主にとって理想的な犬種です。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "silver", "dark-grey", "reddish-brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["bicolor", "tan"],

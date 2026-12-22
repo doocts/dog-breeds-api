@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 6,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ポデンゴ・ポルトゥゲス・ペケーノはポルトガル原産の小型ハウンドです。俊敏で活発な性格を持ち、古代から続くウサギ猟に特化した犬種。スムースとワイヤーの2種類の被毛があり、屋外活動を好みますが室内でも愛らしい家庭犬となります。知能が高く遊び好きで、アクティブな生活に適した存在です。",
   descriptionEn:

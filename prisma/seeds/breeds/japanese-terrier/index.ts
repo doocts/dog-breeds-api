@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "日本テリアは日本原産の小型テリア犬種です。短い被毛とスマートな体型が特徴で、活発で知的な性格を持ちます。家族に忠実で警戒心も強いため、優れたコンパニオン犬として愛されています。希少な犬種ながら、適度な運動と社会化で穏やかなパートナーに育ちます。",
   descriptionEn:

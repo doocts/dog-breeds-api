@@ -7,11 +7,11 @@ export default {
   maxHeight: 38,
   minWeight: 7,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
-    "パグルはパグとビーグルの交配種で、愛らしい顔立ちと遊び心あふれる性格が魅力の小型犬です。しわのある額と垂れ耳が特徴的。友好的で家族に寄り添う優れたコンパニオンとして人気を集めています。",
+    "パグルはパグとビーグルの交配種で、愛らしい顔立ちと遊び心あふれる性格が魅力の中型犬です。しわのある額と垂れ耳が特徴的。友好的で家族に寄り添う優れたコンパニオンとして人気を集めています。",
   descriptionEn:
-    "The Puggle is a crossbreed of Pug and Beagle, featuring an adorable face and playful personality in a small dog package. Wrinkled forehead and floppy ears are distinctive. Known as a friendly companion that bonds well with families.",
+    "The Puggle is a crossbreed of Pug and Beagle, featuring an adorable face and playful personality in a medium-sized dog package. Wrinkled forehead and floppy ears are distinctive. Known as a friendly companion that bonds well with families.",
   historyJa:
     "パグルは1980年代にアメリカで生まれたハイブリッド犬種です。パグとビーグルの交配により、両親の魅力的な特徴を組み合わせた犬として作出されました。1990年代に意図的なブリーディングが始まり、2000年代初頭にデザイナードッグブームで急速に人気を博しました。主要なケンネルクラブからの正式認定はありませんが、愛好家に支持されています。オクラホマ州での初の計画的交配が起源の一つです。",
   historyEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["tan", "red", "black", "fawn", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["other"],

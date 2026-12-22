@@ -7,7 +7,7 @@ export default {
   maxHeight: 70,
   minWeight: 25,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "タルボット・ハウンドは、中世イングランドで人気を博した絶滅した猟犬です。白い毛色に短い脚、垂れ耳、長くカールした尾が特徴。持久力に優れ、ゆっくりとした追跡狩猟に適していました。ビーグルやブラッドハウンドの祖先とされ、その遺伝的影響は現代の多くの犬種に見られます。力強い体躯と優れた嗅覚で、キツネやウサギなどの獲物を追いました。品種としての純粋さが評価されていましたが、18世紀末までに姿を消しました。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "parti"],

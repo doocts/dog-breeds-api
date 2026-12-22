@@ -7,11 +7,12 @@ export default {
   maxHeight: 33,
   minWeight: 4,
   maxWeight: 5.5,
-  sizeSlug: "toy",
+  sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
-    "チャイニーズ・クレステッド・ドッグは、ヘアレスとパウダーパフの2つのタイプを持つ優雅なトイ犬です。体高28〜33cm、体重約4〜5.5kgの小型で、細骨格ながら頑健な体つきが特徴。無毛のヘアレスタイプは頭部・尾・足先に毛が生え、ピンクがかった肌が魅力的です。一方、パウダーパフは全身に柔らかな長毛をまとっています。愛情深く遊び好きな性格で、家族に寄り添う理想的なコンパニオン。寒さや皮膚トラブルに注意が必要ですが、室内飼いで快適に過ごせます。敏捷性が高く、ドッグスポーツでも活躍します。",
+    "チャイニーズ・クレステッド・ドッグは、ヘアレスとパウダーパフの2つのタイプを持つ優雅な小型犬です。体高28〜33cm、体重約4〜5.5kgの小型で、細骨格ながら頑健な体つきが特徴。無毛のヘアレスタイプは頭部・尾・足先に毛が生え、ピンクがかった肌が魅力的です。一方、パウダーパフは全身に柔らかな長毛をまとっています。愛情深く遊び好きな性格で、家族に寄り添う理想的なコンパニオン。寒さや皮膚トラブルに注意が必要ですが、室内飼いで快適に過ごせます。敏捷性が高く、ドッグスポーツでも活躍します。",
   descriptionEn:
-    "The Chinese Crested Dog is an elegant toy breed with two varieties: hairless and powderpuff. Standing 11-13 inches tall and weighing 8-12 pounds, it has a fine-boned yet sturdy build. The hairless type features smooth skin with hair only on the head, tail, and feet, often showing spotted pink skin. The powderpuff has a full coat of soft, long hair. Affectionate and playful, they make devoted companions for families. They require protection from cold and skin care but thrive indoors. Agile and graceful, they excel in dog sports.",
+    "The Chinese Crested Dog is an elegant small breed with two varieties: hairless and powderpuff. Standing 11-13 inches tall and weighing 8-12 pounds, it has a fine-boned yet sturdy build. The hairless type features smooth skin with hair only on the head, tail, and feet, often showing spotted pink skin. The powderpuff has a full coat of soft, long hair. Affectionate and playful, they make devoted companions for families. They require protection from cold and skin care but thrive indoors. Agile and graceful, they excel in dog sports.",
   historyJa:
     "チャイニーズ・クレステッド・ドッグの起源は、近年のDNA検査によりアフリカのヘアレス犬種、アフリカン・サンド・ドッグにあるとされています。バセンジーとも近縁で、中国に渡って現地の愛玩犬と交配され、小型化されました。その特徴的な頭頂部の毛が満州人の辮髪（クレスト）に似ていることから名付けられ、身分の高い人々の間で愛玩犬として飼育されました。第二次世界大戦中、中国政府の命令により国内の犬が撲殺され、中国本土ではほぼ絶滅しましたが、海外に輸出されていた個体や香港・マカオの犬たちによって絶滅を免れ、戦後に血統が回復されました。今日では世界で最も人気のあるヘアレス犬種として、そのユニークな魅力で愛されています。",
   historyEn:
@@ -21,9 +22,9 @@ export default {
   featuresEn:
     'Fine-boned and graceful, this breed has two varieties, the hairless and powderpuff, often born in the same litter. The hairless has smooth skin with a crest of hair on its head, "socks" on its feet, and a plume on its tail. The powderpuff is covered in a silky long coat. A distinguishing feature is its "hare foot," with more elongated toes than most other dogs. With a rectangular body proportioned for free movement, they have large, prick ears and expressive eyes. Their sensitive skin requires protection like sunscreen and moisturizer. Lively and agile, they excel in shows and agility.',
   traitsJa:
-    "極めて愛情深く飼い主に献身的で、常に傍に寄り添います。遊び心旺盛で活発ですが、トイ犬らしい繊細さを持ち、優しい扱いを好みます。警戒心がやや強く初対面には慎重ですが、早期の社会化で人懐っこく。無駄吠え少なく穏やかで、室内生活に適します。分離不安が出やすいため、長時間の独り立ちは避けたいところ。子供や他のペットとも上手くやれますが、小柄ゆえに大きな犬には注意が必要です。",
+    "極めて愛情深く飼い主に献身的で、常に傍に寄り添います。遊び心旺盛で活発ですが、小型犬らしい繊細さを持ち、優しい扱いを好みます。警戒心がやや強く初対面には慎重ですが、早期の社会化で人懐っこく。無駄吠え少なく穏やかで、室内生活に適します。分離不安が出やすいため、長時間の独り立ちは避けたいところ。子供や他のペットとも上手くやれますが、小柄ゆえに大きな犬には注意が必要です。",
   traitsEn:
-    "Devoted and affectionate, they crave closeness with owners. Playful and energetic yet delicate like toy breeds, preferring gentle handling. Wary of strangers initially but socialize well into friendliness. Quiet with minimal barking, ideal for indoors. Prone to separation anxiety, so avoid long absences. Good with children and pets if supervised due to size.",
+    "Devoted and affectionate, they crave closeness with owners. Playful and energetic yet delicate like small breeds, preferring gentle handling. Wary of strangers initially but socialize well into friendliness. Quiet with minimal barking, ideal for indoors. Prone to separation anxiety, so avoid long absences. Good with children and pets if supervised due to size.",
   healthJa:
     "ヘアレスタイプは、無毛の遺伝子がホモ接合（対立遺伝子が同一）になると致死となるため、遺伝的に健全なパウダーパフとの交配が不可欠です。この遺伝的特性から歯が数本足りないことが多く、歯周病になりやすいためデンタルケアが重要です。皮膚はニキビや日光過敏症に注意が必要で、寒さに弱いため保温と保湿を徹底します。両タイプ共通の遺伝性疾患として、水晶体脱臼（PLL）や進行性網膜萎縮症（PRA）、ドライアイ（乾性角結膜炎）が報告されています。定期的な眼科検診が推奨され、適切なケアで平均寿命は13〜15年程度です。",
   healthEn:
@@ -79,7 +80,7 @@ export default {
     "cerebellar-abiotrophy",
   ],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "blue",

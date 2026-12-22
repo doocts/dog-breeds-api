@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 22,
   maxWeight: 41,
-  sizeSlug: "giant",
+  sizeSlug: "large",
   descriptionJa:
     "アメリカン・ブルー・ガスコン・ハウンドは、優れた嗅覚と持久力を持つ大型のセントハウンドです。家族に献身的で、狩猟犬としての能力と家庭犬としての適性を兼ね備えています。特徴的な長いベイ音が魅力の一つ。活発で広い空間を必要とする犬種です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The American Blue Gascon Hound developed in the US from the French Grand Bleu de Gascogne. Present in Appalachian and Ozark hills since the early 1900s, possibly descending from hounds gifted to George Washington. Larger and more old-fashioned than Bluetick Coonhounds, the breed was formalized by the American Blue Gascon Hound Association in 1976. Primarily used for treeing game like raccoons and deer, prized for ruggedness and tracking prowess.",
   featuresJa:
-    "アメリカン・ブルー・ガスコン・ハウンドは、超大型の筋肉質な体躯を持ち、体高63～76cm、体重22～41kgに達します。頭部は大きく、長い垂れ耳が特徴。コートは短く密で、青みがかった黒と白のモザイク模様。胸は広く、脚は強靭で長距離追跡に適した構造です。尾は太く、湾曲。全体的にバランスの取れたハウンドらしいシルエットが印象的。嗅覚の鋭さと独特のベイ音が際立ちます。",
+    "アメリカン・ブルー・ガスコン・ハウンドは、大型の筋肉質な体躯を持ち、体高63～76cm、体重22～41kgに達します。頭部は大きく、長い垂れ耳が特徴。コートは短く密で、青みがかった黒と白のモザイク模様。胸は広く、脚は強靭で長距離追跡に適した構造です。尾は太く、湾曲。全体的にバランスの取れたハウンドらしいシルエットが印象的。嗅覚の鋭さと独特のベイ音が際立ちます。",
   featuresEn:
-    "The American Blue Gascon Hound boasts a giant muscular build, standing 63-76 cm tall and weighing 22-41 kg. Large head with long pendulous ears. Short dense coat in blue-mottled black and white. Broad chest, powerful legs suited for long-distance tracking. Thick slightly curved tail. Well-proportioned hound silhouette with exceptional scenting ability and distinctive baying voice.",
+    "The American Blue Gascon Hound boasts a large muscular build, standing 63-76 cm tall and weighing 22-41 kg. Large head with long pendulous ears. Short dense coat in blue-mottled black and white. Broad chest, powerful legs suited for long-distance tracking. Thick slightly curved tail. Well-proportioned hound silhouette with exceptional scenting ability and distinctive baying voice.",
   traitsJa:
     "アメリカン・ブルー・ガスコン・ハウンドは知能が高く、家族に非常に献身的です。室内生活にも適し、良き守護者となります。年長の子供に最適ですが、幼児とも上手くやれます。リーダーシップある飼い主の下で社会化を進めれば、他人にも馴染みやすい。狩猟本能が強く、非犬類ペットには注意が必要。独立心旺盛で、忍耐強い訓練が鍵。活発で大きな庭を好みます。",
   traitsEn:
@@ -27,7 +27,7 @@ export default {
   healthJa:
     "アメリカン・ブルー・ガスコン・ハウンドは大型犬ゆえ、股関節形成不全などの関節問題に注意が必要です。垂れ耳のため耳垢蓄積や感染症を防ぐ定期清掃が欠かせません。運動量が多く肥満を避けるため、バランスの取れた食事と毎日の長時間運動を心がけましょう。皮膚のたるみ部には湿気によるカビを防ぎます。平均寿命11～12年。定期健診で早期発見を。",
   healthEn:
-    "As a giant breed, prone to hip dysplasia and joint issues. Pendulous ears require regular cleaning to prevent infections. High exercise needs demand balanced diet to avoid obesity. Check skin folds for moisture and mildew. Average lifespan 11-12 years. Routine veterinary exams essential for early detection.",
+    "As a large breed, prone to hip dysplasia and joint issues. Pendulous ears require regular cleaning to prevent infections. High exercise needs demand balanced diet to avoid obesity. Check skin folds for moisture and mildew. Average lifespan 11-12 years. Routine veterinary exams essential for early detection.",
   notesJa:
     "別名ビッグ・ン・ブルー。独特の長いベイ音が狩猟時の目印。子犬数は6～10頭程度。毛の手入れは週2～3回のブラッシングで十分。アパート生活には不向きで、フェンス付きの広い庭が理想。嗅覚優先で逸走しやすいため、リード外しは安全な場所で。UKC未公認ながら、NKCやCKCで認められています。",
   notesEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "roan"],

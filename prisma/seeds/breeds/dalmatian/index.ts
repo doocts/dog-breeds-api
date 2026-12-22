@@ -7,11 +7,12 @@ export default {
   maxHeight: 61,
   minWeight: null,
   maxWeight: null,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
-    "ダルメシアンは、白地に黒またはレバー色の斑点が特徴的な大型犬種です。馬車を護衛するコーチドッグとして歴史的に活躍し、持久力と敏捷性に優れています。活発で知的な性格を持ち、家族に忠実。定期的な運動が欠かせず、活発な生活を好みます。聴覚障害が遺伝的に見られる点に注意が必要です。",
+    "ダルメシアンは、白地に黒またはレバー色の斑点が特徴的な中型犬種です。馬車を護衛するコーチドッグとして歴史的に活躍し、持久力と敏捷性に優れています。活発で知的な性格を持ち、家族に忠実。定期的な運動が欠かせず、活発な生活を好みます。聴覚障害が遺伝的に見られる点に注意が必要です。",
   descriptionEn:
-    "The Dalmatian is a large dog breed famous for its distinctive white coat with black or liver spots. Historically used as coach dogs guarding horse-drawn carriages, they excel in endurance and agility. Energetic and intelligent, they are loyal to family. Regular exercise is essential, and they thrive in active lifestyles. Genetic deafness requires attention.",
+    "The Dalmatian is a medium-sized dog breed famous for its distinctive white coat with black or liver spots. Historically used as coach dogs guarding horse-drawn carriages, they excel in endurance and agility. Energetic and intelligent, they are loyal to family. Regular exercise is essential, and they thrive in active lifestyles. Genetic deafness requires attention.",
   historyJa:
     "ダルメシアンはクロアチアのダルマチア地方が原産で、多様な歴史を持つ犬種です。馬車の護衛犬として最も知られ、貴族や消防士の馬車に寄り添い伴走しました。また、狩猟犬、番犬、軍用犬としても活躍した歴史があります。19世紀にヨーロッパの貴族の間で絶大な人気を博しましたが、その結果無計画な近親交配が進み、特定の遺伝性疾患の素因が生まれる一因となりました。今日では、その特徴的な斑点模様と冒険的な精神で世界的に知られています。",
   historyEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "non-sporting",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["spot"],

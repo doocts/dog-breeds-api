@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 27,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ケリー・ビーグルはアイルランド原産の希少なセントハウンドです。ビーグルとは異なる中大型の狩猟犬で、優れた嗅覚と持久力を備えています。友好的で家族に愛情深く、活発な性格が魅力。短毛で手入れが簡単ですが、十分な運動が必要です。現在も主にアイルランドで狩猟に使われ、海外では非常に珍しい犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white", "red"],
   eyeSlugs: ["other"],
   patternSlugs: ["tricolor", "bicolor"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 69,
   minWeight: 27,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ロシアン・ハウンドはロシア原産の狩猟犬種です。優れた嗅覚と持久力を備え、野ウサギやキツネ、オオカミなどの追跡に長けています。気性がよく元気で、家族に愛情深い性格が魅力。家庭ではおとなしく心地よい声でコミュニケーションを取ります。適度な運動と社会化で、信頼できるコンパニオンとなります。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Russian Hound developed in late 18th-century Russia as a scent hound descended from ancient hunting dogs. Russian nobility refined it for speed, agility, and superior scenting ability. It worked alongside sighthounds like the Borzoi to pursue game. Today, it remains used for hunting and as a companion, showcasing endurance from Russia's harsh environments.",
   featuresJa:
-    "ロシアン・ハウンドは中型犬で、オオカミに似た強い頭部が特徴です。黒い目と三角形の耳を持ち、密生した短毛は赤みがかった黄色に白いマーキングが入ります。引き締まった体躯に優れた嗅覚と持久力を備え、狩猟に最適。活発で知的な表情が印象的です。被毛の手入れが容易で、日常的なブラッシングで十分です。",
+    "ロシアン・ハウンドは大型犬で、オオカミに似た強い頭部が特徴です。黒い目と三角形の耳を持ち、密生した短毛は赤みがかった黄色に白いマーキングが入ります。引き締まった体躯に優れた嗅覚と持久力を備え、狩猟に最適。活発で知的な表情が印象的です。被毛の手入れが容易で、日常的なブラッシングで十分です。",
   featuresEn:
-    "The Russian Hound is a medium-sized dog with a strong head resembling a wolf, featuring black eyes and triangular ears. Its dense short coat is reddish-yellow with white markings. Lean build supports excellent scenting and stamina for hunting. Intelligent expression and easy-grooming coat requiring only routine brushing.",
+    "The Russian Hound is a large dog with a strong head resembling a wolf, featuring black eyes and triangular ears. Its dense short coat is reddish-yellow with white markings. Lean build supports excellent scenting and stamina for hunting. Intelligent expression and easy-grooming coat requiring only routine brushing.",
   traitsJa:
     "ロシアン・ハウンドは気性がよく元気で、家族に深い愛情を示します。狩猟本能が強く獲物への集中力が高い一方、家庭ではおとなしく穏やかです。知能が高く訓練に応じやすく、他の犬とも良好な関係を築けます。十分な運動と明確なリーダーシップで、忠実なパートナーとなります。子供にも優しく接します。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "white", "other"],
   eyeSlugs: ["black"],
   patternSlugs: ["other"],

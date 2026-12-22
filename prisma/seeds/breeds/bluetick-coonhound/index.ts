@@ -8,6 +8,7 @@ export default {
   minWeight: 20,
   maxWeight: 36,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ブルーティック・クーンハウンドは、アメリカ原産のセントハウンドです。青みがかったモザイク模様の美しい被毛が特徴で、優れた嗅覚と持久力で狩猟に優れています。家族に対しては愛情深く穏やかですが、強い獲物本能を適切に発揮させるための運動と訓練が欠かせません。アクティブな生活を好み、屋外活動に適した大型犬です。",
   descriptionEn:

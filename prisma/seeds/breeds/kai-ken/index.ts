@@ -8,6 +8,7 @@ export default {
   minWeight: 11,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "甲斐犬は日本原産の希少な中型犬種です。野生味あふれる精悍な姿と虎毛の美しい被毛が特徴。忠誠心が強く、家族に献身的な性格で知られています。山岳地帯での狩猟に適した運動能力と敏捷性を持ち、家庭でも優れたコンパニオンとなります。適切な社会化と十分な運動が鍵です。",
   descriptionEn:

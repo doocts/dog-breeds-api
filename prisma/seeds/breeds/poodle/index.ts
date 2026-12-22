@@ -7,7 +7,8 @@ export default {
   maxHeight: 62,
   minWeight: 2,
   maxWeight: 32,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "プードルは、知能の高さと美しいカール被毛で知られる人気の犬種です。ブリティッシュコロンビア大学の研究では、全犬種でボーダー・コリーに次いで2番目に賢いとされています。トイ、ミニチュア、ミディアム、スタンダードの4つのサイズがあり、どのサイズも活発で愛情深い性格が魅力。低アレルギー性の被毛は抜け毛が少なく、家庭犬として非常に人気です。運動能力も高く、アジリティやオビディエンスに優れ、家族の一員として適応しやすい存在です。定期的なトリミングは必須ですが、その賢さでしつけも楽しく進められます。",
   descriptionEn:
@@ -56,7 +57,7 @@ export default {
   newZealandKennelClubSlug: "non-sporting",
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "blue",

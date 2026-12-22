@@ -7,7 +7,7 @@ export default {
   maxHeight: 30,
   minWeight: 6,
   maxWeight: 9,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "ミニチュア・ブルドッグは、19世紀のイギリスで人気を博した小型の愛玩犬種です。オールド・イングリッシュ・ブルドッグを小型化したもので、絶滅した犬種として知られています。コンパクトな体躯に特徴的なしわのある顔立ちを持ち、穏やかな性格で家庭犬として愛されました。現在は純血種として存在せず、その遺伝的特徴は現代のブルドッグ種に受け継がれています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "cream"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "spot"],

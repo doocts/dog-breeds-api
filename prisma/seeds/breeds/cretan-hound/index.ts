@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 15,
   maxWeight: 22,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "クレタン・グレイハウンドは、ギリシャのクレタ島原産の古代狩猟犬種です。視覚と嗅覚を併用して獲物を追う俊敏な能力を持ち、中型から大型の引き締まった体躯が特徴。忠実で穏やかな性格ながら、狩猟時には驚異的なスピードを発揮します。短い被毛で手入れが容易ですが、豊富な運動量を必要とする活発な犬種です。家族には愛情深く、警戒心も強いため優れた番犬としても活躍します。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "cream", "fawn", "silver", "black", "sandy", "red"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid", "bicolor", "tricolor", "brindle"],

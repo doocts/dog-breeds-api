@@ -7,19 +7,20 @@ export default {
   maxHeight: 59,
   minWeight: 25,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
-    "ヴェッターフーンはオランダのフリースラント州原産の中型犬種です。カールした厚い防水コートを持ち、水陸両用で小型獣や水鳥の狩猟に優れます。家族に忠実で警戒心が強い性格が魅力。希少な犬種として知られています。",
+    "ヴェッターフーンはオランダのフリースラント州原産の大型犬種です。カールした厚い防水コートを持ち、水陸両用で小型獣や水鳥の狩猟に優れます。家族に忠実で警戒心が強い性格が魅力。希少な犬種として知られています。",
   descriptionEn:
-    "The Wetterhoun is a medium-sized dog breed from Friesland, Netherlands. It has a thick, curly water-repellent coat and excels in hunting small game and waterfowl on land and water. Loyal to family with strong guarding instincts, it is a rare breed.",
+    "The Wetterhoun is a large dog breed from Friesland, Netherlands. It has a thick, curly water-repellent coat and excels in hunting small game and waterfowl on land and water. Loyal to family with strong guarding instincts, it is a rare breed.",
   historyJa:
     "ヴェッターフーンは少なくとも400年前、オランダのフリースラント州で誕生しました。地元の犬やスピッツタイプの犬、そして古いウォータードッグを交配し、カワウソや小型獣の狩猟用に開発された犬種です。カワウ現在も原産国で厳しく血統管理され、希少性を保っています。ソが保護動物になった後は、モグラやイタチを狩るなど、多岐にわたる猟で活躍しました。第二次世界大戦中には絶滅の危機に瀕しましたが、愛好家の努力により復活しました。",
   historyEn:
     "The Wetterhoun originated at least 400 years ago in Friesland, Netherlands. It is believed to have descended from Romani dogs crossed with indigenous Frisian dogs, possibly the now-extinct Old Water Dog. It was developed for the difficult and dangerous work of hunting otter and fitch in water. The breed also retrieved waterfowl and served as a watchdog. Although it nearly disappeared during World War II, dedicated fanciers brought the breed back through careful breeding, and it remains a strictly managed rare breed in its homeland.",
   featuresJa:
-    "ヴェッターフーンは体高55～59cm、体重25～35kgの中型犬です。厚くカールしたコートは油分が多く防水性に優れ、多くの空気を含むため断熱性も高いのが特徴。毛色は黒か茶の単色、または白地に黒か茶の斑が入ります。頭部は大きめで、マズルは日本犬のように尖っています。目は小さく、独特の厳しい表情を生み出します。耳は垂れ耳で、尾は背中の上で固く巻いています。全体的に頑丈で持久力のある体躯が特徴です。",
+    "ヴェッターフーンは体高55～59cm、体重25～35kgの大型犬です。厚くカールしたコートは油分が多く防水性に優れ、多くの空気を含むため断熱性も高いのが特徴。毛色は黒か茶の単色、または白地に黒か茶の斑が入ります。頭部は大きめで、マズルは日本犬のように尖っています。目は小さく、独特の厳しい表情を生み出します。耳は垂れ耳で、尾は背中の上で固く巻いています。全体的に頑丈で持久力のある体躯が特徴です。",
   featuresEn:
-    "The Wetterhoun is a medium-sized dog standing 55-59 cm at the withers and weighing 25-35 kg. Its thick, curly coat is oily and water-repellent on the body, but smoother on the head, ears, and legs. Crucially, the texture should not be woolly, as this would compromise its function in water. Coat colors include solid black or brown, and black-and-white or brown-and-white combinations. The ears hang flat, and the tail curls tightly over the back. Its unique, somewhat stern expression is a distinguishing feature of the breed.",
+    "The Wetterhoun is a large dog standing 55-59 cm at the withers and weighing 25-35 kg. Its thick, curly coat is oily and water-repellent on the body, but smoother on the head, ears, and legs. Crucially, the texture should not be woolly, as this would compromise its function in water. Coat colors include solid black or brown, and black-and-white or brown-and-white combinations. The ears hang flat, and the tail curls tightly over the back. Its unique, somewhat stern expression is a distinguishing feature of the breed.",
   traitsJa:
     "ヴェッターフーンは家族に深く忠実で、見知らぬ人には警戒心を示す優れた番犬ですが、攻撃的になることはありません。マイペースな性格で、意志が強いものの、それは頑固さではなく、一度始めたことをやり遂げる粘り強さの表れです。感受性が豊かで、厳しいしつけは好みません。幼い頃から社会化を行えば非常に寛容になり、子供とも穏やかに過ごせます。十分な運動をすれば、室内では落ち着いています。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "white", "black-and-white", "brown-and-white"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["solid", "bicolor", "ticked"],

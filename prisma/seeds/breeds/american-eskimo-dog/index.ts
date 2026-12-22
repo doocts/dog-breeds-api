@@ -7,11 +7,12 @@ export default {
   maxHeight: 48,
   minWeight: 3,
   maxWeight: 16,
-  sizeSlug: "medium",
+  sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
-    "アメリカン・エスキモー・ドッグは、美しい白い厚手の二重被毛を持つ中型犬種です。知能が高く、警戒心が強く、家族に忠実な性格が魅力。活発で遊び好きですが、しつけ次第で優れたコンパニオンとなります。トイ、ミニチュア、スタンダードの3サイズがあり、どれも白い毛色が特徴です。定期的なブラッシングで美しい毛並みを保てます。",
+    "アメリカン・エスキモー・ドッグは、美しい白い厚手の二重被毛を持つ小型犬種です。知能が高く、警戒心が強く、家族に忠実な性格が魅力。活発で遊び好きですが、しつけ次第で優れたコンパニオンとなります。トイ、ミニチュア、スタンダードの3サイズがあり、どれも白い毛色が特徴です。定期的なブラッシングで美しい毛並みを保てます。",
   descriptionEn:
-    "The American Eskimo Dog is a medium-sized breed with a striking thick white double coat. Highly intelligent, alert, and loyal to family, they are lively and playful. Available in toy, miniature, and standard sizes, all featuring white coats. Regular brushing maintains their beautiful fur.",
+    "The American Eskimo Dog is a small breed with a striking thick white double coat. Highly intelligent, alert, and loyal to family, they are lively and playful. Available in toy, miniature, and standard sizes, all featuring white coats. Regular brushing maintains their beautiful fur.",
   historyJa:
     "アメリカン・エスキモー・ドッグの祖先は、20世紀初頭にドイツ系移民がアメリカに持ち込んだジャーマン・スピッツです。第一次世界大戦中の反独感情を背景に、1917年に現在の犬種名に改名されました。その知能の高さからサーカスで人気を博し、特に1930年代にバーナム・アンド・ベイリー・サーカスで綱渡りを披露した「スタウトズ・パル・ピエール」は有名です。1919年にユナイテッド・ケネルクラブ（UKC）、1995年にアメリカン・ケネルクラブ（AKC）に公認され、現在は世界中で愛玩犬として親しまれています。",
   historyEn:
@@ -56,7 +57,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "white-and-biscuit"],
   eyeSlugs: ["black", "brown"],
   patternSlugs: ["solid", "bicolor"],

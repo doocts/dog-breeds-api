@@ -7,17 +7,18 @@ export default {
   maxHeight: 61,
   minWeight: 16,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
-    "タイ・リッジバック・ドッグはタイ東部原産の頑健な中型犬種です。背中に逆向きに生える特徴的なリッジが最大の魅力。筋肉質で敏捷性に優れ、狩猟や番犬として長年活躍してきました。家族には忠実で愛情深い一方、見知らぬ人には警戒心が強い性格です。短い被毛は手入れが容易で、活発な運動を好みます。知能が高く訓練に応じやすいですが、独立心も強いため一貫したしつけが大切。タイではマー・タイと呼ばれ、数世紀にわたり純血を保ってきました。現在も珍しい犬種として注目を集めています。",
+    "タイ・リッジバック・ドッグはタイ東部原産の頑健な大型犬種です。背中に逆向きに生える特徴的なリッジが最大の魅力。筋肉質で敏捷性に優れ、狩猟や番犬として長年活躍してきました。家族には忠実で愛情深い一方、見知らぬ人には警戒心が強い性格です。短い被毛は手入れが容易で、活発な運動を好みます。知能が高く訓練に応じやすいですが、独立心も強いため一貫したしつけが大切。タイではマー・タイと呼ばれ、数世紀にわたり純血を保ってきました。現在も珍しい犬種として注目を集めています。",
   descriptionEn:
-    "The Thai Ridgeback is a robust medium-sized dog breed originating from eastern Thailand. Its most distinctive feature is the ridge of hair growing in the opposite direction along its back. Muscular and agile, it has long been used for hunting and guarding. Loyal and affectionate with family, it is wary of strangers. The short coat is easy to maintain, and it thrives on active exercise. Highly intelligent and trainable, yet independent, consistent training is essential. Known as Mah Thai in Thailand, it has maintained pure bloodlines for centuries and remains a rare breed worldwide.",
+    "The Thai Ridgeback is a robust large dog breed originating from eastern Thailand. Its most distinctive feature is the ridge of hair growing in the opposite direction along its back. Muscular and agile, it has long been used for hunting and guarding. Loyal and affectionate with family, it is wary of strangers. The short coat is easy to maintain, and it thrives on active exercise. Highly intelligent and trainable, yet independent, consistent training is essential. Known as Mah Thai in Thailand, it has maintained pure bloodlines for centuries and remains a rare breed worldwide.",
   historyJa:
     "タイ・リッジバック・ドッグは約3000年前に存在したとされる古代犬種で、タイ東部のチャンタブリーやトラート地方が原産です。17世紀の記録にも登場し、数世紀にわたり地理的な孤立により純血を保ちました。主に番犬やイノシシ狩猟に用いられ、タイで唯一のFCI公認犬種です。リッジは自然発生したと考えられており、遺伝的にはローデシアン・リッジバックと共通の祖先から受け継いだものです。近縁種にベトナムのプー・クォック・リッジバック・ドッグがいます。近年海外にも紹介され、世界的にはまだ珍しい犬種です。",
   historyEn:
     "The Thai Ridgeback is an ancient breed believed to have originated in eastern Thailand around 3,000 years ago, particularly in the Chanthaburi and Trat provinces. Written records date back to the 17th century, with the breed maintained pure through geographical isolation for centuries. Used primarily as a guard dog and for hunting wild boar, it is Thailand's only FCI-recognized breed. Genetic research has shown that the gene causing the ridge is identical by descent to that of the Rhodesian Ridgeback, inherited from a common ancestor and disproving earlier theories of parallel mutation. Recently introduced abroad, it remains a rare breed globally.",
   featuresJa:
-    "筋肉質で流線型の体躯を持ち、中型犬ながら優れた跳躍力を備えます。体高はオス56-61cm、メス51-56cm、体重はオス23-34kg、メス16-25kg。短く滑らかな被毛はレッド、ブラック、ブルー、イザベラ（フォーン）など。最大の特徴は、背中に逆向きに生えるリッジで、針型、矢型、葉型、サドルバック型など8種類のパターンが認められています。大きな立ち耳と、額に皺が寄るくさび形の頭部、アーモンド型の濃色の目が特徴。尾は垂直に立てるか、鎌状にカーブします。",
+    "筋肉質で流線型の体躯を持ち、大型犬ながら優れた跳躍力を備えます。体高はオス56-61cm、メス51-56cm、体重はオス23-34kg、メス16-25kg。短く滑らかな被毛はレッド、ブラック、ブルー、イザベラ（フォーン）など。最大の特徴は、背中に逆向きに生えるリッジで、針型、矢型、葉型、サドルバック型など8種類のパターンが認められています。大きな立ち耳と、額に皺が寄るくさび形の頭部、アーモンド型の濃色の目が特徴。尾は垂直に立てるか、鎌状にカーブします。",
   featuresEn:
     "The Thai Ridgeback has a muscular, streamlined body with excellent jumping ability. Height: males 56-61 cm, females 51-56 cm; weight: males 23-34 kg, females 16-25 kg. The short, smooth coat comes in red, black, blue, and isabella (fawn). Its most defining feature is the ridge of hair on its back growing in the opposite direction. Eight ridge patterns are acceptable: needle, feather, arrow, lute, violin, bowling pin, leaf, and saddleback. It has large, triangular prick ears, a wedge-shaped head with a wrinkled forehead, and dark, almond-shaped eyes. The tail is carried vertically or in a sickle curve.",
   traitsJa:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "black", "blue", "fawn", "silver"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "mask"],

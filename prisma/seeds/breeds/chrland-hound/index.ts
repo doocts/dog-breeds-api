@@ -7,7 +7,7 @@ export default {
   maxHeight: 50,
   minWeight: 15,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "カーランド・ハウンドはラトビア原産のセントハウンド犬種です。18世紀末から19世紀初頭にかけて作出され、主にシカやイノシシといった大型哺乳類の狩猟に用いられました。ラトビアの森で獲物を追い立てる役割を担い、優れた嗅覚と耐久力を備えています。しかし、20世紀初頭の法規制により大型犬の使用が制限され、絶滅の危機に瀕しました。現在は希少で、保護の対象となっています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan"],

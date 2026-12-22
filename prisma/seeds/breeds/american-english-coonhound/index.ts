@@ -7,7 +7,8 @@ export default {
   maxHeight: 69,
   minWeight: 20,
   maxWeight: 29,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "アメリカン・イングリッシュ・クーンハウンドは、南部アメリカ原産のセントハウンドです。優れた嗅覚と持久力でアライグマ狩りに特化し、夜通し追跡します。筋肉質で優雅な体躯を持ち、短い被毛は耐久性に優れています。友好的で社交的な性格が魅力で、家族の一員としても適しています。十分な運動を必要とし、活発な生活環境が理想です。忠実で穏やかな一面もあり、適切なしつけで信頼できるパートナーとなります。",
   descriptionEn:
@@ -25,9 +26,9 @@ export default {
   traitsEn:
     "Energetic, friendly, and playful with a mischievous streak. Strong hunting drive leads to independence on scent, but mellow indoors. Excellent with children and dogs due to pack mentality, making it family-friendly. Responds well to reward-based training, sociable and confident. Requires ample exercise and mental stimulation to thrive as a loyal companion. Barks to alert but warms to strangers quickly.",
   healthJa:
-    "アメリカン・イングリッシュ・クーンハウンドは、全体的に健康な犬種ですが、注意すべきいくつかの疾患があります。特に、胸が深い大型犬に多い胃捻転（鼓腸症）は、命に関わるため警戒が必要です。ブリーダーは股関節や肘の形成不全、眼疾患のスクリーニングを行うことが推奨されます。また、垂れ耳はワックスや汚れが溜まりやすく、定期的な清掃を怠ると耳の感染症を引き起こす可能性があります。運動量が多いため、特に暖かい季節には熱中症にも注意が必要です。適切なケアと定期的な獣医の診察により、11年から12年ほどの健康な寿命が期待できます。",
+    "アメリカン・イングリッシュ・クーンハウンドは、全体的に健康な犬種ですが、注意すべきいくつかの疾患があります。特に、胸が深い犬に多い胃捻転（鼓腸症）は、命に関わるため警戒が必要です。ブリーダーは股関節や肘の形成不全、眼疾患のスクリーニングを行うことが推奨されます。また、垂れ耳はワックスや汚れが溜まりやすく、定期的な清掃を怠ると耳の感染症を引き起こす可能性があります。運動量が多いため、特に暖かい季節には熱中症にも注意が必要です。適切なケアと定期的な獣医の診察により、11年から12年ほどの健康な寿命が期待できます。",
   healthEn:
-    "Generally a healthy breed, the American English Coonhound is nonetheless prone to some conditions. Like many large, deep-chested dogs, they are susceptible to bloat, a life-threatening emergency. Breeders often screen for hip and elbow dysplasia, as well as potential eye disorders. Their long, drop ears require regular cleaning to prevent infections from wax and debris buildup. Due to their high energy, they can also be prone to overheating during strenuous activity in warm climates. With proper care and routine vet checks, they typically have a lifespan of 11 to 12 years.",
+    "Generally a healthy breed, the American English Coonhound is nonetheless prone to some conditions. Like many deep-chested dogs, they are susceptible to bloat, a life-threatening emergency. Breeders often screen for hip and elbow dysplasia, as well as potential eye disorders. Their long, drop ears require regular cleaning to prevent infections from wax and debris buildup. Due to their high energy, they can also be prone to overheating during strenuous activity in warm climates. With proper care and routine vet checks, they typically have a lifespan of 11 to 12 years.",
   notesJa:
     "別名English CoonhoundやRedtick Coonhound。主にアライグマや小型獣の夜間狩猟に用いられ、優れた声で獲物の位置を知らせます。広い敷地が必要で、フェンス付き庭が理想。脱走癖に注意し、リード必須です。社交的で多頭飼育に向き、アクティブな家族に最適。手入れは簡単で、週1回のブラッシングで十分です。",
   notesEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "blue",

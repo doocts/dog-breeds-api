@@ -8,6 +8,7 @@ export default {
   minWeight: 30,
   maxWeight: 46,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "オールド・イングリッシュ・シープドッグは、顔や目まで覆う特徴的な長くふさふさした被毛を持つ大型犬です。イギリス原産の牧羊犬で、クマのような歩き方と穏やかな性格が魅力。抜け毛は少ないですが、定期的なブラッシングが欠かせません。家族に対して愛情深く、遊び好きな一面も持ち合わせています。適度な運動で健康を保ち、家族の一員として長く寄り添う存在です。",
   descriptionEn:

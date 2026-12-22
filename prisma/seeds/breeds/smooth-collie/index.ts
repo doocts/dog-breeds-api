@@ -7,7 +7,8 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 29.5,
-  sizeSlug: "large",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "スムース・コリーはスコットランド原産の牧畜犬で、ラフ・コリーの短毛版です。体高51-61cm、体重18-29.5kgの中大型犬。サブル＆ホワイト、トライカラー、ブルーメルルの毛色を持ち、短く粗い平坦な被毛が特徴です。知能が高く忠実で、家族に優しく訓練しやすい性格。運動好きで活発、毎日の散歩と精神刺激が必要です。警戒心があり見張り犬としても優秀です。",
   descriptionEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "black", "silver", "tan", "white"],
   eyeSlugs: ["brown", "blue"],
   patternSlugs: ["sable", "tricolor", "merle"],

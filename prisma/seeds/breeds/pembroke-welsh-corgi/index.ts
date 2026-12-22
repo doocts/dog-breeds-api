@@ -7,7 +7,8 @@ export default {
   maxHeight: 30,
   minWeight: 10,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ウェルシュ・コーギー・ペンブロークは、低身長で頑丈な体格を持つ小型から中型の牧牛犬です。大きな立ち耳と短い脚が特徴的。活発で賢く、家族に愛情深い性格が魅力です。元来の牧畜本能を残しつつ、現代では優れたコンパニオンドッグとして人気を博しています。適度な運動と精神的な刺激を与えることで、健康的で幸せな生活を送れます。",
   descriptionEn:
@@ -17,9 +18,9 @@ export default {
   historyEn:
     "The Pembroke Welsh Corgi's ancestors are thought to be Spitz-type dogs brought to Pembrokeshire, Wales, by Flemish weavers in the 12th century. The name 'Corgi' means 'dwarf dog' in Welsh. After gaining show recognition, The Corgi Club formed in 1925, with the Pembroke and Cardigan lines officially recognized as distinct breeds in the 1930s. Its association with British royalty began in 1933 when King George VI acquired one. His daughter, Queen Elizabeth II, received her first, Susan, in 1944 and went on to own over 30, making the breed an icon of the royal family.",
   featuresJa:
-    "体長が体高より長く、がっしりした体躯を持つ小型犬です。短い脚と大きな立ち耳、キツネのような表情が特徴。被毛は保温性に優れたダブルコートで、特に換毛期には抜け毛が多くなります。毛色は赤、フォーン、セーブル、黒タンなどが一般的。尾は伝統的に断尾されてきましたが、これは牧牛犬として牛に尻尾を踏まれる怪我を防ぐため、また税法上の理由からでした。低身長ながら敏捷性が高く、アスレチックな能力を持っています。",
+    "体長が体高より長く、がっしりした体躯を持つ中型犬です。短い脚と大きな立ち耳、キツネのような表情が特徴。被毛は保温性に優れたダブルコートで、特に換毛期には抜け毛が多くなります。毛色は赤、フォーン、セーブル、黒タンなどが一般的。尾は伝統的に断尾されてきましたが、これは牧牛犬として牛に尻尾を踏まれる怪我を防ぐため、また税法上の理由からでした。低身長ながら敏捷性が高く、アスレチックな能力を持っています。",
   featuresEn:
-    "Body longer than tall with a sturdy build in a small package. Features short legs, large erect ears, and a fox-like expression. The weather-resistant double coat is dense and sheds heavily, especially seasonally. Colors include red, fawn, sable, and black and tan. While some are born with a natural bobtail, most traditionally had their tails docked. This practice began to prevent injury from cattle hooves and, historically, to prove their status as working dogs for tax purposes. Despite their low stature, they are highly agile and athletic.",
+    "Body longer than tall with a sturdy build in a medium-sized package. Features short legs, large erect ears, and a fox-like expression. The weather-resistant double coat is dense and sheds heavily, especially seasonally. Colors include red, fawn, sable, and black and tan. While some are born with a natural bobtail, most traditionally had their tails docked. This practice began to prevent injury from cattle hooves and, historically, to prove their status as working dogs for tax purposes. Despite their low stature, they are highly agile and athletic.",
   traitsJa:
     "明るく陽気で遊び好きな性格です。犬の知性ランキングで11位に位置するほど賢く、訓練への反応も良好。家族への忠誠心が強い一方、牧畜本能から警戒心も持ち合わせています。牛追い時の名残で、人の踵を軽く噛んで誘導しようとする仕草を見せることも。人懐っこく愛情豊かですが、十分な運動と精神的な刺激がないと、吠え癖などの問題行動につながる場合があります。幼い頃から社会化を行うことで、子供や他のペットとも良好な関係を築けます。",
   traitsEn:
@@ -74,5 +75,5 @@ export default {
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor", "sable"],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

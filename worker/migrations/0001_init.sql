@@ -95,6 +95,7 @@ CREATE TABLE "Breed" (
     "minHeight" REAL,
     "maxHeight" REAL,
     "sizeSlug" TEXT,
+    "kennelClubSizeSlug" TEXT,
     "countrySlug" TEXT,
     "roleSlug" TEXT,
     "bodySlug" TEXT,
@@ -117,6 +118,7 @@ CREATE TABLE "Breed" (
     "isHumanReviewed" BOOLEAN NOT NULL DEFAULT false,
     "updatedAt" TEXT,
     CONSTRAINT "Breed_sizeSlug_fkey" FOREIGN KEY ("sizeSlug") REFERENCES "Size" ("slug") ON DELETE SET NULL ON UPDATE CASCADE,
+    CONSTRAINT "Breed_kennelClubSizeSlug_fkey" FOREIGN KEY ("kennelClubSizeSlug") REFERENCES "Size" ("slug") ON DELETE SET NULL ON UPDATE CASCADE,
     CONSTRAINT "Breed_countrySlug_fkey" FOREIGN KEY ("countrySlug") REFERENCES "Country" ("slug") ON DELETE SET NULL ON UPDATE CASCADE,
     CONSTRAINT "Breed_roleSlug_fkey" FOREIGN KEY ("roleSlug") REFERENCES "Role" ("slug") ON DELETE SET NULL ON UPDATE CASCADE,
     CONSTRAINT "Breed_bodySlug_fkey" FOREIGN KEY ("bodySlug") REFERENCES "Body" ("slug") ON DELETE SET NULL ON UPDATE CASCADE,
@@ -476,6 +478,9 @@ CREATE UNIQUE INDEX "Breed_slug_key" ON "Breed"("slug");
 
 -- CreateIndex
 CREATE INDEX "Breed_sizeSlug_idx" ON "Breed"("sizeSlug");
+
+-- CreateIndex
+CREATE INDEX "Breed_kennelClubSizeSlug_idx" ON "Breed"("kennelClubSizeSlug");
 
 -- CreateIndex
 CREATE INDEX "Breed_countrySlug_idx" ON "Breed"("countrySlug");

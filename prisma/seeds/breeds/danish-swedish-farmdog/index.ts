@@ -8,6 +8,7 @@ export default {
   minWeight: 7,
   maxWeight: 12,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ダンスク・スヴェンスク・ゴールフンドは、デンマークとスウェーデン南部の農場で活躍した小型の多目的作業犬です。短く滑らかな白主体の被毛を持ち、体高は30〜39cm程度。活発で敏捷性に富み、ネズミ捕りや家畜の誘導、狩猟、番犬として優れた能力を発揮します。知能が高く訓練しやすいため、家族の良き伴侶となりますが、エネルギッシュな性格ゆえに十分な運動が必要です。",
   descriptionEn:

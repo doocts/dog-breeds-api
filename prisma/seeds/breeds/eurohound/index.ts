@@ -7,7 +7,7 @@ export default {
   maxHeight: 65,
   minWeight: 16,
   maxWeight: 30,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ユーロハウンドは犬ぞりレース用に育種された犬種です。アラスカン・ハスキーと主にジャーマン・ショートヘアード・ポインターを交配し、極端な持久力と高いスピードを併せ持っています。外見より働きぶりを重視した選抜により、短距離高強度レースで優れたパフォーマンスを発揮します。活発で遊び好き、忠実な性格が魅力。家族や他の犬と良好な関係を築きやすい一方、獲物への強い追跡本能があります。定期的な運動と社会化が欠かせません。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver", "brown", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

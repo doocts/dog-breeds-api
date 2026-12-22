@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 41,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "スウィンフォード・バンドッグは、アメリカで獣医師ジョン・スウィンフォード博士が開発した希少な保護犬です。イングリッシュ・マスティフとアメリカン・ピット・ブル・テリアなどの交配により、中世の守護犬を現代的に再現。家族を守る強靭で安定した気質が特徴です。大柄で筋肉質、運動神経に優れ、忠実な番犬として活躍します。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "In the 1960s, US veterinarian John Bayard Swinford sought to recreate the medieval bandog as the ultimate guard dog. He crossed English Mastiffs for power with American Pit Bull Terriers for gameness and stamina, using performance selection over generations. The result: dogs safe with family yet fearless protectors. Swinford passed in 1971, but dedicated breeders preserve his line. Unrecognized by major kennel clubs, it remains a rare functional breed.",
   featuresJa:
-    "スウィンフォード・バンドッグは大型で筋肉質な体躯を持ち、体高61〜76cm、体重41〜50kg程度。短く滑らかな被毛はブリンドル、フォーン、ブラックなど多様です。頭部は広く強靭な顎が特徴で、全体に力強い印象。耳は垂れ耳または半立ち耳、尾は太く直立または軽く曲がります。運動能力が高く、健康的な体型を保ちます。",
+    "スウィンフォード・バンドッグは超大型で筋肉質な体躯を持ち、体高61〜76cm、体重41〜50kg程度。短く滑らかな被毛はブリンドル、フォーン、ブラックなど多様です。頭部は広く強靭な顎が特徴で、全体に力強い印象。耳は垂れ耳または半立ち耳、尾は太く直立または軽く曲がります。運動能力が高く、健康的な体型を保ちます。",
   featuresEn:
-    "Swinford Bandogs are large, muscular dogs standing 61-76cm tall and weighing 41-50kg. Short smooth coat in brindle, fawn, black, and other colors. Broad head with powerful jaws creates an imposing look. Ears drop or semi-erect, tail thick and straight or slightly curved. Athletic build supports high endurance.",
+    "Swinford Bandogs are giant, muscular dogs standing 61-76cm tall and weighing 41-50kg. Short smooth coat in brindle, fawn, black, and other colors. Broad head with powerful jaws creates an imposing look. Ears drop or semi-erect, tail thick and straight or slightly curved. Athletic build supports high endurance.",
   traitsJa:
     "家族に対しては極めて忠実で穏やか、保護本能が強く献身的です。見知らぬ人には警戒心を発揮し、訓練次第で優れた守護犬となります。賢くしつけやすく、活発で十分な運動を必要とします。高い闘争心のため、他の犬との接触には注意を。適切な社会化で家庭でも安心です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle"],

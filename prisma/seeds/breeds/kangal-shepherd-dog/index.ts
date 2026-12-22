@@ -8,6 +8,7 @@ export default {
   minWeight: 40,
   maxWeight: 60,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "トルコ原産のカンガール・ドッグは、伝統的な家畜守護犬として知られています。大型で力強い体躯を持ち、羊の群れを狼などの捕食者から守る役割を果たしてきました。アフリカではチーターから家畜を守ることで、絶滅危惧種の保護にも貢献しています。忠実で保護本能が強く、家族に対して穏やかですが、独立心が高いため経験ある飼い主に適した犬種です。",
   descriptionEn:

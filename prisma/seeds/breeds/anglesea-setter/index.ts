@@ -7,7 +7,7 @@ export default {
   maxHeight: 55,
   minWeight: 12,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "アングルシー・セッターは、19世紀のイギリスで独自に改良された希少なセッター犬種です。スタッフォードシャー州の貴族邸宅で生まれたこの犬は、鳥猟に特化した優れた能力を持ちながら、他の人気犬種の台頭により絶滅を迎えました。優雅な立ち姿と美しい被毛が特徴で、当時の狩猟文化を象徴する存在でした。穏やかな気性で人々を魅了した歴史的な犬種です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Anglesea Setter originated in Beaudesert, Staffordshire, England. Bred uniquely in the 19th century at the Marquess of Anglesey's estate, it was developed as a setter. During a time of active setter improvement in Britain, it was favored by nobility. However, it became extinct due to the popularity of other setters and pointers. Its name survives only in historical records.",
   featuresJa:
-    "大型犬相当の体躯を持ち、セッターらしい流麗なシルエットが魅力です。ワイヤー状の粗い被毛は白を基調に肝色や黒の斑点が入り、美しいマーキングを描きます。長い垂れ耳と長い尾が特徴で、狩猟時のセットポーズは優雅そのもの。バランスの取れた体型は持久力に優れ、広大なフィールドを駆け巡りました。貴族の邸宅にふさわしい気品を備えています。",
+    "中型犬相当の体躯を持ち、セッターらしい流麗なシルエットが魅力です。ワイヤー状の粗い被毛は白を基調に肝色や黒の斑点が入り、美しいマーキングを描きます。長い垂れ耳と長い尾が特徴で、狩猟時のセットポーズは優雅そのもの。バランスの取れた体型は持久力に優れ、広大なフィールドを駆け巡りました。貴族の邸宅にふさわしい気品を備えています。",
   featuresEn:
-    "Comparable to large dogs in build, it features the flowing silhouette typical of setters. Its wiry, rough coat is primarily white with liver or black flecks, creating striking markings. Long pendant ears and tail are characteristic, with an elegant setting stance during hunts. Well-balanced for endurance, it suited vast fields. It possessed the refinement befitting a noble estate.",
+    "Comparable to medium-sized dogs in build, it features the flowing silhouette typical of setters. Its wiry, rough coat is primarily white with liver or black flecks, creating striking markings. Long pendant ears and tail are characteristic, with an elegant setting stance during hunts. Well-balanced for endurance, it suited vast fields. It possessed the refinement befitting a noble estate.",
   traitsJa:
     "活発で賢く、優れた嗅覚と狩猟本能を有していました。穏やかで人懐っこい性格は家族の良き伴侶にぴったりです。訓練しやすく従順ながら、エネルギッシュな一面もあり十分な運動を必要とします。獲物への集中力が高く、信頼できるパートナーとして貴族に重宝されました。社交的で穏やかな気性が魅力です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["ticked", "solid"],

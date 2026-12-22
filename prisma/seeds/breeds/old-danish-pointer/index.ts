@@ -7,19 +7,19 @@ export default {
   maxHeight: 60,
   minWeight: 26,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
-    "オールド・デーニッシュ・ポインターはデンマーク原産のポインティングドッグです。白地にブラウンのマークが入った中型犬で、勇敢で多才な猟犬として知られています。狩猟時にはハンターと連絡を保ちながらゆっくりと進み、地を荒らさず獲物を指し示します。家庭では忠実で落ち着いたコンパニオンとなり、十分な運動を与えれば穏やかに過ごせます。室内では静かで活動的な一面を外で発揮する、バランスの取れた性格が魅力です。",
+    "オールド・デーニッシュ・ポインターはデンマーク原産のポインティングドッグです。白地にブラウンのマークが入った大型犬で、勇敢で多才な猟犬として知られています。狩猟時にはハンターと連絡を保ちながらゆっくりと進み、地を荒らさず獲物を指し示します。家庭では忠実で落ち着いたコンパニオンとなり、十分な運動を与えれば穏やかに過ごせます。室内では静かで活動的な一面を外で発揮する、バランスの取れた性格が魅力です。",
   descriptionEn:
-    "The Old Danish Pointer is a pointing dog breed originating from Denmark. This medium-sized dog features a white coat with brown markings and is renowned as a brave and versatile hunter. During hunts, it maintains contact with the hunter, progressing slowly without disturbing the ground to point out game. At home, it serves as a loyal and stable companion, remaining calm indoors with ample exercise outdoors. Its balanced temperament makes it an excellent family dog.",
+    "The Old Danish Pointer is a pointing dog breed originating from Denmark. This large dog features a white coat with brown markings and is renowned as a brave and versatile hunter. During hunts, it maintains contact with the hunter, progressing slowly without disturbing the ground to point out game. At home, it serves as a loyal and stable companion, remaining calm indoors with ample exercise outdoors. Its balanced temperament makes it an excellent family dog.",
   historyJa:
     "オールド・デーニッシュ・ポインターの起源は1710年頃、デンマークのモーテン・バックによる交配に遡ります。スペインのジプシーが連れてきた犬と地元の農場犬を8世代にわたりかけ合わせ、白とブラウンのバックハウンドを作り出しました。20世紀半ばに個体数が激減し絶滅の危機に陥りましたが、1947年に設立されたブリードクラブが組織的な繁殖プログラムを実施。1963年にFCIグループ7のコンチネンタル・ポインティングドッグとして正式登録されました。現在も主に狩猟目的でデンマークを中心に飼育されています。",
   historyEn:
     "The Old Danish Pointer originated around 1710 when Morten Bak in Denmark crossed gypsy dogs from Spain with local farm dogs over eight generations, creating the piebald white and brown Bakhounds. The breed nearly went extinct mid-20th century, but a breed club formed in 1947 initiated organized breeding. By 1963, it was officially listed in FCI Group 7 as a Continental Pointing Dog. It remains primarily bred for hunting in Denmark today.",
   featuresJa:
-    "中型で長方形の体型を持ち、強靭に作られた体躯が特徴です。オスは力強く逞しく、メスは軽やかで活発な印象を与えます。被毛は短く密集し、白地にブラウンの斑や頭部マークが入ります。丸みを帯びた広い頭部、丸い耳、暗褐色の目は典型的なポインターの外見を備えています。首周りのたるんだ皮膚が独特の魅力。耐久性が高く、過酷な地形でも長時間狩猟をこなします。",
+    "大型で長方形の体型を持ち、強靭に作られた体躯が特徴です。オスは力強く逞しく、メスは軽やかで活発な印象を与えます。被毛は短く密集し、白地にブラウンの斑や頭部マークが入ります。丸みを帯びた広い頭部、丸い耳、暗褐色の目は典型的なポインターの外見を備えています。首周りのたるんだ皮膚が独特の魅力。耐久性が高く、過酷な地形でも長時間狩猟をこなします。",
   featuresEn:
-    "This medium-sized, rectangular dog has a strongly built body. Males are powerful and substantial, while females are lighter and more spirited. The short, dense coat is white with brown markings, often on the head, ears, or as piebald specks. It features a rounded, wide skull, rounded ears with pointed tips, and dark brown eyes, embodying classic pointer traits. Loose skin around the neck is a distinctive feature. It exhibits high stamina for enduring hunts in tough terrain.",
+    "This large, rectangular dog has a strongly built body. Males are powerful and substantial, while females are lighter and more spirited. The short, dense coat is white with brown markings, often on the head, ears, or as piebald specks. It features a rounded, wide skull, rounded ears with pointed tips, and dark brown eyes, embodying classic pointer traits. Loose skin around the neck is a distinctive feature. It exhibits high stamina for enduring hunts in tough terrain.",
   traitsJa:
     "勇敢で決断力があり、狩猟時には情熱的に任務を遂行します。ハンターとの連携を保ち、静かに獲物を指し示す忍耐強さが際立ちます。家庭では忠実で愛情深く、室内で落ち着いています。運動を十分に与えれば、活発さと穏やかさを両立。知性が高く訓練しやすく、家族に優しい性格です。狭いアパートより広いスペースが適します。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["bicolor", "parti"],

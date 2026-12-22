@@ -7,7 +7,7 @@ export default {
   maxHeight: 35,
   minWeight: 4.5,
   maxWeight: 8,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "マルチーズ・リトル・ライオン・ドッグは、マルタ原産の絶滅した愛玩犬種です。中世にマルチーズとジャーマン・スピッツ系の犬種を交配させて貴族のペットとして作出されたといわれています。豊かなタン色のむく毛が特徴で、伝統的にライオンクリップが施されていました。マルチーズより大きく、穏やかで忠実、友好的な性格だったとされます。フランス原産のローシェンに人気を奪われたことで絶滅しましたが、復活を試みる動きもわずかに存在します。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "brown", "cream", "fawn", "gold", "red", "silver", "tan"],
   eyeSlugs: ["brown", "black", "amber"],
   patternSlugs: ["solid"],

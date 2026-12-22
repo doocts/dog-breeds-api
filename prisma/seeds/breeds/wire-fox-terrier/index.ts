@@ -8,6 +8,7 @@ export default {
   minWeight: 6.8,
   maxWeight: 8.6,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ワイアー・フォックス・テリアは、イングランド原産のテリア犬種です。小型ながら頑丈な体躯を持ち、針金のような硬い被毛が特徴。キツネ狩りの名残でエネルギッシュで賢く、活発な性格が魅力です。家族に忠実で遊び好きですが、十分な運動と刺激が必要です。警戒心が強く、番犬としても優れています。定期的な手入れで美しい姿を保てます。",
   descriptionEn:

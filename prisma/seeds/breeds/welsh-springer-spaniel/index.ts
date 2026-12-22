@@ -8,6 +8,7 @@ export default {
   minWeight: 18,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ウェルシュ・スプリンガー・スパニエルは、活発で中型サイズの鳥猟犬です。家庭では優しく愛情深い性格で知られ、どこでも魅力的な外見を誇ります。英国でも古くから存在するスポーツ犬種の一つ。忠実で遊び好きな性質が家族に喜びをもたらします。狩猟能力に優れつつ、家庭犬としても適応力が高い点が魅力です。",
   descriptionEn:

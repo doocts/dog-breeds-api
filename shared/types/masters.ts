@@ -212,16 +212,23 @@ const byKind = <K extends MasterRelation["kind"]>(kind: K): MasterOfKind<K>[] =>
   MASTERS.filter((m) => isMasterOfKind(m, kind));
 
 /**
- * Single-value relations on Breed: relation field and the foreign key column, which holds
- * the related row's slug.
+ * Single-value relations on Breed: relation field, the foreign key column, which holds the
+ * related row's slug, and the master (Prisma model) it reads.
  */
 export const BREED_SINGLE_RELATIONS: Array<{
   singular: string;
   foreignKey: string;
-}> = [...byKind("kennelClubGroup"), ...byKind("foreignKey")].map((m) => ({
-  singular: m.singular,
-  foreignKey: m.relation.foreignKey,
-}));
+  master: string;
+}> = [
+  ...[...byKind("kennelClubGroup"), ...byKind("foreignKey")].map((m) => ({
+    singular: m.singular,
+    foreignKey: m.relation.foreignKey,
+    master: m.singular,
+  })),
+  // A second relation to Size: the size the kennel clubs give, next to `size` from the weight.
+  // Size's `breeds` and `breedIds` follow `size` only.
+  { singular: "kennelClubSize", foreignKey: "kennelClubSizeSlug", master: "size" },
+];
 
 /** Every foreign key column on Breed that points at a master. */
 export const BREED_FOREIGN_KEY_FIELDS: string[] = BREED_SINGLE_RELATIONS.map((r) => r.foreignKey);

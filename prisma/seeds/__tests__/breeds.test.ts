@@ -52,6 +52,7 @@ const SINGLE_SLUG_FIELDS: Record<string, Set<string>> = {
   breedTypeSlug: slugSet(breedTypes),
   statusSlug: slugSet(statuses),
   sizeSlug: slugSet(sizes),
+  kennelClubSizeSlug: slugSet(sizes),
   roleSlug: slugSet(roles),
   coatSlug: slugSet(coats),
   bodySlug: slugSet(bodies),

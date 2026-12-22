@@ -7,17 +7,17 @@ export default {
   maxHeight: 30,
   minWeight: 2,
   maxWeight: 5,
-  sizeSlug: "small",
+  sizeSlug: "toy",
   descriptionJa:
-    "オシュリーズはアメリカで開発された小型の愛玩犬です。抜け毛が少なく低アレルギー性で、穏やかで愛情深い性格が魅力。Janet Dilger氏が1970年代に作出を始め、家族の優しいコンパニオンとして人気を集めています。遊び好きながらも落ち着きがあり、室内飼いに適したサイズ感が特徴です。",
+    "オシュリーズはアメリカで開発された超小型の愛玩犬です。抜け毛が少なく低アレルギー性で、穏やかで愛情深い性格が魅力。Janet Dilger氏が1970年代に作出を始め、家族の優しいコンパニオンとして人気を集めています。遊び好きながらも落ち着きがあり、室内飼いに適したサイズ感が特徴です。",
   descriptionEn:
-    "The Ocherese is a small companion dog developed in the United States. It is non-shedding and hypoallergenic, with a gentle and affectionate personality. Bred by Janet Dilger starting in the 1970s, it has gained popularity as a loving family companion. Playful yet mild-mannered, it is well-suited for indoor living.",
+    "The Ocherese is a toy companion dog developed in the United States. It is non-shedding and hypoallergenic, with a gentle and affectionate personality. Bred by Janet Dilger starting in the 1970s, it has gained popularity as a loving family companion. Playful yet mild-mannered, it is well-suited for indoor living.",
   historyJa:
     "オシュリーズの作出は1970年代、Janet Dilger氏によってアメリカで始まりました。トイプードルから愛犬を失った経験から、理想の小型犬を求めてペキニーズ、トイプードル、マルチーズを交配。ペカプーと呼ばれる初代交配種を基に改良を重ね、抜け毛が少なく健康的な愛玩犬として完成させました。名前の「Ocher」は黄金色の毛色に由来し、「ese」は祖先犬種から。犬種クラブも設立されましたが、主要団体からの公認はまだです。",
   historyEn:
     "The Ocherese was developed in the 1970s in the United States by Janet Dilger. After losing a beloved Toy Poodle, she crossed Pekingese, Toy Poodle, and Maltese to create the ideal small dog. Starting with the Pek-a-poo hybrid, selective breeding refined it into a non-shedding, healthy companion. The name 'Ocherese' combines 'ocher' for its golden tones and 'ese' from ancestor breeds. A breed club exists, but major kennel club recognition is pending.",
   featuresJa:
-    "オシュリーズは小型で、体高23〜30cm、体重2〜5kg程度。長く柔らかくシルキーなコートを持ち、抜け毛が少なく低アレルギー性です。黄金のオーカー色をはじめ、白、クリーム、茶など多彩な毛色が魅力。目は大きく丸く黒い縁取りで、活発で知的な表情を湛えています。尾は美しく羽状に広がり、全体的に優雅で愛らしいシルエット。穏やかな顔立ちが家族に寄り添う姿を連想させます。",
+    "オシュリーズは超小型で、体高23〜30cm、体重2〜5kg程度。長く柔らかくシルキーなコートを持ち、抜け毛が少なく低アレルギー性です。黄金のオーカー色をはじめ、白、クリーム、茶など多彩な毛色が魅力。目は大きく丸く黒い縁取りで、活発で知的な表情を湛えています。尾は美しく羽状に広がり、全体的に優雅で愛らしいシルエット。穏やかな顔立ちが家族に寄り添う姿を連想させます。",
   featuresEn:
     "The Ocherese is small, standing 23-30cm tall and weighing 2-5kg. It has a long, soft, silky coat that is non-shedding and hypoallergenic. Colors include golden ocher tones, white, cream, and brown. Eyes are large, round, and dark with black rims, giving an alert, intelligent expression. The tail is beautifully feathered, creating an elegant and charming silhouette perfect for companionship.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "white", "cream", "brown", "black"],
   eyeSlugs: ["black", "brown"],
   patternSlugs: ["solid", "parti"],

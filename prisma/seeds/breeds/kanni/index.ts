@@ -7,7 +7,7 @@ export default {
   maxHeight: 74,
   minWeight: 16,
   maxWeight: 22,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "カンイはインドのタミル・ナードゥ州原産の希少なサイトハウンド犬種です。細身で筋肉質な体躯を持ち、驚異的なスピードと持久力で知られています。伝統的に小型獲物の狩猟に用いられ、忠実で警戒心の強い性格が家族の守護者として重宝されます。短い被毛は手入れが容易でインドの気候に適応しています。活発な性質のため、十分な運動が必要です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "cream", "red", "tan"],
   eyeSlugs: ["other", "brown"],
   patternSlugs: ["solid", "tan", "brindle"],

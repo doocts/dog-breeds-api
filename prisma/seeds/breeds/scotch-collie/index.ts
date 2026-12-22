@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 22,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "スコッチ・コリーは、スコットランド原産の牧羊犬で、長く美しい被毛と優れた知能が特徴です。家族に忠実で穏やかな性格を持ち、牧羊作業から家庭犬まで幅広く活躍してきました。定期的なブラッシングが必要で、運動量も豊富に与えましょう。遺伝性疾患に注意し、健康管理を徹底することが大切です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Scotch Collie originated in Scotland's Highlands as a landrace herding dog used by farmers for livestock management and protection. Popular in the US from the late 19th to early 20th century, its recognition faded with the rise of the Border Collie. Today, preservation efforts continue under names like Old-Time Scotch Collie, valued for intelligence and loyalty in both rural and urban settings.",
   featuresJa:
-    "スコッチ・コリーは長く厚いダブルコートを持ち、セーブル、トライカラー、ブルーマールなどの毛色が美しいです。体高は雄56～61cm、雌51～56cm、体重は雄27～34kg、雌22～29kg程度の中型犬。マズルと脚が長く、半垂れ耳にサーベル型の尾が特徴的。首は長く優雅で、腰は力強いアーチ状。目はアーモンド形で、全体的に優美なシルエットを描きます。",
+    "スコッチ・コリーは長く厚いダブルコートを持ち、セーブル、トライカラー、ブルーマールなどの毛色が美しいです。体高は雄56～61cm、雌51～56cm、体重は雄27～34kg、雌22～29kg程度の大型犬。マズルと脚が長く、半垂れ耳にサーベル型の尾が特徴的。首は長く優雅で、腰は力強いアーチ状。目はアーモンド形で、全体的に優美なシルエットを描きます。",
   featuresEn:
-    "Scotch Collies have a long, thick double coat in colors like sable, tricolor, and blue merle. Males stand 56-61 cm tall, females 51-56 cm, weighing 27-34 kg and 22-29 kg respectively as medium-sized dogs. Features include a long muzzle and legs, semi-drop ears, and saber tail. The neck is long and graceful, with a strong arched loin and almond-shaped eyes, creating an elegant outline.",
+    "Scotch Collies have a long, thick double coat in colors like sable, tricolor, and blue merle. Males stand 56-61 cm tall, females 51-56 cm, weighing 27-34 kg and 22-29 kg respectively as large dogs. Features include a long muzzle and legs, semi-drop ears, and saber tail. The neck is long and graceful, with a strong arched loin and almond-shaped eyes, creating an elegant outline.",
   traitsJa:
     "スコッチ・コリーは賢く忠実で、家族に深い愛情を示します。穏やかで優しい気質のため、子供や他のペットとも良好な関係を築きやすいです。牧羊本能から活発で、毎日の長めの散歩や遊びが欠かせません。訓練への反応が良く、指示に従順ですが、精神的な刺激を十分に与えないと退屈から問題行動を起こすことがあります。陽気で我慢強い性格です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["blue", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["sable", "tricolor", "merle"],

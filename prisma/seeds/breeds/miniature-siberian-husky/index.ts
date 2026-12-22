@@ -7,7 +7,7 @@ export default {
   maxHeight: 43,
   minWeight: 9,
   maxWeight: 16,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ミニチュア・シベリアン・ハスキーはシベリアン・ハスキーの小型版として人気を集めています。狼のような外見とふさふさの二重被毛、立った耳が特徴です。体高は最大43cm、体重は16kg未満とコンパクトながら、高い運動欲求と遊び心あふれる性格が魅力。アクティブな飼い主さんに適した、忠実で愛情深いコンパニオンです。アパート暮らしでも十分対応可能ですが、毎日の長時間の散歩や遊びが欠かせません。青や茶色の印象的な目が、家族の心を掴んで離しません。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver", "red", "brown"],
   eyeSlugs: ["blue", "brown", "green"],
   patternSlugs: ["solid", "tan", "other"],

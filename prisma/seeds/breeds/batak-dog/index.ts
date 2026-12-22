@@ -7,7 +7,7 @@ export default {
   maxHeight: 50,
   minWeight: 10,
   maxWeight: 20,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "インドネシアのスマトラ島原産のバタック・ドッグは、バタック族によって古くから飼育されてきた犬種です。狩猟や番犬として活躍する一方で、伝統的に食用としても用いられてきました。中小型のスピッツタイプで、利口で活発な性格が特徴です。首が太く短く、目つきが鋭い立ち耳と巻き尾を持ち、身体能力の高さが際立ちます。現在は自然災害の影響で数が激減し、絶滅の危機に瀕しています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

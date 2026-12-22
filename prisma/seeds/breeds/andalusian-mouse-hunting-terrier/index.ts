@@ -7,7 +7,7 @@ export default {
   maxHeight: 43,
   minWeight: 6,
   maxWeight: 13,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "アンダルシアン・マウス・ハンティング・テリアは、スペインのアンダルシア地方で生まれたテリア系の犬種です。ワイナリーの樽の間でネズミを狩る仕事に特化し、敏捷で活発な体質が魅力。ジャックラッセル・テリアに似た外見を持ちながら、より細身で長い脚が特徴です。家庭でも明るく社交的な性格で、子供たちとも上手に遊べます。狩猟本能が強いため、十分な運動が必要です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The breed's origins trace to the late 19th and early 20th centuries when British wine merchants brought Smooth Fox Terriers to Jerez, Spain. These dogs were crossed with local canines to create an effective rat hunter for the sherry wineries (bodegas). Toy Terrier blood was introduced in the early 1900s to refine the breed's size and agility. Officially recognized as a purebred in 2000 by Spain's Ministry of Agriculture and the Real Sociedad Canina de España, it is used to hunt rats, mice, and even rabbits.",
   featuresJa:
-    "中型サイズで肩高は雄オス理想40cm、メス38cm程度。細身で筋肉質な体躯を持ち、三角形の頭部に半平坦な頭蓋骨が特徴です。目は濃い色で表情豊か、長い吻部と高く付け根の耳は先端が折れ曲がります。被毛は短く滑らかで、主に白主体に黒とタンの三色パターン。尾は伝統的に短く切られますが、自然に短尾の個体も。脚は長めで俊敏な動きを支えます。全体的にアスリートのような洗練されたシルエットです。",
+    "小型サイズで肩高は雄オス理想40cm、メス38cm程度。細身で筋肉質な体躯を持ち、三角形の頭部に半平坦な頭蓋骨が特徴です。目は濃い色で表情豊か、長い吻部と高く付け根の耳は先端が折れ曲がります。被毛は短く滑らかで、主に白主体に黒とタンの三色パターン。尾は伝統的に短く切られますが、自然に短尾の個体も。脚は長めで俊敏な動きを支えます。全体的にアスリートのような洗練されたシルエットです。",
   featuresEn:
-    "Medium-sized with ideal withers height of 40 cm for males and 38 cm for females. Slender, muscular build with triangular head and semi-flat skull. Dark eyes, long muzzle, high-set ears folding at tips. Short, smooth coat typically tricolor: white body with black-and-tan head. Tail traditionally docked; some naturally bobbed. Long legs enable agility. Athletic, refined silhouette.",
+    "Small with ideal withers height of 40 cm for males and 38 cm for females. Slender, muscular build with triangular head and semi-flat skull. Dark eyes, long muzzle, high-set ears folding at tips. Short, smooth coat typically tricolor: white body with black-and-tan head. Tail traditionally docked; some naturally bobbed. Long legs enable agility. Athletic, refined silhouette.",
   traitsJa:
     "活発で勇敢、ネズミ狩りの本能が非常に強いテリアらしい性格です。賢く忠実で人懐っこく、子供や家族に優しい一面を持ち合わせます。警戒心が高く良き番犬にもなり得ますが、獲物への執着が強いため小動物との同居には注意。訓練しやすく適応力がありますが、しっかりした指導者が必要です。日常的に長時間の散歩や遊びを欠かさず、精神的な刺激を与えましょう。家庭でも陽気で楽しい存在です。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],

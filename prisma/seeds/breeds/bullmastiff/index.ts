@@ -7,17 +7,18 @@ export default {
   maxHeight: 69,
   minWeight: 41,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
-    "ブルマスティフはイギリス原産の大型犬種です。力強く筋肉質な体躯を持ち、忠実で保護本能の強い性格が特徴。19世紀に不法猟師から領地を守るために作出され、静かに忍び寄り侵入者を押さえ込む能力に優れています。家族には穏やかで愛情深く、優れた番犬として信頼されます。一貫したしつけと適度な運動で、健康的に暮らせます。",
+    "ブルマスティフはイギリス原産の超大型犬種です。力強く筋肉質な体躯を持ち、忠実で保護本能の強い性格が特徴。19世紀に不法猟師から領地を守るために作出され、静かに忍び寄り侵入者を押さえ込む能力に優れています。家族には穏やかで愛情深く、優れた番犬として信頼されます。一貫したしつけと適度な運動で、健康的に暮らせます。",
   descriptionEn:
-    "The Bullmastiff is a large dog breed originating from England. It has a powerful, muscular build and is known for its loyal and protective nature. Developed in the 19th century to guard estates from poachers, it excels at silently tracking and pinning intruders without mauling. Gentle and affectionate with family, it makes an excellent guard dog. Consistent training and moderate exercise are essential for its well-being.",
+    "The Bullmastiff is a giant dog breed originating from England. It has a powerful, muscular build and is known for its loyal and protective nature. Developed in the 19th century to guard estates from poachers, it excels at silently tracking and pinning intruders without mauling. Gentle and affectionate with family, it makes an excellent guard dog. Consistent training and moderate exercise are essential for its well-being.",
   historyJa:
     "ブルマスティフは19世紀中頃、イギリスの鳥獣管理人によって不法侵入者から敷地を守るために作出されました。イングリッシュ・マスティフとオールド・イングリッシュ・ブルドッグを交配させ、侵入者を傷つけずに押さえ込む能力が求められました。「ゲームキーパーの夜警犬」とも呼ばれ、1924年にザ・ケネルクラブ、1934年にアメリカンケネルクラブで公認され、1955年にはFCIにも認定されています。1928年にはデビアス社がダイヤモンド鉱山の警備犬として南アフリカに導入しました。第二次大戦後には、絶滅の危機にあったイングリッシュ・マスティフの血統を復活させるためにも貢献した歴史があります。",
   historyEn:
     "The Bullmastiff was developed in mid-19th century England by gamekeepers to protect estates from poachers. Created from a cross of the English Mastiff and the Old English Bulldog, it was valued for its ability to pin an intruder without mauling them. Initially known as the 'Gamekeeper's Night Dog', it was recognized by The Kennel Club in 1924, the American Kennel Club in 1934, and the FCI in 1955. In 1928, the De Beers company famously imported them to South Africa to guard diamond mines. The breed also played a crucial role after WWII, helping to restore the English Mastiff bloodline.",
   featuresJa:
-    "ブルマスティフは体高64-69cm（オス）、61-66cm（メス）、体重50-59kg（オス）、41-50kg（メス）の大型犬です。短く密生したコートはレッド、フォーン、ブリンドルのいずれかで、耐候性に優れます。頭部は大きく広平で、V字型の垂れ耳と暗色の目が特徴。体躯は対称的で力強く、肩から後躯までバランスが取れています。黒い鼻とマズルが警戒心を強調し、静かな威圧感を与えます。",
+    "ブルマスティフは体高64-69cm（オス）、61-66cm（メス）、体重50-59kg（オス）、41-50kg（メス）の超大型犬です。短く密生したコートはレッド、フォーン、ブリンドルのいずれかで、耐候性に優れます。頭部は大きく広平で、V字型の垂れ耳と暗色の目が特徴。体躯は対称的で力強く、肩から後躯までバランスが取れています。黒い鼻とマズルが警戒心を強調し、静かな威圧感を与えます。",
   featuresEn:
     "Bullmastiffs stand 64-69 cm (25-27 in) at the shoulder for males and 61-66 cm (24-26 in) for females, weighing 50-59 kg (110-130 lb) and 41-50 kg (90-110 lb) respectively. Their short, dense coat is weather-resistant in shades of red, fawn, or brindle. The head is large and broad with wrinkles, V-shaped drop ears, and dark eyes. The body is symmetrical, powerfully built with balanced fore- and hindquarters, and a black muzzle enhancing its alert expression.",
   traitsJa:
@@ -74,7 +75,7 @@ export default {
     "glaucoma",
   ],
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "red", "brindle"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "mask"],

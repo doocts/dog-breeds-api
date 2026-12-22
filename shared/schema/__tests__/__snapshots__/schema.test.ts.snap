@@ -69,6 +69,11 @@ type Breed {
   isHumanReviewed: Boolean
   japanKennelClub: JapanKennelClub
   kana: String
+
+  """
+  The size the American Kennel Club gives the breed, or else The Royal Kennel Club. \`size\` comes from the weight instead. Null when neither club lists the breed.
+  """
+  kennelClubSize: Size
   leg: Leg
   lifeExpectancy: Float
   locale: String

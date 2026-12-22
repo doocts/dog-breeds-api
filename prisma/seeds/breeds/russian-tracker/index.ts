@@ -7,15 +7,15 @@ export default {
   maxHeight: 76,
   minWeight: 45,
   maxWeight: 68,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
-    "ロシアン・トラッカーは絶滅した大型犬種で、ロシアン・レトリーバーとも呼ばれます。シベリアやコーカサス山脈の厳しい環境で何百年も羊の群れを守り、牧畜に活躍しました。厚い黄金色のダブルコートが寒さや野生動物から身を守ります。肩高76cm、体重68kgを超える堂々とした体躯ながら、素早く機敏。狼などの捕食者を追い払う勇敢さを持ち、知能も高く自立心が強い性格でした。ゴールデン・レトリーバーの祖先の一つとされ、伝説的な忠実さと耐久力で語り継がれています。",
+    "ロシアン・トラッカーは絶滅した超大型犬種で、ロシアン・レトリーバーとも呼ばれます。シベリアやコーカサス山脈の厳しい環境で何百年も羊の群れを守り、牧畜に活躍しました。厚い黄金色のダブルコートが寒さや野生動物から身を守ります。肩高76cm、体重68kgを超える堂々とした体躯ながら、素早く機敏。狼などの捕食者を追い払う勇敢さを持ち、知能も高く自立心が強い性格でした。ゴールデン・レトリーバーの祖先の一つとされ、伝説的な忠実さと耐久力で語り継がれています。",
   descriptionEn:
-    "The Russian Tracker, also known as the Russian Retriever, is an extinct large breed that protected and herded flocks in Siberia and the Caucasus Mountains for centuries. Its thick golden double coat shielded it from harsh weather and predators. Standing up to 76cm at the shoulder and weighing over 68kg, it was powerful yet fast and agile. Brave against wolves, highly intelligent, and self-reliant, it is considered an ancestor of the Golden Retriever, remembered for legendary loyalty and endurance.",
+    "The Russian Tracker, also known as the Russian Retriever, is an extinct giant breed that protected and herded flocks in Siberia and the Caucasus Mountains for centuries. Its thick golden double coat shielded it from harsh weather and predators. Standing up to 76cm at the shoulder and weighing over 68kg, it was powerful yet fast and agile. Brave against wolves, highly intelligent, and self-reliant, it is considered an ancestor of the Golden Retriever, remembered for legendary loyalty and endurance.",
   historyJa:
-    "ロシアン・トラッカーはアジア系ロシア原産の古い犬種です。コーカサス山脈の風雪きつい地域で、インド・アーリア人の羊群れを守り牧畜に長年使われました。19世紀後半まで存在が確認され、その後絶滅したとされます。大型で黄金色のレトリーバー型で、ブライトンのサーカスで活躍した一群がサー・ダドリー・マジョリバンクス卿により購入され、スコットランドで繁殖されました。ブラッドハウンドとの交配が記録され、これがゴールデン・レトリーバー型の開発につながりました。純血維持が難しく、新たな雑種の登場で役割を失いました。",
+    "ロシアン・トラッカーはアジア系ロシア原産の古い犬種です。コーカサス山脈の風雪きつい地域で、インド・アーリア人の羊群れを守り牧畜に長年使われました。19世紀後半まで存在が確認され、その後絶滅したとされます。超大型で黄金色のレトリーバー型で、ブライトンのサーカスで活躍した一群がサー・ダドリー・マジョリバンクス卿により購入され、スコットランドで繁殖されました。ブラッドハウンドとの交配が記録され、これがゴールデン・レトリーバー型の開発につながりました。純血維持が難しく、新たな雑種の登場で役割を失いました。",
   historyEn:
-    "The Russian Tracker originated in Asiatic Russia, used for centuries by Indo-Aryan people to protect flocks in the snowy Caucasus Mountains. Known until the late 19th century, it went extinct thereafter. A large golden retriever-type, a circus troupe in Brighton was bought by Sir Dudley Marjoribanks and bred in Scotland. Crossed with Bloodhounds, it contributed to the Golden Retriever type. Pure breeding failed amid new hybrids and shifting roles.",
+    "The Russian Tracker originated in Asiatic Russia, used for centuries by Indo-Aryan people to protect flocks in the snowy Caucasus Mountains. Known until the late 19th century, it went extinct thereafter. A giant golden retriever-type, a circus troupe in Brighton was bought by Sir Dudley Marjoribanks and bred in Scotland. Crossed with Bloodhounds, it contributed to the Golden Retriever type. Pure breeding failed amid new hybrids and shifting roles.",
   featuresJa:
     "ロシアン・トラッカーは肩高71～76cm、体重45～68kgの巨大な体躯を持ちます。厚いタフィー色のダブルコートが厳寒と捕食者から守ります。堂々とした長方形体型に強靭な筋肉、長い脚で機敏な動きを実現。黄金レトリーバーに似た優美な外見ながら、より大きく力強い印象です。鋭い嗅覚と持久力で長距離追跡が可能。垂れ耳と太い尾が特徴で、過酷な山岳地帯に適応した頑健な造りでした。伝説では、数ヶ月人間なしで群れを守り抜くほど自立していました。",
   featuresEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "yellow"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid"],

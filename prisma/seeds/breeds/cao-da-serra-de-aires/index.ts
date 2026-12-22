@@ -8,6 +8,7 @@ export default {
   minWeight: 17,
   maxWeight: 27,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "カオ・ダ・セーハ・デ・アイレスはポルトガル原産の中型牧羊犬です。シエラ・デ・アイレスの山岳地帯で育まれたこの犬種は、羊や牛、山羊、馬、豚まで多様な家畜を管理する万能な働き手として知られています。長く波打つ被毛と活発な表情が特徴的。知能が高く忠実で、家族を守る本能が強いです。現代では優れたコンパニオンとしても人気を集めています。",
   descriptionEn:

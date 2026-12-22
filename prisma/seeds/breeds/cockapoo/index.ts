@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 9.1,
   maxWeight: 10.9,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "コッカープーはコッカースパニエルとプードルを交配した人気のハイブリッド犬です。愛情深く明るい性格と、低アレルゲンで抜け毛の少ない美しいコートが魅力。家族の一員として穏やかに寄り添い、活発に遊ぶ姿が愛されています。小型から中型サイズで、室内飼いに適したコンパニオン犬として多くの家庭で迎え入れられています。知能の高さと人懐っこさが、初心者にも扱いやすい理由です。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Cockapoo emerged in the 1960s in the United States as one of the first designer dogs. Bred from the American Cocker Spaniel and primarily the Miniature Poodle, it combines the Spaniel's affectionate temperament with the Poodle's intelligence and low-allergen coat. Initially a crossbreed, it grew so popular that breeding between Cockapoos began, and clubs were established. Today, it's cherished worldwide as a companion dog, supported for its healthy hybrid vigor.",
   featuresJa:
-    "コッカープーのコートは長くカールまたはウェーブがかかり、黒、白、茶、金色など多彩な色と組み合わせが楽しめます。体高約36〜38cm、体重約9〜11kgの小型犬。顔は両親種の中間で、垂れ気味の耳と愛らしい表情が特徴です。体型はコンパクトで動きやすく、活発ながら穏やかな印象を与えます。低アレルゲン性が高く、定期的なトリミングで美しい毛並みを保てます。",
+    "コッカープーのコートは長くカールまたはウェーブがかかり、黒、白、茶、金色など多彩な色と組み合わせが楽しめます。体高約36〜38cm、体重約9〜11kgの中型犬。顔は両親種の中間で、垂れ気味の耳と愛らしい表情が特徴です。体型はコンパクトで動きやすく、活発ながら穏やかな印象を与えます。低アレルゲン性が高く、定期的なトリミングで美しい毛並みを保てます。",
   featuresEn:
-    "Cockapoos have a long, curly or wavy coat in various colors and combinations like black, white, brown, and golden. Standing about 36-38 cm tall and weighing 9-11 kg, they are small dogs. Their face is intermediate between parent breeds, with floppy ears and an endearing expression. Compact build allows easy movement, giving a lively yet gentle appearance. Low-allergen coat requires regular trimming to maintain its beauty.",
+    "Cockapoos have a long, curly or wavy coat in various colors and combinations like black, white, brown, and golden. Standing about 36-38 cm tall and weighing 9-11 kg, they are medium-sized dogs. Their face is intermediate between parent breeds, with floppy ears and an endearing expression. Compact build allows easy movement, giving a lively yet gentle appearance. Low-allergen coat requires regular trimming to maintain its beauty.",
   traitsJa:
     "コッカープーは人懐っこく、家族のそばを離れたくない甘えん坊です。プードル由来の高い知能でしつけが早く、遊び心たっぷりに応えてくれます。活発ですが過度な運動を必要とせず、毎日の散歩で満足。子供や他の犬とも仲良く、社交的な性格が魅力です。一人きりを嫌うため、共存しやすい環境が理想。明るく陽気な存在として家庭を和ませます。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "brown", "gold", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

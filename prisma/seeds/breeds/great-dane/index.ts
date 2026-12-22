@@ -8,6 +8,7 @@ export default {
   minWeight: 45,
   maxWeight: 90,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "グレート・デーンはドイツ原産の超大型犬種です。マスティフとサイトハウンドの特徴を併せ持ち、優雅で力強い体躯が印象的。「犬のアポロ神」とも称され、穏やかで友好的な性格をしています。その威厳ある姿から、米ペンシルベニア州の州犬にも指定されています。大型犬ゆえの健康管理が重要ですが、家族の一員として深い愛情を注ぐ伴侶犬です。",
   descriptionEn:

@@ -7,11 +7,11 @@ export default {
   maxHeight: 58,
   minWeight: 40,
   maxWeight: 45,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
-    "フィラ・ダ・テルセイラは、ポルトガルのアゾレス諸島テルセイラ島原産の絶滅した犬種です。家畜守護や農家の番犬として活躍した中型モロッサーで、特徴的なコルクねじ状の短い尾が有名でした。短く滑らかな被毛を持ち、頑丈な体格で厳しい環境に適応していました。見知らぬ人や他犬に警戒心が強く、経験豊富な飼い主に適した性格です。",
+    "フィラ・ダ・テルセイラは、ポルトガルのアゾレス諸島テルセイラ島原産の絶滅した犬種です。家畜守護や農家の番犬として活躍した大型モロッサーで、特徴的なコルクねじ状の短い尾が有名でした。短く滑らかな被毛を持ち、頑丈な体格で厳しい環境に適応していました。見知らぬ人や他犬に警戒心が強く、経験豊富な飼い主に適した性格です。",
   descriptionEn:
-    "The Terceira Mastiff is an extinct dog landrace from Terceira Island in Portugal's Azores. Used as a livestock guardian and farm dog, this medium-sized molosser is famous for its distinctive corkscrew-shaped short tail. It had a short smooth coat and a robust build adapted to harsh conditions. Wary of strangers and dog-aggressive, it suited experienced handlers.",
+    "The Terceira Mastiff is an extinct dog landrace from Terceira Island in Portugal's Azores. Used as a livestock guardian and farm dog, this large molosser is famous for its distinctive corkscrew-shaped short tail. It had a short smooth coat and a robust build adapted to harsh conditions. Wary of strangers and dog-aggressive, it suited experienced handlers.",
   historyJa:
     "フィラ・ダ・テルセイラは、15世紀頃にアゾレス諸島テルセイラ島へ入植したフランドル人やスペイン人によって持ち込まれた犬から発展しました。現地の犬とイングリッシュ・ブルドッグ、ドゴ・ド・ボルドー、ブラッドハウンドなどが交配され、農家の守護犬として定着。海賊にも好まれ闘犬としても用いられました。1960年代にポルトガル政府が復活を試みましたが、育種者との意見対立で失敗。1970年代に絶滅が宣言されました。",
   historyEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "yellow", "tan", "red", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "mask", "brindle"],

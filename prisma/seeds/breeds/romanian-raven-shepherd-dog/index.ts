@@ -7,17 +7,17 @@ export default {
   maxHeight: 80,
   minWeight: 45,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
-    "ルーマニアン・レイヴン・シェパード・ドッグは、ルーマニア原産の家畜守護犬です。黒い被毛が特徴で、強靭な体躯と勇敢な守護本能を持ちます。カルパチア山脈地域で羊や牛を守るために長年使われてきました。家族に対しては穏やかで献身的。知能が高く、独立心も強い大型犬です。",
+    "ルーマニアン・レイヴン・シェパード・ドッグは、ルーマニア原産の家畜守護犬です。黒い被毛が特徴で、強靭な体躯と勇敢な守護本能を持ちます。カルパチア山脈地域で羊や牛を守るために長年使われてきました。家族に対しては穏やかで献身的。知能が高く、独立心も強い超大型犬です。",
   descriptionEn:
-    "The Romanian Raven Shepherd Dog is a livestock guardian breed from Romania, known for its black coat, robust build, and brave protective instincts. Used for centuries in the Carpathian Mountains to protect sheep and cattle. Calm and devoted to family, highly intelligent and independent large breed.",
+    "The Romanian Raven Shepherd Dog is a livestock guardian breed from Romania, known for its black coat, robust build, and brave protective instincts. Used for centuries in the Carpathian Mountains to protect sheep and cattle. Calm and devoted to family, highly intelligent and independent giant breed.",
   historyJa:
     "ルーマニアン・レイヴン・シェパード・ドッグは、ルーマニアの南部カルパチア山脈とその周辺地域、アルジェシュ県、ブラショフ県などで自然発生した犬種です。黒い被毛からルーマニア語で「コルブ（カラス）」と呼ばれます。古くから羊の群れを狼や熊から守る役割を果たしてきました。2008年11月14日にルーマニア・ケネルクラブで公式認定。2024年9月17日にFCIで認められました。この犬種は、過酷な山岳環境で生き抜く強靭さと知恵を備えています。",
   historyEn:
     "The Romanian Raven Shepherd Dog is a natural breed from southern and sub-Carpathian regions of Romania, including Argeș, Brașov, Dâmbovița, and Prahova counties. Named 'Corb' (raven) for its black coat. Used for generations to guard livestock from wolves and bears. Officially recognized by the Romanian Kennel Club on November 14, 2008, and by the FCI on September 17, 2024.",
   featuresJa:
-    "ルーマニアン・レイヴン・シェパード・ドッグは、大型で筋肉質な体格を持ち、体高は雄70-80cm、雌65-75cm。体重は体高に比例し、45-59kg程度です。被毛は黒く、7-10cmの長さで厚みがあります。頭部は強靭で円錐形の吻部を持ち、V字型の垂れ耳、小さなアーモンド形の琥珀色眼睛が特徴。首は太くしっかり、胸は深く、体は長方形。強力な吠え声で広範囲を守ります。耐久力と敏捷性に優れています。",
+    "ルーマニアン・レイヴン・シェパード・ドッグは、超大型で筋肉質な体格を持ち、体高は雄70-80cm、雌65-75cm。体重は体高に比例し、45-59kg程度です。被毛は黒く、7-10cmの長さで厚みがあります。頭部は強靭で円錐形の吻部を持ち、V字型の垂れ耳、小さなアーモンド形の琥珀色眼睛が特徴。首は太くしっかり、胸は深く、体は長方形。強力な吠え声で広範囲を守ります。耐久力と敏捷性に優れています。",
   featuresEn:
     "The Romanian Raven Shepherd Dog is large and muscular, with males 70-80 cm (28-31 in) tall and females 65-75 cm (26-30 in). Weight proportional to height, around 99-130 lb. Black coat 7-10 cm long. Strong conical head, V-shaped floppy ears, small oblique amber eyes. Thick neck, deep chest, rectangular body. Powerful bark carries far. Exceptional endurance and agility.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 18,
   maxWeight: 23,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "イースト・シベリアン・ライカはロシア東部の厳しい自然環境で育まれた狩猟犬種です。スピッツタイプの体躯を持ち、厚い二重被毛が極寒の気候から身を守ります。大型の獲物から小型の鳥類まで幅広く狩る能力に優れ、勇敢で独立心の強い性格が特徴。家族には忠実で警戒心も高く、優れた番犬としても活躍します。運動量が多く、毎日十分な活動を必要とします。健康状態が良好で、長寿傾向も見られます。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver", "red", "brown", "black-and-tan", "grizzle"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "bicolor", "tricolor", "ticked"],

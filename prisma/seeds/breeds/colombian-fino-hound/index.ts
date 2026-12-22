@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 15,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "コロンビアン・フィノ・ハウンドはコロンビア原産の希少なセントハウンドです。活発で知的な性格を持ち、優れた嗅覚を活かした狩猟犬として活躍します。短い被毛が特徴で、標準サイズとグランデサイズの2種類が存在。家族思いで忍耐強く、遊び心あふれる一面も見せます。コロンビアの多様な地形に適応した丈夫な体躯が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "black", "white", "brown", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "other"],

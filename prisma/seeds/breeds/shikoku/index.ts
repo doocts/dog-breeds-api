@@ -8,6 +8,7 @@ export default {
   minWeight: 15,
   maxWeight: 23,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "四国犬は日本原産の狩猟犬種です。精悍な風貌と優れた持久力を持ち、四国山地の険しい地形を駆け巡るのに適した体格を備えています。忠実で主人に献身的、敏捷で勇敢な性格が魅力。家族を守る保護本能も強い一方、早期の社会化で穏やかな家庭犬としても活躍します。厚い二重被毛は芝麻色などの美しい毛色をまとい、野生的な美しさを放ちます。定期的な運動と精神的な刺激が健康維持に欠かせません。",
   descriptionEn:

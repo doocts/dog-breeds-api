@@ -7,7 +7,8 @@ export default {
   maxHeight: 64,
   minWeight: 21.8,
   maxWeight: 29.9,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ショートヘアード・ハンガリアン・ビズラはハンガリー原産の優雅な狩猟犬です。黄金がかった錆色の短毛に覆われ、筋肉質で引き締まった体躯を持ちます。忠実で愛情深く、家族の一員として寄り添う姿が魅力。高い運動能力と知性を備え、狩猟やスポーツに優れます。穏やかな性格ながらエネルギッシュで、毎日の長時間の運動が欠かせません。子どもや他のペットとも良好な関係を築きやすい社交性があります。短毛のためお手入れは簡単ですが、精神的安定のため常に一緒に過ごす環境が理想です。この犬種はハンガリーの9大犬種の一つとして国家的に認められています。",
   descriptionEn:
@@ -17,9 +18,9 @@ export default {
   historyEn:
     "The history of the Shorthaired Hungarian Vizsla dates back to the 10th century. Developed from hounds brought by Magyar tribes to Hungary's central plains. Used in falconry by the 14th century, it hunted deer, boar, and wolves. Fixed as a pure breed in the late 19th century, prized by nobility and hunters. Nearly extinct during the World Wars, revived by refugees carrying dogs abroad. Now recognized as one of Hungary's national treasures, popular worldwide for both hunting and as family dogs. The extinct Pannonian Hound and the Turkish Yellow Dog have both been suggested among its ancestors.",
   featuresJa:
-    "ショートヘアード・ハンガリアン・ビズラは中型犬で、体高オス58～64cm、メス54～60cm、体重21.8～29.9kg程度です。黄金錆色からダークサンディゴールドの短く密生した被毛が特徴で、光沢があり耐久性に優れます。耳は柔らかく垂れ、目は優しいアーモンド型。体は長方形に近く、筋肉質でしなやかな脚部を持ち、優れたスタミナを発揮します。貴族的な洗練された頭部と姿勢が印象的。狩猟本能が強く、ポインティングやリトリーブに秀でています。全体的にバランスの取れたエレガントなシルエットです。",
+    "ショートヘアード・ハンガリアン・ビズラは大型犬で、体高オス58～64cm、メス54～60cm、体重21.8～29.9kg程度です。黄金錆色からダークサンディゴールドの短く密生した被毛が特徴で、光沢があり耐久性に優れます。耳は柔らかく垂れ、目は優しいアーモンド型。体は長方形に近く、筋肉質でしなやかな脚部を持ち、優れたスタミナを発揮します。貴族的な洗練された頭部と姿勢が印象的。狩猟本能が強く、ポインティングやリトリーブに秀でています。全体的にバランスの取れたエレガントなシルエットです。",
   featuresEn:
-    "The Shorthaired Hungarian Vizsla is medium-sized, with males 58-64 cm tall, females 54-60 cm, weighing 48-66 lbs. Features a short, dense coat in golden rust to dark sandy gold shades, glossy and weather-resistant. Ears are floppy, eyes almond-shaped and gentle. Rectangular body, muscular with lean, athletic legs for stamina. Noble head and carriage. Strong hunting instincts excel in pointing and retrieving. Elegant, balanced silhouette.",
+    "The Shorthaired Hungarian Vizsla is large, with males 58-64 cm tall, females 54-60 cm, weighing 48-66 lbs. Features a short, dense coat in golden rust to dark sandy gold shades, glossy and weather-resistant. Ears are floppy, eyes almond-shaped and gentle. Rectangular body, muscular with lean, athletic legs for stamina. Noble head and carriage. Strong hunting instincts excel in pointing and retrieving. Elegant, balanced silhouette.",
   traitsJa:
     "ショートヘアード・ハンガリアン・ビズラは穏やかで愛情深い性格です。家族に献身的で、常に側にいたい「ベルクロドッグ」と呼ばれます。賢く感受性が豊かで、ポジティブな訓練に素早く反応します。エネルギッシュなので、毎日2時間以上の散歩や遊びが必要です。孤独耐性が低く、分離不安を起こしやすい点に注意。一方で子どもや他の犬とも友好的で、社交的です。警戒心もあり見張り役としても優秀。アクティブな生活を送る飼い主さんにぴったりです。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "gundogs",
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "red", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

@@ -8,6 +8,7 @@ export default {
   minWeight: 13,
   maxWeight: 20,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "クロアチアン・シープドッグはクロアチア原産の牧羊犬で、活発で知的な性格が魅力です。黒いダブルコートに覆われ、俊敏で持久力のある体躯を持ちます。家族への忠誠心が強く、勇敢で信頼できるパートナーとして知られています。訓練しやすく、牧羊や保護の仕事に優れています。適度な運動と精神的な刺激を与えれば、家庭でも優れたコンパニオンとなります。",
   descriptionEn:

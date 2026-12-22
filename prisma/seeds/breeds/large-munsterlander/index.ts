@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ドイツ原産のラージ・ミュンスターレンダーは、多才な狩猟犬として知られています。知性と忠誠心に富み、優れた嗅覚で獲物を探し出し、回収する能力が際立ちます。穏やかな性格で家族に寄り添う一面も持ち、適度な運動と精神的な刺激を与えれば、理想的なコンパニオンとなります。ただし、特定の遺伝疾患に注意が必要です。",
   descriptionEn:

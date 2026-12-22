@@ -7,7 +7,7 @@ export default {
   maxHeight: 59,
   minWeight: 20,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ラーニドロイズ・セッターはウェールズのラーニドロイズ地方原産の絶滅したセッター犬種です。急峻な丘陵地帯での狩猟に適した頑健な体格と耐久力が特徴。乳白色の被毛を持ち、過酷な地形でも優れたパフォーマンスを発揮しました。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   unitedKennelClubSlug: null,
   countrySlug: "united-kingdom",
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

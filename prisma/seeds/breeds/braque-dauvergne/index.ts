@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 30,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "オーヴェルニュー・ポインターはフランス原産の頑丈なポインター犬種です。黒と白の美しい被毛を持ち、優れた嗅覚と持久力で狩猟に適しています。穏やかで愛情深い性格が家族にも好相性。毎日の運動が欠かせず、広い場所で本領を発揮します。",
   descriptionEn:

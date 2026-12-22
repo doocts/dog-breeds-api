@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 40,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ブラッコ・イタリアーノはイタリア原産の古いポインティング犬種です。家庭では穏やかで優しく、野外では疲れ知らずの万能猟犬として活躍します。強靭な体躯と優れた嗅覚を持ち、どんな狩猟にも適応可能です。賢く訓練しやすく、アクティブな家族に適した忠実なパートナーです。垂れ耳と特徴的な頭部が印象的な外見を形成しています。",
   descriptionEn:

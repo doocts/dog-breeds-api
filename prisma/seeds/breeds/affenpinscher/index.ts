@@ -56,6 +56,7 @@ export default {
     "seasonal-flank-alopecia",
   ],
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   roleSlug: "companion",
   coatSlug: "wire",
   earSlugs: ["button", "prick"],

@@ -61,9 +61,9 @@ export const loadBreedListRelations = async (
 ): Promise<(breed: SluggedRow) => SluggedRow> => {
   const loads: Array<[string, Promise<RelationValue>]> = [
     ...BREED_SINGLE_RELATIONS.filter(({ singular }) => fields.has(singular)).map(
-      ({ singular, foreignKey }): [string, Promise<RelationValue>] => [
+      ({ singular, foreignKey, master }): [string, Promise<RelationValue>] => [
         singular,
-        loadSingle(delegateOf(prisma, singular), foreignKey),
+        loadSingle(delegateOf(prisma, master), foreignKey),
       ],
     ),
     ...Object.entries(BREED_MANY_TO_MANY_SINGULAR_BY_PLURAL)

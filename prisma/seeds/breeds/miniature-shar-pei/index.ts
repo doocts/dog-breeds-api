@@ -7,7 +7,7 @@ export default {
   maxHeight: 43,
   minWeight: 11,
   maxWeight: 17,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ミニチュア・シャー・ペイは、中国原産のシャー・ペイを小型化した純血種です。全身に特徴的なしわがあり、愛情深く家族に忠実。短い毛並みで手入れが簡単ですが、水嫌いが強く運動量を確保する必要があります。平均寿命は約10年。遊び好きで子供や他の犬とも良好な関係を築けます。",
   descriptionEn:
@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Miniature Shar Pei was developed by selectively breeding Shar Peis with recessive genes for smaller size. Originating from China over 2000 years ago as guard, fighting, and farm dogs. Miniaturized in the US in the 1970s for companionship. Features more wrinkles than standard; recognized by some clubs like CKC.",
   featuresJa:
-    "体高約43cm、体重17kgまでの小型犬。短く剛毛の馬毛状コートで、茶、白、茶色系、灰、黒などの毛色があります。大きな頭部に短いマズル、小さな三角耳、太く巻きつく尾が特徴。全身の深いしわが印象的で、筋肉質ながら頑丈な体躯をしています。脚は直立し、並行です。",
+    "体高約43cm、体重17kgまでの中型犬。短く剛毛の馬毛状コートで、茶、白、茶色系、灰、黒などの毛色があります。大きな頭部に短いマズル、小さな三角耳、太く巻きつく尾が特徴。全身の深いしわが印象的で、筋肉質ながら頑丈な体躯をしています。脚は直立し、並行です。",
   featuresEn:
     "Shoulder height up to 43 cm (17 in), weight up to 17 kg (38 lbs). Short, harsh horsehair coat in tan, white, brown shades, gray, black. Large head, short muzzle, small triangular ears, thick curled tail. Deep wrinkles cover the body on a muscular, sturdy frame with straight parallel legs.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["tan", "white", "brown", "silver", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

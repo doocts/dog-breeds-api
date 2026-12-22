@@ -8,6 +8,7 @@ export default {
   minWeight: 30,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ダッチ・シェパードはオランダ原産の牧羊犬で、活発で知能が高く、運動神経に優れた犬種です。短毛・長毛・粗毛の3種類の被毛を持ち、ゴールドやシルバーのブリンドル模様が特徴。牧畜や警察業務、捜索救助など多様な役割に適応します。忠実で家族に献身的ですが、高い運動量を必要とするため、アクティブな生活を好む飼い主さんに適しています。適切な訓練で素晴らしいパートナーとなります。",
   descriptionEn:

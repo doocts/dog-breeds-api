@@ -8,6 +8,7 @@ export default {
   minWeight: 18,
   maxWeight: 27,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ビアデッド・コリーは、スコットランド原産の牧羊犬です。長い二重被毛が特徴で、自然に中央で分かれるトップコートを持ちます。活発で遊び心あふれる性格が魅力。家庭犬としても優れ、賢く忠実なパートナーとなります。定期的な運動とグルーミングが欠かせません。",
   descriptionEn:

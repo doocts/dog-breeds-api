@@ -8,6 +8,7 @@ export default {
   minWeight: 1.8,
   maxWeight: 3.6,
   sizeSlug: "toy",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "ビューワー・テリアはドイツ原産のトイ犬種です。長く美しい三色被毛が特徴で、愛情深く遊び好きな性格が魅力。ヨークシャー・テリアの血を引く優雅な小型犬で、家族の伴侶として最適です。活発で賢く、毎日の散歩や遊びが欠かせません。定期的なグルーミングで美しい毛並みを保ちましょう。比較的新しい犬種ながら、人気の高い愛玩犬です。",
   descriptionEn:

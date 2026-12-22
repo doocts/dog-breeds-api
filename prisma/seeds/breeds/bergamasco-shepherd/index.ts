@@ -7,19 +7,20 @@ export default {
   maxHeight: 62,
   minWeight: 26,
   maxWeight: 38,
-  sizeSlug: "medium",
+  sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
-    "ベルガマスコ・シェパード・ドッグは、イタリアのアルプス原産の牧羊犬です。特徴的なフェルト状の被毛が全身を覆い、厳しい山岳環境から身を守ります。中型で頑丈な体格を持ち、独立心が強く忠実な性格が魅力。家族や家畜を守る本能が強く、穏やかで忍耐強いパートナーとして知られています。定期的な被毛の手入れが必要ですが、低脱毛で手間が少ない点も人気です。知能が高く、訓練次第で優れたコンパニオン犬になります。",
+    "ベルガマスコ・シェパード・ドッグは、イタリアのアルプス原産の牧羊犬です。特徴的なフェルト状の被毛が全身を覆い、厳しい山岳環境から身を守ります。大型で頑丈な体格を持ち、独立心が強く忠実な性格が魅力。家族や家畜を守る本能が強く、穏やかで忍耐強いパートナーとして知られています。定期的な被毛の手入れが必要ですが、低脱毛で手間が少ない点も人気です。知能が高く、訓練次第で優れたコンパニオン犬になります。",
   descriptionEn:
-    "The Bergamasco Shepherd is a herding dog from the Italian Alps, renowned for its distinctive felted coat that protects against harsh mountain weather. Medium-sized and robust, it has an independent yet loyal temperament. Protective of family and livestock, it is calm and patient. Regular coat maintenance is required, but it sheds little once mature. Intelligent and trainable, it makes an excellent companion.",
+    "The Bergamasco Shepherd is a herding dog from the Italian Alps, renowned for its distinctive felted coat that protects against harsh mountain weather. Large and robust, it has an independent yet loyal temperament. Protective of family and livestock, it is calm and patient. Regular coat maintenance is required, but it sheds little once mature. Intelligent and trainable, it makes an excellent companion.",
   historyJa:
     "ベルガマスコ・シェパード・ドッグの正確な起源は不明ですが、古代アジアの牧羊犬が祖先と考えられています。1881年にミラノのドッグショーで初めて展示され、1891年にイタリアの血統登録簿に初登録されました。1949年には犬種協会が設立され、1956年にFCI（国際畜犬連盟）の公認を取得。第二次世界大戦中には頭数が激減し絶滅の危機に瀕しましたが、ベルガモ出身のブリーダーの努力により復興を遂げました。現在は国際的に認められた犬種として存続しています。",
   historyEn:
     "The Bergamasco Shepherd's ancient origins are unknown, though a 2018 genetic study found shared haplotypes with breeds like the Berger Picard and Briard. A dog of this type was first shown in Milan in 1881 and registered in 1891. An official breed association was formed in 1949, and the FCI granted full recognition in 1956. The breed's numbers dwindled significantly during the mid-20th century, particularly after World War II, but dedicated breeders revived it. Now internationally recognized, it remains a relatively rare breed.",
   featuresJa:
-    "頑丈でバランスの取れた中型犬で、体高はオス58-62cm、メス54-58cm、体重はオス32-38kg、メス26-32kgです。体型はほぼ正方形。被毛は3層構造で、背中や後躯で長いフェルト状の塊を形成し、狼の牙から身を守る鎧の役割も果たします。前躯は山羊のようなウェーブがかかり、顔と尾の部分の毛は絡まりません。毛色は淡いグレーから黒まで、わずかなイサベラや茶色が許容されます。頭部は比較的細く、表情豊か。脚は強靭で持久力があり、牧羊作業に適した筋肉質な体躯を持っています。",
+    "頑丈でバランスの取れた大型犬で、体高はオス58-62cm、メス54-58cm、体重はオス32-38kg、メス26-32kgです。体型はほぼ正方形。被毛は3層構造で、背中や後躯で長いフェルト状の塊を形成し、狼の牙から身を守る鎧の役割も果たします。前躯は山羊のようなウェーブがかかり、顔と尾の部分の毛は絡まりません。毛色は淡いグレーから黒まで、わずかなイサベラや茶色が許容されます。頭部は比較的細く、表情豊か。脚は強靭で持久力があり、牧羊作業に適した筋肉質な体躯を持っています。",
   featuresEn:
-    "Robust medium-sized dog with square outline: males 58-62 cm tall, 32-38 kg; females 54-58 cm, 26-32 kg. Coat is three-layered, forming long felted flocks on the back and hindquarters, wavy like a goat's on the front. Colors range from pale grey to black, with isabella or fulvous tinges allowed. Head is proportionate, expression alert. Strong legs and muscular build suit herding.",
+    "Robust large dog with square outline: males 58-62 cm tall, 32-38 kg; females 54-58 cm, 26-32 kg. Coat is three-layered, forming long felted flocks on the back and hindquarters, wavy like a goat's on the front. Colors range from pale grey to black, with isabella or fulvous tinges allowed. Head is proportionate, expression alert. Strong legs and muscular build suit herding.",
   traitsJa:
     "穏やかで忠実、知能が高く独立心の強い性格です。家族に深い絆を結び、子供や他の動物とも良好に過ごせます。見知らぬ人には警戒し、静かに見張る護衛本能があります。訓練は忍耐強く一貫したアプローチが効果的ですが、時に頑固な一面を見せることも。感情豊かで分離不安を起こしやすいため、十分な関わりが必要です。適度な運動と精神刺激で、落ち着いた優れた家庭犬になります。",
   traitsEn:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["silver", "black", "brown", "fawn"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],

@@ -212,7 +212,7 @@ export const resolvers = {
             return { ...(row[relation.singular] as LocalizedRow), locale: row.locale };
           const foreignKeyValue = row[relation.foreignKey] as string | null | undefined;
           if (!foreignKeyValue) return null;
-          return getRelatedMaster(context, relation.singular, foreignKeyValue, row.locale);
+          return getRelatedMaster(context, relation.master, foreignKeyValue, row.locale);
         },
       ]),
     ),

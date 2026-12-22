@@ -7,17 +7,18 @@ export default {
   maxHeight: 30,
   minWeight: 2.5,
   maxWeight: 4,
-  sizeSlug: "small",
+  sizeSlug: "toy",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
-    "イタリアのボローニャ原産の小型犬種、ボロニーズは純白の長くふわふわした被毛が特徴です。穏やかで忠実な性格を持ち、家族の一員として常に寄り添います。遊び好きで人懐っこく、コンパニオンドッグとして理想的。適度な運動と毎日のブラッシングで健康を保てます。アパート暮らしにも適応し、低い運動量で済む点も魅力です。知能が高く訓練しやすいため、初心者にもおすすめの犬種です。",
+    "イタリアのボローニャ原産の超小型犬種、ボロニーズは純白の長くふわふわした被毛が特徴です。穏やかで忠実な性格を持ち、家族の一員として常に寄り添います。遊び好きで人懐っこく、コンパニオンドッグとして理想的。適度な運動と毎日のブラッシングで健康を保てます。アパート暮らしにも適応し、低い運動量で済む点も魅力です。知能が高く訓練しやすいため、初心者にもおすすめの犬種です。",
   descriptionEn:
-    "The Bolognese is a small companion dog breed from Bologna, Italy, recognized for its long, fluffy pure-white coat. Calm and faithful, they form strong bonds with family members and enjoy playful interactions. With moderate exercise needs and low shedding, they adapt well to apartment living. Intelligent and easy to train, they make excellent pets for first-time owners.",
+    "The Bolognese is a toy companion dog breed from Bologna, Italy, recognized for its long, fluffy pure-white coat. Calm and faithful, they form strong bonds with family members and enjoy playful interactions. With moderate exercise needs and low shedding, they adapt well to apartment living. Intelligent and easy to train, they make excellent pets for first-time owners.",
   historyJa:
     "11世紀頃からイタリアのボローニャ地方に存在したとされる古い犬種です。その起源には、ウォーター・スパニエルを小型化した説や、古代の愛玩犬から生まれた説など諸説あります。ルネサンス期にはビション系犬種としてヨーロッパ貴族に溺愛され、宝石付きの首輪をつけ、香水の風呂に入るなど贅沢な生活を送っていました。メディチ家はブリーダーとしても名高く、ルイ16世、スペインのフェリペ2世、オーストリアのマリア・テレジア、ロシアのエカチェリーナ2世など多くの権力者が所有。特にエカチェリーナは愛犬の死後、剥製にして傍に置いたとされ、その剥製は今も博物館にあります。2度の世界大戦では貴族によって疎開され、絶滅の危機を免れました。現在も希少犬種ですが、その歴史的背景と共に世界中で愛されています。",
   historyEn:
     "Dating to 11th-century Bologna, Italy, the Bolognese is an ancient breed with debated origins, possibly from Water Spaniels or other early companion dogs. As part of the Bichon family, they were adored by European nobility during the Renaissance, living lives of luxury with jeweled collars and perfume baths. The Medici family were notable breeders, and famous owners included Louis XVI of France, Philip II of Spain, Empress Maria Theresa of Austria, and Catherine the Great of Russia. Catherine was so devoted that she had her deceased dog preserved by taxidermy, which remains in a museum today. The breed survived the World Wars by being evacuated by their noble owners and, while still rare, is cherished worldwide for its rich history.",
   featuresJa:
-    "ボロニーズの被毛は純白で長くふわふわした質感を持ち、体全体に緩やかなカールがかかります。顔周りは短めで、ウールのような手触りが特徴。体高はオス27-30cm、メス25-28cm、体重2.5-4kgの小型で頑丈な体躯。体は正方形に近く、短い鼻と大きな黒い目が印象的な表情を生み出します。垂れ耳と背中に沿う長い尾も愛らしいポイント。自然な姿を保つのが理想です。",
+    "ボロニーズの被毛は純白で長くふわふわした質感を持ち、体全体に緩やかなカールがかかります。顔周りは短めで、ウールのような手触りが特徴。体高はオス27-30cm、メス25-28cm、体重2.5-4kgの超小型で頑丈な体躯。体は正方形に近く、短い鼻と大きな黒い目が印象的な表情を生み出します。垂れ耳と背中に沿う長い尾も愛らしいポイント。自然な姿を保つのが理想です。",
   featuresEn:
     "The Bolognese features a pure white, long fluffy coat with loose ringlets covering the body, woolly in texture rather than silky. Males stand 27-30 cm tall, females 25-28 cm, weighing 2.5-4 kg in a sturdy, square-proportioned body. Short muzzle, large dark eyes, pendant ears, and a long tail carried over the back create an expressive face. The natural, untrimmed coat is preferred.",
   traitsJa:
@@ -54,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid"],

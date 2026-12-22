@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "カロライナ・ドッグはアメリカ南東部原産の希少な犬種です。中型でジャッカルや狼のような野性的な外見を持ち、立ち耳にフック状の尾が特徴的。原始的な気質から独立心が強く、家族には忠実ですが見知らぬ人には警戒します。活発で狩猟本能が旺盛、十分な運動と一貫したしつけが欠かせません。野生で生き抜いた強靭さと知性を併せ持ち、経験豊富な飼い主に適したパートナーです。",
   descriptionEn:

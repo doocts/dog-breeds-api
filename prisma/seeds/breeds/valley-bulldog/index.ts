@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 23,
   maxWeight: 57,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ヴァレー・ブルドッグはカナダのノバスコシア州アナポリス・バレーで生まれたハイブリッド犬種です。イングリッシュ・ブルドッグとボクサーの交配により、筋肉質で頑丈な体格と優れた気質を備えています。コンパクトな体躯ながら運動能力が高く、家族に寄り添う愛情深い性格が魅力。穏やかで遊び心があり、子どもや他の犬とも良好な関係を築きやすいです。日常的な運動と適度なケアで健康を維持できます。",
   descriptionEn:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Valley Bulldog originated around the 1950s in Canada's Annapolis Valley, Nova Scotia. It was developed by crossing the English Bulldog's courage with the Boxer's athleticism to create a durable working dog for farm and ranch tasks, including cattle work and guarding. Generations of selective breeding by local breeders have stabilized its traits, and it is now recognized by organizations like IOEBA as a reliable companion breed.",
   featuresJa:
-    "筋肉質で頑丈な体格を持ち、広い胸と厚い首が特徴です。体高は30〜64cm、体重23〜57kgの中型犬。被毛は短く滑らかで、ブリンドル、フォーン、レッド、ホワイト、タンなどの色合いが一般的。頭部は大きく、鼻吻は短めでローズ耳やボタン耳。尾は短いスタンプ状かスクリュー状。強靭な顎と歯を持ち、見た目は力強いながら動きは機敏です。",
+    "筋肉質で頑丈な体格を持ち、広い胸と厚い首が特徴です。体高は30〜64cm、体重23〜57kgの大型犬。被毛は短く滑らかで、ブリンドル、フォーン、レッド、ホワイト、タンなどの色合いが一般的。頭部は大きく、鼻吻は短めでローズ耳やボタン耳。尾は短いスタンプ状かスクリュー状。強靭な顎と歯を持ち、見た目は力強いながら動きは機敏です。",
   featuresEn:
-    "Valley Bulldogs have a muscular, sturdy build with a broad chest and thick neck. Standing 30-64cm tall and weighing 23-57kg, they are medium-sized dogs. Their short, smooth coat comes in colors like brindle, fawn, red, white, and tan. They feature a large head, short muzzle, rose or button ears, and a short stump or screw tail. Powerful jaws and teeth give them a strong appearance paired with agile movement.",
+    "Valley Bulldogs have a muscular, sturdy build with a broad chest and thick neck. Standing 30-64cm tall and weighing 23-57kg, they are large dogs. Their short, smooth coat comes in colors like brindle, fawn, red, white, and tan. They feature a large head, short muzzle, rose or button ears, and a short stump or screw tail. Powerful jaws and teeth give them a strong appearance paired with agile movement.",
   traitsJa:
     "愛情深く陽気で、家族に忠実な優れた気質を持ちます。ボクサーの影響で遊び好きで活発、ブルドッグの穏やかさを併せ持ち、子どもや他犬に優しいです。知能が高く訓練しやすく、番犬としても頼りになります。室内では落ち着いていますが、適度な運動でエネルギーを発散させるのが理想。甘えん坊で留守番が苦手な面もあります。",
   traitsEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "red", "white", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "tan"],
