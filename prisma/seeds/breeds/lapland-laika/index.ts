@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Lapland Laika traces its roots to the indigenous peoples of Russia's northern Lapland region, used for hunting and herding since ancient times. Descended from primitive Spitz dogs, it developed remarkable endurance in extreme environments. Systematized in the late 20th century and recognized by the Russian Kennel Club. Continues to serve as a hunting dog, valued for versatile performance in cold climates.",
   featuresJa:
-    "中型建ての体躯に、立ち耳と背中に巻きつく巻き尾が特徴です。二重被毛は黒、灰色、白など多様な色合いを持ち、粗く硬い上毛と密な下毛で寒さから守ります。楔形の頭部に鋭い表情、矩形の強靭な体幹。脚は適度な長さで持久走行に適し、敏捷な動きを実現。野生的な美しさを湛えた外見です。",
+    "小型の体躯に、立ち耳と背中に巻きつく巻き尾が特徴です。二重被毛は黒、灰色、白など多様な色合いを持ち、粗く硬い上毛と密な下毛で寒さから守ります。楔形の頭部に鋭い表情、矩形の強靭な体幹。脚は適度な長さで持久走行に適し、敏捷な動きを実現。野生的な美しさを湛えた外見です。",
   featuresEn:
-    "Medium build with erect ears and a curled tail over the back. Double coat in black, gray, white, or variations, featuring harsh outer guard hairs and dense undercoat for cold protection. Wedge-shaped head with alert expression, rectangular sturdy body. Legs of moderate length enable endurance running and agile movement. Exhibits primitive, striking beauty.",
+    "Small build with erect ears and a curled tail over the back. Double coat in black, gray, white, or variations, featuring harsh outer guard hairs and dense undercoat for cold protection. Wedge-shaped head with alert expression, rectangular sturdy body. Legs of moderate length enable endurance running and agile movement. Exhibits primitive, striking beauty.",
   traitsJa:
     "独立心旺盛で狩猟本能が強く、活発な運動を必要とします。飼い主には深い忠誠を示し、家族の一員として絆を築きますが、見知らぬ人には警戒心を抱きやすい。寒冷地での長時間活動に耐え、屋外生活を好みます。根気強い訓練で従順さを引き出し、早期社会化が成功の鍵。退屈を嫌い、刺激的な環境で輝きます。",
   traitsEn:

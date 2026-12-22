@@ -9,7 +9,7 @@ export default {
   maxWeight: 30,
   sizeSlug: "large",
   descriptionJa:
-    "エントレブッハー・キャトル・ドッグは、スイスの山岳地帯で生まれた小型の牧牛犬です。スイス・マウンテンドッグ4種の中で最も小柄ながら、頑強で俊敏。トライカラーの美しい被毛を持ち、活発で忠実な性格が魅力です。牧畜作業に優れ、家族ペットとしても適応します。毎日十分な運動を欠かさず、早期のしつけで素晴らしいパートナーに育ちます。",
+    "エントレブッハー・キャトル・ドッグは、スイスの山岳地帯で生まれた大型の牧牛犬です。スイス・マウンテンドッグ4種の中で最も小柄ながら、頑強で俊敏。トライカラーの美しい被毛を持ち、活発で忠実な性格が魅力です。牧畜作業に優れ、家族ペットとしても適応します。毎日十分な運動を欠かさず、早期のしつけで素晴らしいパートナーに育ちます。",
   descriptionEn:
     "The Entlebucher Mountain Dog is a compact herding breed from the Swiss Alps, the smallest of the four Swiss Mountain Dogs. Robust and agile with a striking tricolor coat, they excel in cattle driving. Energetic and loyal, they make devoted family companions when given ample exercise and consistent training.",
   historyJa:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "Originating from Switzerland's Entlebuch Valley, the Entlebucher is the smallest of the four Sennenhund breeds. Historically used for herding cattle and guarding farms, it was first documented in 1889. The breed gained formal notice in 1913 when four examples were shown to Professor Albert Heim, a promoter of native Swiss breeds. However, its development was stalled by World War I, and for a time, no examples could be found. The first breed club was formed in 1926, and the first standard was written in 1927 after 16 dogs were located, slowly restoring the breed. Today, it is primarily kept as a lively and versatile companion.",
   featuresJa:
-    "がっしりとした中型犬で、筋肉質でコンパクトな体格をしています。近縁種のバーニーズ・マウンテン・ドッグより脚が短く、俊敏な動きが可能です。被毛はなめらかなショートコートで、毛色はブラック、タン、ホワイトのトライカラー。顔の横に垂れた大きめの耳と、太い垂れ尾が特徴で、生まれつき短い尾を持つ個体もいます。かつては断尾も行われましたが、現在はほとんど見られません。明るく知的な表情をしています。",
+    "がっしりとした大型犬で、筋肉質でコンパクトな体格をしています。近縁種のバーニーズ・マウンテン・ドッグより脚が短く、俊敏な動きが可能です。被毛はなめらかなショートコートで、毛色はブラック、タン、ホワイトのトライカラー。顔の横に垂れた大きめの耳と、太い垂れ尾が特徴で、生まれつき短い尾を持つ個体もいます。かつては断尾も行われましたが、現在はほとんど見られません。明るく知的な表情をしています。",
   featuresEn:
-    "A sturdy, medium-sized dog with a compact and muscular build. Females tend to have a square body, while males are slightly longer. The head is well-proportioned with a strong, flat skull and a powerful jaw. Its signature tricolor coat is short, close, and smooth. The ears are triangular and dropped, and the eyes are small and brown. The tail may be long or a natural bobtail. Agile and enduring, it has a bright, intelligent expression and compact feet that support its powerful frame.",
+    "A sturdy, large dog with a compact and muscular build. Females tend to have a square body, while males are slightly longer. The head is well-proportioned with a strong, flat skull and a powerful jaw. Its signature tricolor coat is short, close, and smooth. The ears are triangular and dropped, and the eyes are small and brown. The tail may be long or a natural bobtail. Agile and enduring, it has a bright, intelligent expression and compact feet that support its powerful frame.",
   traitsJa:
     "明るく友好的で、家族に対しては非常に忠実です。知的でしつけが入りやすい一方、見知らぬ人には少し警戒心を見せることがあります。もともと牧畜犬として活躍していたため、スタミナが豊富で多くの運動量を必要とします。仕事を与えられることに喜びを感じる犬種です。子供や他の犬と良好な関係を築くためには、早い段階からの社会化が重要。一貫したトレーニングで、素晴らしい家庭のパートナーになります。",
   traitsEn:

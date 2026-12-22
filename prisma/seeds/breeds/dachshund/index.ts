@@ -9,7 +9,7 @@ export default {
   maxWeight: 14,
   sizeSlug: "medium",
   descriptionJa:
-    "ダックスフントは胴長短足の独特な体型が特徴的なドイツ原産の小型猟犬です。アナグマや小型動物を狩るために作出され、現在は忠実で活発な性格が家庭犬として人気を集めています。スムース、ワイヤー、ロングヘアの3種類の被毛があり、標準とミニチュアのサイズ区分も存在します。勇敢で独立心が強く、大きな声で吠える一面も。毎日の運動と根気強いしつけが健康的な生活の鍵となります。",
+    "ダックスフントは胴長短足の独特な体型が特徴的なドイツ原産の中型猟犬です。アナグマや小型動物を狩るために作出され、現在は忠実で活発な性格が家庭犬として人気を集めています。スムース、ワイヤー、ロングヘアの3種類の被毛があり、標準とミニチュアのサイズ区分も存在します。勇敢で独立心が強く、大きな声で吠える一面も。毎日の運動と根気強いしつけが健康的な生活の鍵となります。",
   descriptionEn:
     "The Dachshund is a German breed known for its distinctive long body and short legs. Originally bred to hunt badgers and small game, it is now popular as a loyal and lively family companion. Available in smooth, wirehaired, and longhaired coats, with standard and miniature sizes. Bold and independent with a loud bark, they require daily exercise and patient training for a healthy life.",
   historyJa:
@@ -21,7 +21,7 @@ export default {
   featuresEn:
     "The Dachshund's long body and short, muscular legs with sharp claws are adapted for digging into burrows. Its characteristic flap-down ears protect the ear canal from dirt and seeds, while the curved tail provides visibility in tall grass and can be used to help pull a dog from a burrow. Three coat types exist: smooth, wirehaired, and longhaired. The standard size is typically 8-9 inches tall and 16-32 pounds. It has a dolichocephalic head and an active, sturdy build.",
   traitsJa:
-    "忠実で勇敢、家族に深く愛情を注ぎます。遊び心豊かで活発ですが、独立心が強く頑固な一面も。知能が高く訓練可能ながら、一貫した忍耐強い指導が必要です。見知らぬ人や大型犬にも臆せず、大きな吠え声で警戒を示します。小型ながら狩猟本能が強く、穴掘り好き。孤独を嫌い、家族との時間を大切にします。",
+    "忠実で勇敢、家族に深く愛情を注ぎます。遊び心豊かで活発ですが、独立心が強く頑固な一面も。知能が高く訓練可能ながら、一貫した忍耐強い指導が必要です。見知らぬ人や大型犬にも臆せず、大きな吠え声で警戒を示します。小柄ながら狩猟本能が強く、穴掘り好き。孤独を嫌い、家族との時間を大切にします。",
   traitsEn:
     "Loyal and courageous, forming deep bonds with family. Playful and energetic but stubborn and independent, requiring consistent patient training. Intelligent yet challenging. Bold toward strangers and larger dogs with a loud bark. Retains strong hunting instincts like digging despite small size. Dislikes loneliness and thrives on family interaction.",
   healthJa:

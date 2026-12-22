@@ -9,9 +9,9 @@ export default {
   maxWeight: 32,
   sizeSlug: "large",
   descriptionJa:
-    "アメリカン・スタッフォードシャー・テリアは、筋肉質でがっしりとした体躯を持つ中型犬です。広い頭部と強靭な顎が特徴的で、かつてブルドッグとテリアの交配により闘犬として作出されました。現代では忠実で愛情深い家庭犬として人気を集めています。賢く自信に満ち、家族に対しては穏やかで献身的。適切なしつけと早期の社会化により、優れたコンパニオンとなります。ただし、他の犬に対して警戒心を示す場合があるため、注意が必要です。活発な性格ゆえに毎日の運動が欠かせません。短い被毛は手入れが容易で、室内飼いに適しています。",
+    "アメリカン・スタッフォードシャー・テリアは、筋肉質でがっしりとした体躯を持つ大型犬です。広い頭部と強靭な顎が特徴的で、かつてブルドッグとテリアの交配により闘犬として作出されました。現代では忠実で愛情深い家庭犬として人気を集めています。賢く自信に満ち、家族に対しては穏やかで献身的。適切なしつけと早期の社会化により、優れたコンパニオンとなります。ただし、他の犬に対して警戒心を示す場合があるため、注意が必要です。活発な性格ゆえに毎日の運動が欠かせません。短い被毛は手入れが容易で、室内飼いに適しています。",
   descriptionEn:
-    "The American Staffordshire Terrier is a muscular, stocky medium-sized dog with a broad head and powerful jaws. Originally bred from Bulldogs and Terriers for fighting, it is now a popular family companion known for loyalty and affection. Smart, confident, and good-natured, it thrives with proper training and early socialization. It can be wary of other dogs but is devoted to family. Its short coat is low-maintenance, and daily exercise is essential for this energetic breed.",
+    "The American Staffordshire Terrier is a muscular, stocky large dog with a broad head and powerful jaws. Originally bred from Bulldogs and Terriers for fighting, it is now a popular family companion known for loyalty and affection. Smart, confident, and good-natured, it thrives with proper training and early socialization. It can be wary of other dogs but is devoted to family. Its short coat is low-maintenance, and daily exercise is essential for this energetic breed.",
   historyJa:
     "19世紀にイギリスからの移民が持ち込んだブル・アンド・テリアを祖先とし、アメリカで独自の改良を経て作出されました。当初は闘犬として用いられましたが、法規制によりその役割は変わります。1936年にアメリカン・ケンネル・クラブ（AKC）が「スタッフォードシャー・テリア」として公認。その後、闘犬としての資質を重視するブリーダーたちと袂を分かち、ペットやショードッグとしての道を歩んだのが本種です。闘犬として繁殖が続いた系統は、アメリカン・ピット・ブル・テリアとして別の犬種になりました。1969年にはイギリスのスタッフォードシャー・ブル・テリアと区別するため、現在の犬種名に改名されました。",
   historyEn:

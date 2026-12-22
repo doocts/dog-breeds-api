@@ -9,9 +9,9 @@ export default {
   maxWeight: 34,
   sizeSlug: "large",
   descriptionJa:
-    "ウェルシュ・フォックスハウンドは、ウェールズ原産の希少な中型セントハウンドです。厳しい岩山地帯で単独でキツネを狩るために作出されました。他のフォックスハウンドとは異なり、優れた持久力と鋭い嗅覚を頼りに独力で狩りを行います。天候から身を守る、硬くぼさぼさしたラフコートが特徴的です。活発で忠実な性格ですが、強い狩猟本能と独立心を持つため、豊富な運動量と経験豊富な飼い主による一貫したリーダーシップを必要とします。家庭犬として飼われることは稀な犬種です。",
+    "ウェルシュ・フォックスハウンドは、ウェールズ原産の希少な大型セントハウンドです。厳しい岩山地帯で単独でキツネを狩るために作出されました。他のフォックスハウンドとは異なり、優れた持久力と鋭い嗅覚を頼りに独力で狩りを行います。天候から身を守る、硬くぼさぼさしたラフコートが特徴的です。活発で忠実な性格ですが、強い狩猟本能と独立心を持つため、豊富な運動量と経験豊富な飼い主による一貫したリーダーシップを必要とします。家庭犬として飼われることは稀な犬種です。",
   descriptionEn:
-    "The Welsh Foxhound is a rare, medium-sized scenthound from Wales, developed to hunt foxes solo in harsh, rocky terrain. Unlike other foxhounds, it works independently, relying on its exceptional stamina and keen nose. It is distinguished by a hard, shaggy rough coat that provides protection from the elements. While energetic and loyal, its strong hunting instincts and independent nature require an experienced owner who can provide ample exercise and firm leadership. It is seldom kept solely as a pet.",
+    "The Welsh Foxhound is a rare, large scenthound from Wales, developed to hunt foxes solo in harsh, rocky terrain. Unlike other foxhounds, it works independently, relying on its exceptional stamina and keen nose. It is distinguished by a hard, shaggy rough coat that provides protection from the elements. While energetic and loyal, its strong hunting instincts and independent nature require an experienced owner who can provide ample exercise and firm leadership. It is seldom kept solely as a pet.",
   historyJa:
     "ウェルシュ・フォックスハウンドの祖先は、5世紀頃から存在したケルト系の古代セントハウンドに遡ります。近代犬種の作出は1820年代に開始され、この古代犬種とセント・ヒューバートが交配されました。1826年にはジョン・ラッセル牧師から託されたイングリッシュ・スタッグハウンド3頭が血統に加えられ、1830年代に完成しました。あらゆる天候下で単独でキツネを狩る能力で重宝されました。1922年にウェールズ・ハウンド協会が血統台帳の管理を開始し、2006年にはユナイテッド・ケネルクラブに認定されました。現在では絶滅の危機に瀕している希少犬種です。",
   historyEn:

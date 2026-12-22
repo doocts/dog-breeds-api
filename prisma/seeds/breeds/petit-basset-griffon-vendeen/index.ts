@@ -9,17 +9,17 @@ export default {
   maxWeight: 18,
   sizeSlug: "medium",
   descriptionJa:
-    "プチ・バセット・グリフォン・バンデーンは、フランス原産の小型セントハウンドです。活発で陽気な性格が魅力で、家族や他の犬と楽しく過ごせます。粗くワイヤー状の被毛を持ち、低く頑丈な体躯で棘の生えた藪の中を駆け抜けるのに適しています。狩猟本能が強く、定期的な運動が欠かせません。友好的で社交的な一面もあり、子供たちとも良好な関係を築けます。しつけには根気が必要ですが、愛情深いコンパニオンとして最適です。",
+    "プチ・バセット・グリフォン・バンデーンは、フランス原産の中型セントハウンドです。活発で陽気な性格が魅力で、家族や他の犬と楽しく過ごせます。粗くワイヤー状の被毛を持ち、低く頑丈な体躯で棘の生えた藪の中を駆け抜けるのに適しています。狩猟本能が強く、定期的な運動が欠かせません。友好的で社交的な一面もあり、子供たちとも良好な関係を築けます。しつけには根気が必要ですが、愛情深いコンパニオンとして最適です。",
   descriptionEn:
-    "The Petit Basset Griffon Vendéen is a small French scent hound known for its vivacious and happy demeanor. With a rough, wiry coat and low-slung body, it was bred to hunt rabbits through dense, brambly terrain. Friendly and sociable, PBGVs thrive in packs and get along well with children and other dogs. Their energetic nature requires ample exercise, and while independent, they make affectionate family companions with consistent training.",
+    "The Petit Basset Griffon Vendéen is a medium-sized French scent hound known for its vivacious and happy demeanor. With a rough, wiry coat and low-slung body, it was bred to hunt rabbits through dense, brambly terrain. Friendly and sociable, PBGVs thrive in packs and get along well with children and other dogs. Their energetic nature requires ample exercise, and while independent, they make affectionate family companions with consistent training.",
   historyJa:
     "プチ・バセット・グリフォン・バンデーンは、フランス西部ヴァンデ地方で古くから発展した犬種です。16世紀頃からバセット型の猟犬が記録され、主にウサギ狩りに用いられました。ヴァンデ地方の険しい藪地で小型獲物を追うために、粗い被毛と頑丈な体が選抜されました。グラン・バセット・グリフォン・ヴェンデーンなどの近縁種と共に、伝統的な狩猟文化を支えてきました。1984年にアメリカでクラブが設立され、1991年にAKCに正式登録。今日も狩猟犬として活躍しています。",
   historyEn:
     "The Petit Basset Griffon Vendéen originated in France's Vendée region, with records of basset-type hounds dating back to the 16th century. Developed to hunt small game like rabbits in bramble-filled terrain, it shares ancestry with related Griffon Vendéen breeds. The breed's rough coat and sturdy build were selected for rugged hunting. The Petit Basset Griffon Vendéen Club of America formed in 1984 at the AKC Centennial, leading to full AKC recognition in 1991. It remains a valued hunting breed today.",
   featuresJa:
-    "体高32～38cm、体重11～18kgの小型犬。体長が体高より長く、低姿勢で筋肉質な体躯が特徴です。被毛は粗くワイヤー状で、白を基調にオレンジ、黒、茶などの多彩な色合い。長く垂れた耳とふさふさの尾を持ち、表情豊かな顔立ちが魅力的です。深い胸と短い脚で、優れた嗅覚を活かした追跡に優れています。全体的に調和の取れたプロポーションで、活発な動きが印象的。定期的なブラッシングで被毛を保ちます。",
+    "体高32～38cm、体重11～18kgの中型犬。体長が体高より長く、低姿勢で筋肉質な体躯が特徴です。被毛は粗くワイヤー状で、白を基調にオレンジ、黒、茶などの多彩な色合い。長く垂れた耳とふさふさの尾を持ち、表情豊かな顔立ちが魅力的です。深い胸と短い脚で、優れた嗅覚を活かした追跡に優れています。全体的に調和の取れたプロポーションで、活発な動きが印象的。定期的なブラッシングで被毛を保ちます。",
   featuresEn:
-    "Standing 32-38 cm tall and weighing 11-18 kg, this small hound has a rectangular body longer than tall, with a deep chest and short legs. The rough, wiry coat is typically white with orange, black, or tan markings. Long, droopy ears and a bushy tail complement its expressive face. Muscular yet harmonious proportions suit its hunting heritage, with an excellent sense of smell. Regular brushing maintains the distinctive tousled coat.",
+    "Standing 32-38 cm tall and weighing 11-18 kg, this medium-sized hound has a rectangular body longer than tall, with a deep chest and short legs. The rough, wiry coat is typically white with orange, black, or tan markings. Long, droopy ears and a bushy tail complement its expressive face. Muscular yet harmonious proportions suit its hunting heritage, with an excellent sense of smell. Regular brushing maintains the distinctive tousled coat.",
   traitsJa:
     "陽気で自信に満ち、外向的な性格です。狩猟本能が強く獲物を見つけると集中しますが、家族には愛情深く従順。子供や他の犬と上手に遊び、社交的です。独立心が強いためしつけに根気が必要ですが、一貫した指導で良好な関係を築けます。声が大きく警戒心があり、常に冒険を求めるエネルギッシュさ。精神的な刺激を与え、放置を避けると問題行動を防げます。楽しい日常のパートナーです。",
   traitsEn:

@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Drentse Patrijshond's history dates to 16th-century Drenthe, Netherlands, developed from Spanish and French 'Spioenen' spaniel-types. Unlike many breeds developed for nobility, this dog was perfected by local farmers and gentry who, unusually for the time, had the right to hunt. The breed's presence is captured in 17th-century art, such as Gabriel Metsu's painting 'The Hunter's Present'. It served as a versatile pointer, retriever, farm guard, and even cart-puller. Officially recognized in the Netherlands in 1943 after nearly vanishing post-WWII, it was revived by dedicated breeders and remains a cherished national breed.",
   featuresJa:
-    "体長が体高よりやや長い、均整の取れた体躯を持つ中型犬です。被毛は密で長すぎず、白地に茶色の大きな斑が入るのが特徴。スタンダードでは、耳や目の周りに白毛が入らないことが重要視されます。背中を覆うマント状の斑は許容されますが、一般的ではありません。引き締まった体と筋肉質な脚、飾り毛のある垂れ耳はスパニエルやセッターを思わせます。ふさふさした尾は、動くときには後方へ伸びやかに保たれます。",
+    "体長が体高よりやや長い、均整の取れた体躯を持つ大型犬です。被毛は密で長すぎず、白地に茶色の大きな斑が入るのが特徴。スタンダードでは、耳や目の周りに白毛が入らないことが重要視されます。背中を覆うマント状の斑は許容されますが、一般的ではありません。引き締まった体と筋肉質な脚、飾り毛のある垂れ耳はスパニエルやセッターを思わせます。ふさふさした尾は、動くときには後方へ伸びやかに保たれます。",
   featuresEn:
-    "A medium-sized dog with a rectangular build, slightly longer than tall. The dense, medium-length coat is white with large brown plates (spots). Markings are distinct, with a key standard being that no white should touch the ears or eyes. A large marking across the back, known as a mantle, is permissible but less desired. Its appearance, with a deep chest, muscular legs, and feathered drop ears, resembles both spaniels and setters. The tail is bushy and carried with a slight curl, extending rearward when in motion.",
+    "A large dog with a rectangular build, slightly longer than tall. The dense, medium-length coat is white with large brown plates (spots). Markings are distinct, with a key standard being that no white should touch the ears or eyes. A large marking across the back, known as a mantle, is permissible but less desired. Its appearance, with a deep chest, muscular legs, and feathered drop ears, resembles both spaniels and setters. The tail is bushy and carried with a slight curl, extending rearward when in motion.",
   traitsJa:
     "穏やかで愛情深く、家族に深く結びつきます。感受性が強く、優しい指導を好みます。活発で遊び好き、賢くも時に頑固な一面も。狩猟本能が旺盛で運動量を必要としますが、子供や他の動物とも穏やかに接します。警戒心は適度で、見知らぬ人にも友好的です。精神的な刺激を伴う長い散歩や狩猟訓練で本領を発揮します。",
   traitsEn:

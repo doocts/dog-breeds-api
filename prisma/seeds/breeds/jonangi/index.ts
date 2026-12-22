@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Jonangi originated around Kolleru Lake in Andhra Pradesh's West Godavari and Krishna districts, also known as Jonangi Jagilam or Kolleti Jagilam. Bred by fishermen and duck herders for hunting, livestock guarding, and herding, it was distributed along India's east coast from West Bengal to Tamil Nadu. With the shift to aquaculture, its purpose diminished, bringing it near extinction. Local preservation efforts continue for this hardy, naturally healthy ancient breed.",
   featuresJa:
-    "ジョアンギは中型犬で、雄は体高46～56cm、体重25～39kg、雌は20～29kg程度です。短く密な被毛は白、無地黒、灰色、ブリンドル、白に黒斑など多様な色合いを持ちます。額に皺があり、チューリップ型の耳、背中にカールした尾が特徴的です。筋肉質で敏捷、長い距離を効率的に移動します。農畜動物と共存しやすく、地面に穴を掘って休む習性があります。吠えずヨーデル様の音を発し、熱帯気候に適した光沢ある短毛です。",
+    "ジョアンギは大型犬で、雄は体高46～56cm、体重25～39kg、雌は20～29kg程度です。短く密な被毛は白、無地黒、灰色、ブリンドル、白に黒斑など多様な色合いを持ちます。額に皺があり、チューリップ型の耳、背中にカールした尾が特徴的です。筋肉質で敏捷、長い距離を効率的に移動します。農畜動物と共存しやすく、地面に穴を掘って休む習性があります。吠えずヨーデル様の音を発し、熱帯気候に適した光沢ある短毛です。",
   featuresEn:
-    "Jonangi is a medium-sized dog with males at 46–56 cm tall and 25–39 kg, females 20–29 kg. Its short, dense coat comes in white, black, grey, brindle, or white with black spots. Distinctive wrinkled forehead, tulip-shaped ears, and curled tail over the back mark its appearance. Muscular and agile, it covers long distances efficiently, coexists with farm animals, and digs resting pits. It yodels instead of barking and suits tropical climates with its glossy short fur.",
+    "Jonangi is a large dog with males at 46–56 cm tall and 25–39 kg, females 20–29 kg. Its short, dense coat comes in white, black, grey, brindle, or white with black spots. Distinctive wrinkled forehead, tulip-shaped ears, and curled tail over the back mark its appearance. Muscular and agile, it covers long distances efficiently, coexists with farm animals, and digs resting pits. It yodels instead of barking and suits tropical climates with its glossy short fur.",
   traitsJa:
     "ジョアンギは一人の主人か家族に深く忠実です。狩猟本能が強く、エネルギッシュで警戒心旺盛。活発な遊びや長距離の活動を好みます。静かで吠えませんが、見知らぬ人には距離を置き、保護的本能を発揮します。子犬期からの社会化とポジティブな訓練で子どものいる家庭にも適します。農場での番犬や家畜守りに優れ、独立心が強い一方、賢く素直に学習します。常に警戒し、敏捷な動きで周囲を守ります。",
   traitsEn:

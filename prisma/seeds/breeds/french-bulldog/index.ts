@@ -9,9 +9,9 @@ export default {
   maxWeight: 13,
   sizeSlug: "medium",
   descriptionJa:
-    "フレンチ・ブルドッグは、大きなコウモリ耳とシワのある顔が特徴的な小型犬です。愛情深く遊び心があり、家族に寄り添う優しい性格が魅力。コンパクトな体型でアパート暮らしにも適していますが、短頭種特有の呼吸器の問題に注意が必要です。穏やかで賢く、適度な運動と一貫したしつけで健康的に暮らせます。都市部でも人気の高いコンパニオンドッグです。",
+    "フレンチ・ブルドッグは、大きなコウモリ耳とシワのある顔が特徴的な中型犬です。愛情深く遊び心があり、家族に寄り添う優しい性格が魅力。コンパクトな体型でアパート暮らしにも適していますが、短頭種特有の呼吸器の問題に注意が必要です。穏やかで賢く、適度な運動と一貫したしつけで健康的に暮らせます。都市部でも人気の高いコンパニオンドッグです。",
   descriptionEn:
-    "The French Bulldog is a small companion dog known for its large bat ears and wrinkled face. Affectionate and playful, they make devoted family pets. Their compact build suits apartment living, but brachycephalic traits require attention to breathing issues. Smart and adaptable, they thrive with moderate exercise and consistent training. Popular in urban settings worldwide.",
+    "The French Bulldog is a medium-sized companion dog known for its large bat ears and wrinkled face. Affectionate and playful, they make devoted family pets. Their compact build suits apartment living, but brachycephalic traits require attention to breathing issues. Smart and adaptable, they thrive with moderate exercise and consistent training. Popular in urban settings worldwide.",
   historyJa:
     "フレンチ・ブルドッグは19世紀中頃、パリで誕生しました。産業革命でフランスに移住したイギリスのレース職人が連れてきたトイ・ブルドッグと、地元のネズミ捕り犬の交配が起源です。当初は労働階級の間で愛され、特徴的な立ち耳が人気を呼びました。1880年代にフランスのブリーダーが小型化を進め、上流階級にも広がりました。日本には大正時代に紹介され、昭和初期に流行しましたが一度人気が落ち着き、2000年代に入ってから再び人気が高まっています。",
   historyEn:

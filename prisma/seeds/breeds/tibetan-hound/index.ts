@@ -17,9 +17,9 @@ export default {
   historyEn:
     "No records exist regarding the origins of the Tibetan Hound, which remains unknown. Created and maintained by Khampa nomads, it primarily hunts blue sheep, deer, and musk deer. It hunts alone or in packs of 2-3, searching on leash using scent and sight, signaling the owner to release it upon spotting prey. It drives quarry to cliffs, trained to dodge blue sheep's charging counterattacks. Developed in Tibet's isolated environment.",
   featuresJa:
-    "チベタン・ハウンドはチベット原産の狩猟犬で、頑健な体躯を持ちます。遊牧民の手による飼育のため詳細な外見規格は不明ですが、高地の厳しい環境に適した強靭な脚と鋭い感覚器官が特徴です。嗅覚と視覚が優れ、獲物を崖まで追う持久力があります。単独猟も可能な独立した狩猟スタイル。体色や被毛の詳細は資料不足ですが、チベット地域の他の犬種同様、厚い被毛で寒冷地に耐えます。大型犬種として推定され、運動神経と耐久力が優れています。希少性が高く、純血の個体は極めて限定的です。",
+    "チベタン・ハウンドはチベット原産の狩猟犬で、頑健な体躯を持ちます。遊牧民の手による飼育のため詳細な外見規格は不明ですが、高地の厳しい環境に適した強靭な脚と鋭い感覚器官が特徴です。嗅覚と視覚が優れ、獲物を崖まで追う持久力があります。単独猟も可能な独立した狩猟スタイル。体色や被毛の詳細は資料不足ですが、チベット地域の他の犬種同様、厚い被毛で寒冷地に耐えます。超大型犬種として推定され、運動神経と耐久力が優れています。希少性が高く、純血の個体は極めて限定的です。",
   featuresEn:
-    "The Tibetan Hound, a Tibetan hunting dog, possesses a robust build adapted to highland rigors. Maintained by nomads, specific standards are undocumented, but it features strong legs and keen senses for scent and sight. Capable of solo or small-pack hunts, driving prey to cliffs with endurance. Likely large with thick coat for cold climates like other regional breeds. Exceptional athleticism and stamina define it. Extremely rare with pure specimens limited.",
+    "The Tibetan Hound, a Tibetan hunting dog, possesses a robust build adapted to highland rigors. Maintained by nomads, specific standards are undocumented, but it features strong legs and keen senses for scent and sight. Capable of solo or small-pack hunts, driving prey to cliffs with endurance. Likely giant with thick coat for cold climates like other regional breeds. Exceptional athleticism and stamina define it. Extremely rare with pure specimens limited.",
   traitsJa:
     "チベタン・ハウンドは独立心が強く、猟場で自立的に行動します。主人への忠実さと獲物への執拗な追跡本能が際立ちます。遊牧民との共生で培われた警戒心が高く、見知らぬ者には距離を置きます。訓練次第で猟の精度が向上し、崖際での機敏な動きを見せます。家庭環境には不向きで、広い猟場を必要とします。穏やかな気質ですが、本能優先の性格です。社交化は遊牧民の手によるものが主で、一般飼育時の適応には注意が必要です。",
   traitsEn:

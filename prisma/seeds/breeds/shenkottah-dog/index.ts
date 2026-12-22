@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Shenkottah Dog has long existed in the Western Ghats along the Tamil Nadu-Kerala border in southern India, closely related to the Kombai breed. Developed as a powerful hunting dog specializing in large mammals, particularly tigers, two dogs could take down an adult tiger. Highly valued by hunters, its population has drastically declined due to tiger protection laws and poaching, now on the brink of extinction.",
   featuresJa:
-    "筋肉質で頑強な体格を持ち、体重28〜35kgの逞しい中型犬です。ロードアイアンリッジバックやラムナド・マンタイ・コンバイ犬に似た外見で、ディープレッドの赤みがかった被毛が特徴。短毛で引き締まった体つきは俊敏性を示します。サイトハウンドタイプの流線型ボディに、力強い脚と鋭い表情。狩猟に最適化されたアスリート体型です。",
+    "筋肉質で頑強な体格を持ち、体重28〜35kgの逞しい大型犬です。ロードアイアンリッジバックやラムナド・マンタイ・コンバイ犬に似た外見で、ディープレッドの赤みがかった被毛が特徴。短毛で引き締まった体つきは俊敏性を示します。サイトハウンドタイプの流線型ボディに、力強い脚と鋭い表情。狩猟に最適化されたアスリート体型です。",
   featuresEn:
-    "A muscular and robust medium-sized dog weighing 28-35 kg, resembling a Rhodesian Ridgeback or well-built Ramnad Mandai Kombai. Features a deep red coat with short fur and a streamlined, athletic build emphasizing speed and strength. Sight hound type with powerful legs and keen expression, optimized for hunting.",
+    "A muscular and robust large dog weighing 28-35 kg, resembling a Rhodesian Ridgeback or well-built Ramnad Mandai Kombai. Features a deep red coat with short fur and a streamlined, athletic build emphasizing speed and strength. Sight hound type with powerful legs and keen expression, optimized for hunting.",
   traitsJa:
     "極めて勇猛で攻撃的な性格を持ち、一人一犬の忠実なパートナーです。トラ猟で鍛えられた狩猟本能と勇気は格別。家族や主人への献身は強く、警戒心も高い一方で適切な訓練により信頼できる守護犬となります。独立心旺盛で知能も優れ、活発な運動を好みます。社会化が重要です。",
   traitsEn:

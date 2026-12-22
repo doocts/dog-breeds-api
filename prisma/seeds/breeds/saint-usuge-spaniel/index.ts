@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Saint-Usuge Spaniel originated in France's Bresse region in the 16th century. After nearly becoming extinct following World War II, the breed was revived by Father Robert Billard of a parish in Saône-et-Loire. Using records from a 1936 dog show in Louhans, he located a female named Poupette and a male named Dick. To broaden the gene pool, a Small Münsterländer was introduced in 1962. Billard's program produced nearly 250 dogs over 33 years. In 1980, the work was passed to conservationist Serge Bey, a breed club was formed in 1990, and the Société Centrale Canine granted official recognition on January 8, 2003.",
   featuresJa:
-    "サン=ウルサン・スパニエルは、バランスの取れた中型のポインティングドッグです。体は筋肉質で、胸は広く深いのが特徴です。被毛は中程度の長さのブラウンで、額に「星」のような白いマーキングが入ることがありますが、このマーキングは成犬になるにつれて薄れることがあります。垂れ耳の長いフリンジに加え、肩、胸、そして断尾されない長い尾にも豊かな飾り毛があります。その自然で優雅な姿が魅力です。",
+    "サン=ウルサン・スパニエルは、バランスの取れた小型のポインティングドッグです。体は筋肉質で、胸は広く深いのが特徴です。被毛は中程度の長さのブラウンで、額に「星」のような白いマーキングが入ることがありますが、このマーキングは成犬になるにつれて薄れることがあります。垂れ耳の長いフリンジに加え、肩、胸、そして断尾されない長い尾にも豊かな飾り毛があります。その自然で優雅な姿が魅力です。",
   featuresEn:
-    "The Saint-Usuge Spaniel is a balanced, medium-sized pointing dog of the spaniel type. Its body is well-muscled with a broad, deep chest. The coat is medium-length and brown, often with white markings such as a forehead 'star,' which may fade as the dog matures. In addition to the long fringes on its drop ears, the shoulders, chest, and long, curved tail are also fringed with fur. The tail is never docked, contributing to its natural and elegant appearance.",
+    "The Saint-Usuge Spaniel is a balanced, small pointing dog of the spaniel type. Its body is well-muscled with a broad, deep chest. The coat is medium-length and brown, often with white markings such as a forehead 'star,' which may fade as the dog matures. In addition to the long fringes on its drop ears, the shoulders, chest, and long, curved tail are also fringed with fur. The tail is never docked, contributing to its natural and elegant appearance.",
   traitsJa:
     "サン=ウルサン・スパニエルは、賢く従順で情熱的、愛情深い性格の持ち主です。訓練しやすく、忠実なパートナーとして知られています。沼地や水辺、藪など多様な地形での狩猟に適し、水鳥や山鳥を専門にします。家族には穏やかで敏感、活発な人々に適したアクティブなコンパニオンです。ハイキングやランニングに最適な運動量を必要とします。",
   traitsEn:

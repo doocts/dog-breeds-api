@@ -17,9 +17,9 @@ export default {
   historyEn:
     "Developed in 15th-century France from a rare white-coated St. Hubert hound named Swihaal presented to Louis XI in 1470. Gifted to Princess Anne, it was cherished and bred with other white Scent Hounds by the French king, also known as Chien Blanc du Roi. Favored by royalty, it is now extinct.",
   featuresJa:
-    "美しい真っ白な毛色が最大の特徴です。セントハウンドらしい長い垂れ耳と優れた嗅覚を持ち、中型犬の筋肉質な体躯。体高は55～65cm、体重25～28kg程度。ポーセレンのような白磁器を思わせるコートが印象的。脚力があり、狩猟時に獲物を追い詰めるスピードを備えています。穏やかな表情が魅力です。",
+    "美しい真っ白な毛色が最大の特徴です。セントハウンドらしい長い垂れ耳と優れた嗅覚を持ち、大型犬の筋肉質な体躯。体高は55～65cm、体重25～28kg程度。ポーセレンのような白磁器を思わせるコートが印象的。脚力があり、狩猟時に獲物を追い詰めるスピードを備えています。穏やかな表情が魅力です。",
   featuresEn:
-    "Distinguished by its pure white coat resembling fine porcelain. Features long drooping ears typical of Scent Hounds, with a muscular medium build. Height 55-65cm, weight 25-28kg. Strong legs enable swift pursuit in hunting. Its calm expression adds to its appeal.",
+    "Distinguished by its pure white coat resembling fine porcelain. Features long drooping ears typical of Scent Hounds, with a muscular large build. Height 55-65cm, weight 25-28kg. Strong legs enable swift pursuit in hunting. Its calm expression adds to its appeal.",
   traitsJa:
     "穏やかで忠実な性格を持ち、家族に愛情を注ぎます。狩猟本能が強く、鋭い嗅覚で追跡に優れていますが、適切なトレーニングが必要です。パック狩猟に慣れたため、他の犬と良好な関係を築きやすい。忍耐強く落ち着いた気質で、経験豊富な飼い主に適します。警戒心は控えめです。",
   traitsEn:

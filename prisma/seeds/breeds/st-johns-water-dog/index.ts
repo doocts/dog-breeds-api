@@ -11,13 +11,13 @@ export default {
   descriptionJa:
     "セント・ジョンズ・ウォーター・ドッグは、ニューファンドランド島で育まれた絶滅した犬種です。漁師の仕事を手伝うために繁殖され、水中での網回収や魚の運搬に優れていました。黒い短い被毛に胸や足、顎に白い斑が入り、タキシード模様が特徴的。現代のラブラドール・レトリーバーなど多くのレトリーバーの祖先として知られています。頑丈な体格と穏やかな気質を持ち、水仕事が大好きな作業犬でした。この犬種は20世紀初頭に数を減らし、1980年代初頭に絶滅したとされています。",
   descriptionEn:
-    "The St. John's water dog is an extinct landrace from Newfoundland, bred by fishermen for retrieving nets and fish from water. It had a black short coat with distinctive white markings on chest, feet, chin, and snout, known as tuxedo markings. Medium-sized with thick bones and muscled chests, it closely resembled modern show Labradors. Ancestor to retrievers like Labrador, Golden, Flat-coated, Curly-coated, and Chesapeake Bay Retrievers. Numbers declined in the early 20th century, extinct by early 1980s.",
+    "The St. John's water dog is an extinct landrace from Newfoundland, bred by fishermen for retrieving nets and fish from water. It had a black short coat with distinctive white markings on chest, feet, chin, and snout, known as tuxedo markings. Large with thick bones and muscled chests, it closely resembled modern show Labradors. Ancestor to retrievers like Labrador, Golden, Flat-coated, Curly-coated, and Chesapeake Bay Retrievers. Numbers declined in the early 20th century, extinct by early 1980s.",
   historyJa:
     "セント・ジョンズ・ウォーター・ドッグは、15世紀頃にニューファンドランド島で誕生したと考えられています。イタリアの探検家ジョン・カボットが1497年に島を発見した後、スペイン、イングランド、フランスの漁師たちが犬を連れて来島。これらの犬と現地の犬が交配され、水中作業に適した犬種が育ちました。漁師の必需品として網の回収や魚の運搬を担い、19世紀から20世紀初頭にかけてイギリスへ輸出され、レトリーバーの基盤となりました。20世紀に入り数を減らし、1980年代初頭に絶滅。ニューファンドランド犬の祖先としても寄与しています。",
   historyEn:
     "The St. John's water dog originated around the 15th century in Newfoundland, following John Cabot's 1497 discovery. Dogs brought by Spanish, English, and French fishermen, possibly including Portuguese Water Dogs and St. Hubert's Hounds, mixed with local dogs to form this water-working breed. Essential for retrieving nets and fish, they were exported to England in the 19th and early 20th centuries, forming the basis for modern retrievers like Labrador and Golden Retrievers. Populations declined in the early 20th century, extinct by the early 1980s. Also contributed to the Newfoundland breed.",
   featuresJa:
-    "中型で頑丈な体格を持ち、厚い骨格と筋肉質の胸部が特徴です。被毛は短く水をはじく黒色で、胸、足、顎、鼻先に白い斑が入ります。タキシード模様と呼ばれるこの白斑は、現代ラブラドールの名残としても見られます。水かきのある足と水を愛する性質から、優れた泳力を持ちます。体高は雄55-61cm、雌54-59cm、体重は18-41kg程度。ラブラドールに似た外見ながら、より小型で漁業作業に特化していました。",
+    "大型で頑丈な体格を持ち、厚い骨格と筋肉質の胸部が特徴です。被毛は短く水をはじく黒色で、胸、足、顎、鼻先に白い斑が入ります。タキシード模様と呼ばれるこの白斑は、現代ラブラドールの名残としても見られます。水かきのある足と水を愛する性質から、優れた泳力を持ちます。体高は雄55-61cm、雌54-59cm、体重は18-41kg程度。ラブラドールに似た外見ながら、より小型で漁業作業に特化していました。",
   featuresEn:
     "Medium-sized, strongly built with thick bones and muscled chests, resembling modern show Labradors. Short, water-resistant black coat with white markings on chest, feet, chin, and snout (tuxedo markings). Webbed feet and love of water made them excellent swimmers. Males 22-24 inches (55-61 cm), females 21-23 inches (54-59 cm) at shoulder; weight 40-90 pounds (18-41 kg). Stocky and powerful for fishing tasks like net retrieval.",
   traitsJa:

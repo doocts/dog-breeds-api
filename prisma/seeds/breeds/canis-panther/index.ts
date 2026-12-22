@@ -9,9 +9,9 @@ export default {
   maxWeight: 63,
   sizeSlug: "giant",
   descriptionJa:
-    "カニス・パンサーはアメリカで開発された大型の警備犬です。筋肉質で力強く、家族に対しては愛情深く敏感。知能が高く訓練しやすく、保護本能が強い一方、見知らぬ人には警戒します。適切な社会化と経験ある飼い主が不可欠です。",
+    "カニス・パンサーはアメリカで開発された超大型の警備犬です。筋肉質で力強く、家族に対しては愛情深く敏感。知能が高く訓練しやすく、保護本能が強い一方、見知らぬ人には警戒します。適切な社会化と経験ある飼い主が不可欠です。",
   descriptionEn:
-    "The Canis Panther is a large guard dog developed in the United States. Heavily muscled and powerful, it is sensitive and loving to family, highly intelligent and trainable, with strong protective instincts. Wary of strangers, it requires proper socialization and experienced owners.",
+    "The Canis Panther is a giant guard dog developed in the United States. Heavily muscled and powerful, it is sensitive and loving to family, highly intelligent and trainable, with strong protective instincts. Wary of strangers, it requires proper socialization and experienced owners.",
   historyJa:
     "カニス・パンサーは1970年代にアメリカでルーカス・ロペス、クレオサ・ジョーンズ、マイケル・ストラッテンらによって開発されました。アメリカン・スタッフォードシャー・ブル・テリア、ドーベルマン・ピンシャー、グレート・デーン、ブラック・ラブラドール・レトリーバーを交配し、究極の警備犬を目指したのです。比較的新しい犬種で主要ケンネルクラブの公認はありません。",
   historyEn:

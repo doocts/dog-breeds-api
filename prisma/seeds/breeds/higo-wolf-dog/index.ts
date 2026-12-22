@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Higo Wolf Dog was bred by crossing local Kumamoto dogs (Higo dogs) with Japanese wolves for boar hunting prowess. Used extensively for wild boar hunts, it interbred with other Japanese dogs post-Meiji era. Deemed extinct after World War II due to wartime losses. In 1948, preservation society founder Katsuomi Koyama found a dying female in the mountains and restored the breed via crosses with Japanese dogs, recovering numbers but losing pure lines. It remains endangered without natural monument status.",
   featuresJa:
-    "肥後狼犬は大型の筋肉質な体躯を持ち、オスで48-51kg、メスで44-48kgの体重が特徴です。毛色は黄灰色で、短い被毛が狼のような野性味あふれる外見を際立たせます。鋭い眼光と引き締まったボディが印象的。活力があり、後頭部が発達した頭部、黄色い眼が過去の記録にあります。敏捷性と持久力に優れ、高い塀も軽々と登る柔軟性を持ちます。雑種化により狼の血が薄まり、比較的扱いやすくなっています。",
+    "肥後狼犬は超大型の筋肉質な体躯を持ち、オスで48-51kg、メスで44-48kgの体重が特徴です。毛色は黄灰色で、短い被毛が狼のような野性味あふれる外見を際立たせます。鋭い眼光と引き締まったボディが印象的。活力があり、後頭部が発達した頭部、黄色い眼が過去の記録にあります。敏捷性と持久力に優れ、高い塀も軽々と登る柔軟性を持ちます。雑種化により狼の血が薄まり、比較的扱いやすくなっています。",
   featuresEn:
-    "The Higo Wolf Dog has a large muscular build, with males weighing 48-51kg and females 44-48kg. Yellow-gray coat color and short fur accentuate its wolf-like wild appearance. Sharp gaze and toned body are striking. Records note vital heads with prominent occiput and yellow eyes. Excellent agility, endurance, and flexibility allow scaling high fences easily. Crossbreeding has diluted wolf blood, making it relatively manageable.",
+    "The Higo Wolf Dog has a giant muscular build, with males weighing 48-51kg and females 44-48kg. Yellow-gray coat color and short fur accentuate its wolf-like wild appearance. Sharp gaze and toned body are striking. Records note vital heads with prominent occiput and yellow eyes. Excellent agility, endurance, and flexibility allow scaling high fences easily. Crossbreeding has diluted wolf blood, making it relatively manageable.",
   traitsJa:
     "肥後狼犬は気性が荒く、野生の本能が強い一方で、飼い主には甘えん坊で従順です。他の動物や見知らぬ人には強い警戒心を示しますが、人間への圧力は少なく、静かで落ち着いた性格です。おとなしく飼いやすい面があり、猫のような柔軟性も持ちます。猟犬らしい勇敢さと忠実心が魅力。初心者には難しいですが、経験ある飼い主に適したパートナーです。狩猟本能が強く、運動量を十分に確保する必要があります。",
   traitsEn:

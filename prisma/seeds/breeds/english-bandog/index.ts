@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The term English Bandog dates back to 13th-century medieval England, describing large mastiff-type dogs chained by day ('banda' meaning chain) and released at night to guard homes and farms. Used synonymously with English Mastiff, they were agile working athletes. By the 18th century, show-type Mastiffs altered the breed, but strains survived locally. Modern recreations aim to revive this guardian tradition.",
   featuresJa:
-    "イングリッシュ・バンドッグは、大型で筋肉質な体躯が特徴です。広いくちばしと強靭な四肢を持ち、短く密生した被毛はフォーン、ブリンドル、黒などの色合いを呈します。敏捷で活動的な体型は、中世の作業犬らしいアスリート体質を反映。耳は三角形で直立し、尾は通常の長さです。威圧的な外見ながら、しなやかな動きが魅力。強靭な顎と胸郭は守護本能を象徴します。",
+    "イングリッシュ・バンドッグは、超大型で筋肉質な体躯が特徴です。広いくちばしと強靭な四肢を持ち、短く密生した被毛はフォーン、ブリンドル、黒などの色合いを呈します。敏捷で活動的な体型は、中世の作業犬らしいアスリート体質を反映。耳は三角形で直立し、尾は通常の長さです。威圧的な外見ながら、しなやかな動きが魅力。強靭な顎と胸郭は守護本能を象徴します。",
   featuresEn:
     "The English Bandog features a large, muscular build with a broad skull and muzzle, strong limbs, and short dense coat in fawn, brindle, or black. Triangular upright ears and athletic form reflect its medieval working heritage. Imposing yet agile, with powerful jaws and deep chest symbolizing its guardian instincts.",
   traitsJa:

@@ -17,9 +17,9 @@ export default {
   historyEn:
     "Huslia Huskies carry a long history of mushing from the small Alaskan village of Huslia. Bred by Koyukon Athabascan people for harsh winter transport. Kennels like Wilson Sam's have raised champions. When Iditarod first passed through, villagers volunteered proudly. Today, they uphold Huslia's rich mushing legacy in long-distance races, featured in learning videos.",
   featuresJa:
-    "中型犬らしいバランスの取れた体型を持ち、持久力に優れた筋肉質の肢が特徴です。厚いダブルコートは極寒に耐え、多様な毛色で覆われています。立ち耳とふさふさの尾が北方犬の面影を残します。ハスリアの環境で鍛えられた速さと耐久性は、犬ぞりレースで抜群のパフォーマンスを発揮。知的な表情と敏捷な動きが、働き者の本質を表しています。",
+    "大型犬らしいバランスの取れた体型を持ち、持久力に優れた筋肉質の肢が特徴です。厚いダブルコートは極寒に耐え、多様な毛色で覆われています。立ち耳とふさふさの尾が北方犬の面影を残します。ハスリアの環境で鍛えられた速さと耐久性は、犬ぞりレースで抜群のパフォーマンスを発揮。知的な表情と敏捷な動きが、働き者の本質を表しています。",
   featuresEn:
-    "Balanced medium build with endurance-focused muscular legs. Thick double coat withstands Arctic cold in varied colors. Prick ears and bushy tail evoke northern heritage. Speed and stamina honed in Huslia excel in sled races. Intelligent expression and agile movement define their working essence.",
+    "Balanced large build with endurance-focused muscular legs. Thick double coat withstands Arctic cold in varied colors. Prick ears and bushy tail evoke northern heritage. Speed and stamina honed in Huslia excel in sled races. Intelligent expression and agile movement define their working essence.",
   traitsJa:
     "エネルギッシュで作業意欲旺盛。家族には愛情深く、村の子供たちとも仲良く遊ぶ穏やかな一面を持ちます。賢く訓練しやすいですが、独立心が強いため一貫したリーダーシップが必要です。吠えずに遠吠えをし、屋外活動を好みます。他の犬とも相性が良く、早期社会化でより円滑に。十分な運動が健康と幸福の鍵です。",
   traitsEn:

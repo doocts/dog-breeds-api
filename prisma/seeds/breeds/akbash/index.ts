@@ -9,17 +9,17 @@ export default {
   maxWeight: 64,
   sizeSlug: "giant",
   descriptionJa:
-    "トルコ原産のアクバシュは、家畜の番犬や家庭でのペットとして使われる大型の白い犬種です。しっかりとしたトレーニングが必要で、遺伝的な健康問題を抱えることがあります。",
+    "トルコ原産のアクバシュは、家畜の番犬や家庭でのペットとして使われる超大型の白い犬種です。しっかりとしたトレーニングが必要で、遺伝的な健康問題を抱えることがあります。",
   descriptionEn:
-    "The Akbash is a large, white dog breed from Turkey used as livestock guardians and family pets. They require firm training and may have genetic health issues.",
+    "The Akbash is a giant, white dog breed from Turkey used as livestock guardians and family pets. They require firm training and may have genetic health issues.",
   historyJa:
     "アクバシュはトルコ西部のアナトリア地方原産の伝統的な家畜守護犬です。古くから羊の群れを狼や熊などの捕食者から守る役割を担ってきました。名前の「アクバシュ」はトルコ語で「白い頭」を意味し、白い毛色が羊の群れに溶け込むための特徴です。1970年代にアメリカの研究者によって北米に導入され、純血種として保存されてきました。起源は古く、何世紀にもわたる歴史を持ち、オスマン帝国時代にまで遡る可能性があります。現在もトルコで作業犬として活躍し、家庭犬としても人気を集めています。",
   historyEn:
     "The Akbash is a traditional Turkish flock guardian dog from western Anatolia. It has long protected sheep flocks from predators like wolves and bears. The name 'Akbash' means 'white head' in Turkish, referring to its white coat that blends with the flock. Introduced to North America in the 1970s by American researchers, it has been preserved as a pure breed with ancient origins possibly dating back centuries to the Ottoman Empire era. It remains a working dog in Turkey and has gained popularity as a family companion.",
   featuresJa:
-    "アクバシュは長身で筋肉質な大型犬です。白いダブルコートを持ち、滑らかなショートからミディアム丈まであります。くさび型の頭部に垂れ耳、長く背中でカールする尾が特徴。深い胸と長い脚がガゼハウンドの影響を示し、マスティフの力強さを併せ持っています。体長は体高よりやや長く、背中に軽いアーチがあります。優雅で警戒心のある立ち姿が印象的。雄の体高は76-86cm、体重54-64kg程度、雌は69-76cm、41-48kgが目安です。",
+    "アクバシュは長身で筋肉質な超大型犬です。白いダブルコートを持ち、滑らかなショートからミディアム丈まであります。くさび型の頭部に垂れ耳、長く背中でカールする尾が特徴。深い胸と長い脚がガゼハウンドの影響を示し、マスティフの力強さを併せ持っています。体長は体高よりやや長く、背中に軽いアーチがあります。優雅で警戒心のある立ち姿が印象的。雄の体高は76-86cm、体重54-64kg程度、雌は69-76cm、41-48kgが目安です。",
   featuresEn:
-    "The Akbash is a tall, lean, muscular large dog with a white double coat ranging from short to medium length. It features a wedge-shaped head with pendant ears and a long tail that curls over the back. Deep chest and long legs reflect gazehound influence, combined with Mastiff power. Body length is slightly longer than height, with a slight arch in the back. Males stand 30-34 inches (76-86 cm) at the withers weighing 120-140 lbs (54-64 kg); females 28-32 inches (69-76 cm) at 90-120 lbs (41-48 kg).",
+    "The Akbash is a tall, lean, muscular giant dog with a white double coat ranging from short to medium length. It features a wedge-shaped head with pendant ears and a long tail that curls over the back. Deep chest and long legs reflect gazehound influence, combined with Mastiff power. Body length is slightly longer than height, with a slight arch in the back. Males stand 30-34 inches (76-86 cm) at the withers weighing 120-140 lbs (54-64 kg); females 28-32 inches (69-76 cm) at 90-120 lbs (41-48 kg).",
   traitsJa:
     "アクバシュは穏やかで静かな性格を持ち、独立心が強いです。家族や子供には優しく忠実ですが、見知らぬ人や犬には警戒し、縄張り意識が強いです。知能が高く状況判断力に優れ、人間の指示なしで行動できます。家畜守護犬としての勇気と敏捷性を備え、優れた番犬となります。早期の社会化と一貫したトレーニングが欠かせません。運動好きで広いスペースを好み、家庭でも立派な守護者として活躍します。",
   traitsEn:

@@ -9,7 +9,7 @@ export default {
   maxWeight: 50,
   sizeSlug: "giant",
   descriptionJa:
-    "カルス・ドッグはトルコ東部原産の護畜犬です。厳しい気候の山岳地帯で羊や家畜を狼やクマなどの捕食者から守るために作出されました。大型で筋肉質な体躯を持ち、二重被毛が寒冷地での耐性を高めています。忠実で勇敢な性格が特徴で、地元牧畜民に重宝されています。独立心が強く、早期の社会化としっかりした訓練が成功の鍵となります。家族に対しては穏やかですが、見知らぬ人には警戒心を示します。適切な環境で飼育すれば、信頼できる伴侶となります。",
+    "カルス・ドッグはトルコ東部原産の護畜犬です。厳しい気候の山岳地帯で羊や家畜を狼やクマなどの捕食者から守るために作出されました。超大型で筋肉質な体躯を持ち、二重被毛が寒冷地での耐性を高めています。忠実で勇敢な性格が特徴で、地元牧畜民に重宝されています。独立心が強く、早期の社会化としっかりした訓練が成功の鍵となります。家族に対しては穏やかですが、見知らぬ人には警戒心を示します。適切な環境で飼育すれば、信頼できる伴侶となります。",
   descriptionEn:
     "The Kars Dog is a livestock guardian breed originating from eastern Turkey. Bred to protect sheep and livestock from predators like wolves and bears in harsh mountainous climates, it features a large, muscular build with a thick double coat for insulation. Known for loyalty and bravery, it is highly valued by local herders. Independent by nature, early socialization and firm training are essential. Gentle with family but wary of strangers, it makes a reliable companion in suitable environments.",
   historyJa:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Kars Dog originates from northeastern Turkey, primarily Kars Province and surrounding areas like Ardahan, Artvin, Erzurum, and Iğdır. One of Turkey's three main livestock guardian breeds alongside Akbash and Kangal, it was developed to protect flocks from predators. First scientifically described by David Nelson in 1996, it was registered with the Turkish Standards Institution in 2002. Adapted to harsh highland winters, it shares traits with Caucasian shepherd dogs and retains ancient Molosser characteristics. It remains traditionally used by local herders.",
   featuresJa:
-    "カルス・ドッグは体高65～75cm、体重40～50kg程度の大型犬です。広い頭部、強靭な顎、筋肉質の体躯を持ち、長い二重被毛が特徴。被毛の色は黒、白、灰、赤、黄、茶など多岐にわたり、白いマークが入ることが多いです。カルス・シェパードとも呼ばれ、コーカサス・シェパードに似た外見ですが、やや小型。厚い毛皮が厳しい気候から身を守り、力強い脚で地形を移動します。耳はしばしば断耳され、尾は中程度の長さ。全体的に頑丈で威圧的な印象を与えます。",
+    "カルス・ドッグは体高65～75cm、体重40～50kg程度の超大型犬です。広い頭部、強靭な顎、筋肉質の体躯を持ち、長い二重被毛が特徴。被毛の色は黒、白、灰、赤、黄、茶など多岐にわたり、白いマークが入ることが多いです。カルス・シェパードとも呼ばれ、コーカサス・シェパードに似た外見ですが、やや小型。厚い毛皮が厳しい気候から身を守り、力強い脚で地形を移動します。耳はしばしば断耳され、尾は中程度の長さ。全体的に頑丈で威圧的な印象を与えます。",
   featuresEn:
-    "The Kars Dog is a large breed measuring 65-75 cm in height and 40-50 kg in weight. It has a broad head, strong jaws, and muscular build with a long, heavy double coat in colors like black, white, grey, red, yellow, and brown, often with white markings. Resembling the Caucasian Shepherd but slightly smaller, its thick fur protects against harsh weather. Ears are often cropped, and the tail is moderately long. Overall, it presents a rugged, intimidating appearance.",
+    "The Kars Dog is a giant breed measuring 65-75 cm in height and 40-50 kg in weight. It has a broad head, strong jaws, and muscular build with a long, heavy double coat in colors like black, white, grey, red, yellow, and brown, often with white markings. Resembling the Caucasian Shepherd but slightly smaller, its thick fur protects against harsh weather. Ears are often cropped, and the tail is moderately long. Overall, it presents a rugged, intimidating appearance.",
   traitsJa:
     "カルス・ドッグは家族や家畜に献身的で、強い保護本能を持ちます。勇敢で独立心が強く、訓練には経験を要しますが、知能の高さから応答性があります。見知らぬ人や動物に警戒し、縄張り意識が強いため、早期社会化が欠かせません。穏やかで忍耐強い性格ですが、運動量が多く、毎日長時間の活動が必要です。農村部での生活に適し、都市部では広いスペースを確保してください。子供や信頼する人には優しく、忠実なパートナーとなります。",
   traitsEn:

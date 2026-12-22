@@ -9,15 +9,15 @@ export default {
   maxWeight: 13,
   sizeSlug: "medium",
   descriptionJa:
-    "ドーギーはダックスフントとペンブローク・ウェルシュ・コーギーの交配種です。小型で活発な性格を持ち、家族に深く愛情を注ぎます。短い脚と長い胴体が特徴的。遊び好きで賢く、しつけやすい点が魅力です。ただし、親犬種の遺伝的疾患に注意が必要です。室内犬として適しており、日常の散歩や遊びで十分な運動が得られます。見知らぬ人にも友好的ですが、適度な警戒心があります。寿命は12〜15年程度と長く、愛玩犬として人気を集めています。",
+    "ドーギーはダックスフントとペンブローク・ウェルシュ・コーギーの交配種です。中型で活発な性格を持ち、家族に深く愛情を注ぎます。短い脚と長い胴体が特徴的。遊び好きで賢く、しつけやすい点が魅力です。ただし、親犬種の遺伝的疾患に注意が必要です。室内犬として適しており、日常の散歩や遊びで十分な運動が得られます。見知らぬ人にも友好的ですが、適度な警戒心があります。寿命は12〜15年程度と長く、愛玩犬として人気を集めています。",
   descriptionEn:
-    "The Dorgi is a crossbreed between a Dachshund and a Pembroke Welsh Corgi. This small, energetic dog forms deep bonds with family, featuring short legs and a long body. Playful and intelligent, they are easy to train. They may inherit genetic issues from parent breeds. Suitable as indoor companions, they thrive on daily walks and play. Friendly yet alert, with a lifespan of 12-15 years.",
+    "The Dorgi is a crossbreed between a Dachshund and a Pembroke Welsh Corgi. This medium-sized, energetic dog forms deep bonds with family, featuring short legs and a long body. Playful and intelligent, they are easy to train. They may inherit genetic issues from parent breeds. Suitable as indoor companions, they thrive on daily walks and play. Friendly yet alert, with a lifespan of 12-15 years.",
   historyJa:
     "ドーギーの起源はイギリス王室に遡ります。エリザベス女王の飼っていたコーギー「タイニー」と、妹マーガレット王女のミニチュア・ダックスフント「ピップキン」が偶然交配したのが始まりです。生まれた子犬を女王が気に入り、以後この組み合わせを繰り返して作出されました。純血種ではなく、主要なケネルクラブから公認されていません。デザイナードッグとして近年人気を博しています。王室とのつながりがこの犬種を世界的に有名にしました。",
   historyEn:
     "The Dorgi's origin traces back to the British royal family. It began when Queen Elizabeth II's Corgi 'Tiny' accidentally mated with Princess Margaret's Miniature Dachshund 'Pipkin'. The Queen liked the puppies and continued breeding them. Not a purebred, it lacks recognition from major kennel clubs. As a designer dog, it has gained popularity recently due to its royal connection.",
   featuresJa:
-    "ドーギーは体高23〜31cm、体重7〜13kg程度の小型犬です。短い脚と長い胴体が両親種の特徴を反映しています。被毛は短めから中程度で、ダックスフントのスムースコートとコーギーの厚い毛を併せ持つものが多いです。色はブラック＆タン、赤、茶などが一般的。耳は立ち耳または垂れ耳で、顔はキツネのような可愛らしい表情をしています。筋肉質で頑丈な体躯を持ち、活発な動きが魅力。体型は低く地面に近く、敏捷性に優れています。",
+    "ドーギーは体高23〜31cm、体重7〜13kg程度の中型犬です。短い脚と長い胴体が両親種の特徴を反映しています。被毛は短めから中程度で、ダックスフントのスムースコートとコーギーの厚い毛を併せ持つものが多いです。色はブラック＆タン、赤、茶などが一般的。耳は立ち耳または垂れ耳で、顔はキツネのような可愛らしい表情をしています。筋肉質で頑丈な体躯を持ち、活発な動きが魅力。体型は低く地面に近く、敏捷性に優れています。",
   featuresEn:
     "Dorgis stand 23-31 cm tall and weigh 7-13 kg. They have short legs and long bodies inherited from both parents. Coat is short to medium, blending Dachshund's smooth and Corgi's thicker fur. Common colors include black and tan, red, brown. Ears may prick or drop, with a fox-like face. Muscular and sturdy, low to the ground, agile and active.",
   traitsJa:

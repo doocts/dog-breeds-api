@@ -9,17 +9,17 @@ export default {
   maxWeight: 30,
   sizeSlug: "large",
   descriptionJa:
-    "バルバド・ダ・テルセイラはポルトガル・アゾレス諸島テルセイラ島原産の中型牧牛犬です。知能が高く訓練しやすく、家族思いで活発な性格が魅力。家畜の牧畜や番犬として活躍し、運動神経に優れたアスリート体型を持ちます。長いウェーブのかかったダブルコートは独特の風貌を生み、家族の一員として穏やかに寄り添います。経験豊富な飼い主に適した、忠実で喜びに満ちた犬種です。",
+    "バルバド・ダ・テルセイラはポルトガル・アゾレス諸島テルセイラ島原産の大型牧牛犬です。知能が高く訓練しやすく、家族思いで活発な性格が魅力。家畜の牧畜や番犬として活躍し、運動神経に優れたアスリート体型を持ちます。長いウェーブのかかったダブルコートは独特の風貌を生み、家族の一員として穏やかに寄り添います。経験豊富な飼い主に適した、忠実で喜びに満ちた犬種です。",
   descriptionEn:
-    "The Barbado da Terceira is a medium-sized herding dog originating from Terceira Island in the Azores, Portugal. Intelligent and easy to train, this breed is loyal, joyful, and sensitive, making it an excellent family companion. With athletic build and strong work ethic, it excels in herding cattle and guarding livestock. Its long, wavy double coat gives a distinctive bearded appearance. Best suited for experienced, loving owners who can provide ample exercise.",
+    "The Barbado da Terceira is a large herding dog originating from Terceira Island in the Azores, Portugal. Intelligent and easy to train, this breed is loyal, joyful, and sensitive, making it an excellent family companion. With athletic build and strong work ethic, it excels in herding cattle and guarding livestock. Its long, wavy double coat gives a distinctive bearded appearance. Best suited for experienced, loving owners who can provide ample exercise.",
   historyJa:
     "バルバド・ダ・テルセイラは、ポルトガル・アゾレス諸島のテルセイラ島を原産とする犬種です。15世紀以降に入植者が持ち込んだ犬を祖先とし、牛のハーディングや警備犬として活躍してきました。一時は絶滅の危機に瀕しましたが、保存活動が実を結び、2004年にポルトガルケネルクラブおよびポルトガル獣医総局によって正式に公認されました。2005年の調査では222頭が確認され、同年には73頭が参加する初の単独犬種展が開催。現在ではアゾレス諸島とポルトガル本土の2つの犬種クラブが、この伝統的な牧畜犬の保護に努めています。",
   historyEn:
     "The Barbado da Terceira originated on Terceira Island in Portugal's Azores archipelago, descended from dogs brought by settlers since the 15th century for herding and guarding cattle. After a period of decline, preservation efforts led to its official recognition in 2004 by the Clube Português de Canicultura and Portugal's Direcção-Geral de Veterinária. A 2005 census counted 222 individuals, and the first single-breed show was held that same year with 73 participants. Today, two breed societies—one in the Azores and one in mainland Portugal—work to preserve this traditional herding dog.",
   featuresJa:
-    "中型で筋肉質な体躯を持ち、体高オス52-58cm、メス48-54cm、体重オス25-30kg、メス21-26kg。長いウェーブ状のダブルコートは黄色、灰色、黒、ファウンで、胸部・腹部・尾端に白斑が入ります。活発でアスリート的な体型、特徴的な髭が印象的。敏捷性と耐久力に優れ、牧畜作業に適した頑丈な骨格を備えます。全体的にバランスの取れた作業犬らしい風貌です。",
+    "大型で筋肉質な体躯を持ち、体高オス52-58cm、メス48-54cm、体重オス25-30kg、メス21-26kg。長いウェーブ状のダブルコートは黄色、灰色、黒、ファウンで、胸部・腹部・尾端に白斑が入ります。活発でアスリート的な体型、特徴的な髭が印象的。敏捷性と耐久力に優れ、牧畜作業に適した頑丈な骨格を備えます。全体的にバランスの取れた作業犬らしい風貌です。",
   featuresEn:
-    "Medium-sized with muscular build: males 52-58 cm (20-23 in) tall, 25-30 kg (55-66 lb); females 48-54 cm (19-21 in), 21-26 kg (46-57 lb). Long, wavy double coat in yellow, grey, black, or fawn, often with white markings on chest, belly, and tail tip. Athletic and agile with distinctive beard and mustache. Strong bones and endurance suited for herding rugged terrain.",
+    "Large with muscular build: males 52-58 cm (20-23 in) tall, 25-30 kg (55-66 lb); females 48-54 cm (19-21 in), 21-26 kg (46-57 lb). Long, wavy double coat in yellow, grey, black, or fawn, often with white markings on chest, belly, and tail tip. Athletic and agile with distinctive beard and mustache. Strong bones and endurance suited for herding rugged terrain.",
   traitsJa:
     "知能が高く訓練しやすい一方、頑固な一面も。家族に対しては喜びに満ち穏やかで、敏感な心を持ちます。牧畜本能から保護意識が強く、見知らぬ人には警戒。活発で運動を好み、早期社会化が重要です。子どもや家畜と良好な関係を築き、忠実なコンパニオンに。経験ある飼い主に適した、愛情深いパートナーです。",
   traitsEn:

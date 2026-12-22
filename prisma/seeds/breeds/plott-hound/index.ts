@@ -25,9 +25,9 @@ export default {
   traitsEn:
     "Brave and loyal, Plott Hounds are mellow at home but fearless and tenacious hunters. While deeply affectionate with family, their powerful prey drive and need to track make them challenging for typical household life; they thrive when they have a job to do. Their high exercise needs demand hours of daily activity. Intelligent yet independent, they require experienced owners who can manage their scent focus and provide early socialization. Their distinctive, high-pitched baying alerts hunters, making them steadfast companions for active, rural homes.",
   healthJa:
-    "プロット・ハウンドは頑健な犬種で、平均寿命は12～14年です。主な健康上の懸念には、大型犬に多い股関節形成不全や胃拡張・捻転症候群（GDV）が挙げられます。垂れ耳のため耳の感染症にも注意が必要です。また、心疾患や、過度な運動による関節疾患のリスクも指摘されています。運動不足は肥満につながるため、豊富な運動量と質の良い食事、定期的な耳のケアが健康維持の鍵。遺伝性疾患のスクリーニングと定期的な獣医師の診察が推奨されます。",
+    "プロット・ハウンドは頑健な犬種で、平均寿命は12～14年です。主な健康上の懸念には、中型犬や大型犬に多い股関節形成不全や胃拡張・捻転症候群（GDV）が挙げられます。垂れ耳のため耳の感染症にも注意が必要です。また、心疾患や、過度な運動による関節疾患のリスクも指摘されています。運動不足は肥満につながるため、豊富な運動量と質の良い食事、定期的な耳のケアが健康維持の鍵。遺伝性疾患のスクリーニングと定期的な獣医師の診察が推奨されます。",
   healthEn:
-    "Plott Hounds are generally hardy with a 12-14 year lifespan. Like many large, active breeds, they can be prone to hip dysplasia and gastric dilatation-volvulus (bloat). Due to their pendant ears, ear infections are also a concern. Some lines may be susceptible to heart conditions. Obesity can occur if their high energy needs are not met. Regular ear cleaning, a quality diet, ample activity, and routine veterinary checkups are essential for maintaining the health of this athletic breed.",
+    "Plott Hounds are generally hardy with a 12-14 year lifespan. Like many medium and large active breeds, they can be prone to hip dysplasia and gastric dilatation-volvulus (bloat). Due to their pendant ears, ear infections are also a concern. Some lines may be susceptible to heart conditions. Obesity can occur if their high energy needs are not met. Regular ear cleaning, a quality diet, ample activity, and routine veterinary checkups are essential for maintaining the health of this athletic breed.",
   notesJa:
     "1989年にノースカロライナ州の州犬に指定されたプロット・ハウンドは、ハイウッド郡で育まれたアメリカ原産の犬種です。ユナイテッド・ケンネル・クラブに登録されている7種のクーンハウンドの中で、唯一フォックスハウンドの血を引かないユニークな祖先を持ちます。クマやイノシシ狩りに優れ、ツリーイング能力も備える一方、家庭では穏やか。特徴的なブリンドル模様の被毛は、アパラチアの狩猟文化を象徴する存在です。",
   notesEn:

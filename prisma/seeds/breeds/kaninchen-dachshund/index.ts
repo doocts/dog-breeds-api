@@ -9,7 +9,7 @@ export default {
   maxWeight: 4,
   sizeSlug: "toy",
   descriptionJa:
-    "カニンヘン・ダックスフントはダックスフントの最小変種で、ウサギ狩りに特化した小型犬です。長く低い体型と短い脚が特徴的。勇敢で活発な性格を持ち、家族に忠実です。小柄ながら狩猟本能が強く、遊び好きでエネルギッシュ。被毛はスムース、ロング、ワイヤーの3種があり、さまざまな色で現れます。胸囲30cm以下という厳格な基準で識別されます。コンパクトな体躯ながらも力強い印象を与え、室内飼いに適した魅力的なコンパニオンです。",
+    "カニンヘン・ダックスフントはダックスフントの最小変種で、ウサギ狩りに特化した超小型犬です。長く低い体型と短い脚が特徴的。勇敢で活発な性格を持ち、家族に忠実です。小柄ながら狩猟本能が強く、遊び好きでエネルギッシュ。被毛はスムース、ロング、ワイヤーの3種があり、さまざまな色で現れます。胸囲30cm以下という厳格な基準で識別されます。コンパクトな体躯ながらも力強い印象を与え、室内飼いに適した魅力的なコンパニオンです。",
   descriptionEn:
     "The Kaninchen Dachshund is the smallest variety of Dachshund, bred specifically for hunting rabbits. It features a long, low body and short legs. Brave and lively, it is loyal to family. Despite its small size, it has strong hunting instincts and is playful and energetic. Coats come in smooth, long, and wirehaired varieties in various colors. Identified by a chest girth of 30cm or less. Its compact build makes it an ideal companion for indoor living.",
   historyJa:

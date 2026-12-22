@@ -21,7 +21,7 @@ export default {
   featuresEn:
     "Long low body twice as long as tall. Height 23-26cm, males 18-20kg, females 10-14kg. Double coat straight or wavy in black, blue, platinum, fawn, cream. Prick or drop ears. Long foreface hair protects in brush. Short legs, sturdy build, agile. Silky coat over 5 inches long, hangs straight.",
   traitsJa:
-    "非常に忠実で家族に献身的。見知らぬ人には警戒心が強く優れた番犬です。テリアらしい独立心と狩猟本能を持ち、忍耐強い一貫したしつけが必要です。知性が高く穏やかで、過度な興奮はしません。遊び好きで毎日1時間の運動を好みます。アパート暮らしにも適し、小型ながら心はライオンのように勇敢。幼少期の社会化が重要です。",
+    "非常に忠実で家族に献身的。見知らぬ人には警戒心が強く優れた番犬です。テリアらしい独立心と狩猟本能を持ち、忍耐強い一貫したしつけが必要です。知性が高く穏やかで、過度な興奮はしません。遊び好きで毎日1時間の運動を好みます。アパート暮らしにも適し、小柄ながら心はライオンのように勇敢。幼少期の社会化が重要です。",
   traitsEn:
     "Extremely loyal and devoted to family. Wary of strangers, excellent watchdogs. Terrier independence and prey drive require patient consistent training. Intelligent, calm, not hyperactive. Needs 1 hour daily exercise, suits apartments. Brave heart of a lion despite size. Early socialization essential.",
   healthJa:

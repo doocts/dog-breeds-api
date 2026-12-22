@@ -9,9 +9,9 @@ export default {
   maxWeight: 11,
   sizeSlug: "medium",
   descriptionJa:
-    "バセンジーは中央アフリカ原産の小型狩猟犬です。吠えずに独特のヨーデルを発し、猫のように自己清潔を保つ性質が魅力。コンパクトな体躯に知性と優雅さを備え、活発で好奇心旺盛です。濡れることを嫌い、周囲を観察するために後ろ足で立つ姿がしばしば見られます。運動能力が高く、登ることも得意です。定期的な運動と一貫したしつけが欠かせません。家族には忠実ですが独立心が強く、他の動物への狩猟本能に注意が必要です。",
+    "バセンジーは中央アフリカ原産の中型狩猟犬です。吠えずに独特のヨーデルを発し、猫のように自己清潔を保つ性質が魅力。コンパクトな体躯に知性と優雅さを備え、活発で好奇心旺盛です。濡れることを嫌い、周囲を観察するために後ろ足で立つ姿がしばしば見られます。運動能力が高く、登ることも得意です。定期的な運動と一貫したしつけが欠かせません。家族には忠実ですが独立心が強く、他の動物への狩猟本能に注意が必要です。",
   descriptionEn:
-    "The Basenji is a small hunting dog from Central Africa. Known for its barkless yodel and cat-like self-grooming, it combines intelligence and elegance in a compact frame. Energetic and curious, it dislikes wet weather and can often be seen standing on its hind legs to survey its surroundings. This athletic breed is also a capable climber. It requires regular exercise and consistent training, remaining loyal to family but independent, with strong hunting instincts toward small animals.",
+    "The Basenji is a medium-sized hunting dog from Central Africa. Known for its barkless yodel and cat-like self-grooming, it combines intelligence and elegance in a compact frame. Energetic and curious, it dislikes wet weather and can often be seen standing on its hind legs to survey its surroundings. This athletic breed is also a capable climber. It requires regular exercise and consistent training, remaining loyal to family but independent, with strong hunting instincts toward small animals.",
   historyJa:
     "バセンジーは、4500年以上前のエジプトの壁画にも似た姿が描かれている古代犬種で、中央アフリカのコンゴ地域で狩猟に用いられてきました。視覚と嗅覚を併用する能力を持っていました。19世紀にヨーロッパの探検家により再発見され、イギリスへ輸入が試みられましたが、1923年にはジステンパーで全滅するなど初期は失敗に終わります。1930年代にようやく基礎犬が確立され、1943年にはAKCに公認されました。遺伝的多様性を維持するため、1990年や2009年以降にアフリカからの新たな犬の血統登録が認められています。",
   historyEn:

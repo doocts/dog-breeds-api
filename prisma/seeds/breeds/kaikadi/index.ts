@@ -9,17 +9,17 @@ export default {
   maxWeight: 20,
   sizeSlug: "medium",
   descriptionJa:
-    "インドのマハラシュトラ州とグジャラート州に起源を持つカイカディは、遊牧民カイカディ族が育てるサイトハウンドです。細身で俊敏な体躯を持ち、狩猟や警備に優れた能力を発揮します。小型ながら驚異的なスピードを誇り、家族の一員として忠実なパートナーとなります。",
+    "インドのマハラシュトラ州とグジャラート州に起源を持つカイカディは、遊牧民カイカディ族が育てるサイトハウンドです。細身で俊敏な体躯を持ち、狩猟や警備に優れた能力を発揮します。驚異的なスピードを誇り、家族の一員として忠実なパートナーとなります。",
   descriptionEn:
-    "The Kaikadi is a sighthound breed from Maharashtra and parts of Gujarat in India, kept by the nomadic Kaikadi tribe. With a slender, agile build, it excels in hunting and guarding. Despite its small size, it boasts exceptional speed and serves as a loyal family companion.",
+    "The Kaikadi is a sighthound breed from Maharashtra and parts of Gujarat in India, kept by the nomadic Kaikadi tribe. With a slender, agile build, it excels in hunting and guarding. It boasts exceptional speed and serves as a loyal family companion.",
   historyJa:
     "カイカディはインドの遊牧民カイカディ族によって育てられてきた犬種です。マハラシュトラ州とグジャラート州の広大な土地で、何世紀にもわたり小型獣の狩猟や家畜の保護に活躍してきました。サイトハウンドとして猿やネズミ、モニター蜥蜴などを追うことに長け、夜間は番犬としても頼もしい存在です。正式な血統登録がないため希少ですが、地元では今もその俊敏さが重宝されています。純血の維持が難しく、絶滅危惧の状況にあります。",
   historyEn:
     "The Kaikadi has been bred by the nomadic Kaikadi tribe in Maharashtra and parts of Gujarat, India, for centuries. Used for hunting small game like monkeys, rats, monitor lizards, and squirrels, as well as guarding livestock, this sighthound excels in packs. It also serves as a vigilant night watchdog. Lacking formal pedigree recognition, it remains rare and at risk of extinction, though valued locally for its speed.",
   featuresJa:
-    "カイカディは特に小型で細身の体型が特徴です。肩高38〜46cm、体重約20kg前後。長い細い脚と強靭な太もも、後関節を持ち、長く細い頭部に大きな目、立ち耳、長く尖った尾が印象的です。短い被毛は白、茶、黒が主で、多様な色合いが見られます。ウィペットに似たスリムなシルエットは、卓越したスピードを物語ります。運動神経に優れ、持久力も備えています。",
+    "カイカディは中型で細身の体型が特徴です。肩高38〜46cm、体重約20kg前後。長い細い脚と強靭な太もも、後関節を持ち、長く細い頭部に大きな目、立ち耳、長く尖った尾が印象的です。短い被毛は白、茶、黒が主で、多様な色合いが見られます。ウィペットに似たスリムなシルエットは、卓越したスピードを物語ります。運動神経に優れ、持久力も備えています。",
   featuresEn:
-    "Kaikadi dogs are notably small and thin sighthounds, standing 38-46 cm at the shoulder and weighing around 20 kg. They feature long, thin legs, powerful thighs and hock joints, a long tapered tail, narrow head with prominent eyes, and erect ears. The short coat appears in various colors, predominantly white, tan, and black. Their whippet-like slender silhouette enables exceptional speed.",
+    "Kaikadi dogs are medium-sized, thin sighthounds, standing 38-46 cm at the shoulder and weighing around 20 kg. They feature long, thin legs, powerful thighs and hock joints, a long tapered tail, narrow head with prominent eyes, and erect ears. The short coat appears in various colors, predominantly white, tan, and black. Their whippet-like slender silhouette enables exceptional speed.",
   traitsJa:
     "カイカディは忠実で警戒心が強く、見知らぬ人には猜疑心を示します。家族や家畜を守る番犬本能が優れ、夜間の見張りに適しています。知能が高く訓練しやすい一方、独立心も強いため、一貫した指導が必要です。遊び好きで活発、子どもや他の動物とも良好な関係を築けます。狩猟時には鋭い視覚とスピードで活躍します。",
   traitsEn:

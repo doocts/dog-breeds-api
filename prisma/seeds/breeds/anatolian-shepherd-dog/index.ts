@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Anatolian Shepherd Dog's ancestors are ancient livestock guardians from Turkey's Anatolian Plateau, dating back 6,000 years. The modern American breed, however, was established in 1967 when a US Navy Lieutenant, Robert Ballard, imported a pair of working dogs. These dogs, and subsequent imports from various Turkish regions, formed the foundation stock. This led to a type that included traits from different Turkish breeds like the Kangal and Akbash, causing controversy with Turkish breeders who viewed it as an amalgam. The name 'Anatolian Shepherd Dog' is largely a Western convention; in 2013, the UK's Kennel Club reclassified them as Turkish Kangal Dogs, and the FCI now recognizes the breed under the name Kangal Shepherd Dog.",
   featuresJa:
-    "アナトリアン・シェパード・ドッグは、大型で力強いマスティフタイプの体格を持ち、短く密な二重被毛が極端な気候から身を守ります。広くて重い頭部と筋肉質な体躯が特徴です。他のマスティフ種よりは重くないため、優れたスピードと敏捷性を持ち、捕食者を追う際には時速56kmに達することもあります。毛色は様々ですが、特徴的なブラックマスクを持つことが多いです。その堂々とした体高と持久力が、優れた守護犬としての風格を際立たせています。",
+    "アナトリアン・シェパード・ドッグは、超大型で力強いマスティフタイプの体格を持ち、短く密な二重被毛が極端な気候から身を守ります。広くて重い頭部と筋肉質な体躯が特徴です。他のマスティフ種よりは重くないため、優れたスピードと敏捷性を持ち、捕食者を追う際には時速56kmに達することもあります。毛色は様々ですが、特徴的なブラックマスクを持つことが多いです。その堂々とした体高と持久力が、優れた守護犬としての風格を際立たせています。",
   featuresEn:
     "The Anatolian Shepherd Dog is a powerfully built mastiff type with a short, dense double coat that protects against extreme weather. It has a broad, heavy head and a muscular frame. Though large, it is not as heavy as some other mastiffs, allowing for greater speed and agility; it can reach speeds of up to 56 km/h (35 mph) when pursuing predators. Coat colors vary widely, often with a distinctive black mask. Its impressive height and stamina define its stature as an elite guardian.",
   traitsJa:

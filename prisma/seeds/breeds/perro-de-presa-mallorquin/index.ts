@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Ca de Bou descends from mastiff-type dogs present on the Balearic Islands during the period of Catalan influence (1270-1570 AD). Crossbred with local dogs, it was developed for bull-baiting and dog fighting, sports that became well-established during the British occupation in the 18th century. With blood sports outlawed in the 20th century, the breed's numbers dwindled to near extinction. It was saved by enthusiasts from mainland Spain who began exhibiting it, leading to its definitive acceptance by the FCI in 1963. It is now valued as a guard and family dog.",
   featuresJa:
-    "カ・デ・ブーは中型で筋肉質、頭部は強靭でオスでは頭囲が体高を超えます。短く密生したスムースコートはフォーン、ブリンドル、ブラックなどの色合いで、ブラックマスクを持つ個体もいます。胸は広く深く、体は頑丈でバランスの取れた長方形体型です。耳は自然な垂れ耳、尾は太く中程度の長さ。力強さと敏捷性を兼ね備え、威圧感のある外見ながら動きは軽快。マスティフタイプのため、よだれの量が多い傾向があります。",
+    "カ・デ・ブーは大型で筋肉質、頭部は強靭でオスでは頭囲が体高を超えます。短く密生したスムースコートはフォーン、ブリンドル、ブラックなどの色合いで、ブラックマスクを持つ個体もいます。胸は広く深く、体は頑丈でバランスの取れた長方形体型です。耳は自然な垂れ耳、尾は太く中程度の長さ。力強さと敏捷性を兼ね備え、威圧感のある外見ながら動きは軽快。マスティフタイプのため、よだれの量が多い傾向があります。",
   featuresEn:
-    "The Perro de Presa Mallorquin is a medium-sized, muscular dog with a powerful head; in males, the skull's circumference can exceed the dog's height at the withers. Its short, dense coat comes in fawn, brindle, or black, sometimes with a black mask. It has a broad, deep chest and a rectangular body balanced for strength and agility. The ears drop naturally, and the tail is thick and of medium length. Despite its imposing appearance, its movement is light. As a mastiff type, it can be prone to drooling.",
+    "The Perro de Presa Mallorquin is a large, muscular dog with a powerful head; in males, the skull's circumference can exceed the dog's height at the withers. Its short, dense coat comes in fawn, brindle, or black, sometimes with a black mask. It has a broad, deep chest and a rectangular body balanced for strength and agility. The ears drop naturally, and the tail is thick and of medium length. Despite its imposing appearance, its movement is light. As a mastiff type, it can be prone to drooling.",
   traitsJa:
     "家族に対しては極めて忠実で愛情深く、穏やかな性格を示します。一方で他者には警戒心が強く、優れた守護本能を発揮。自然に支配的な性質があるため、早期の社会化と一貫したリーダーシップあるトレーニングが不可欠です。頑固になりやすい面もありますが、正しく育てれば従順で落ち着いたパートナーに。経験ある飼い主に最適で、他の犬や子供との相性はしつけ次第です。",
   traitsEn:

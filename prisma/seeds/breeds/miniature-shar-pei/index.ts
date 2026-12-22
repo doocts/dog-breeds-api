@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Miniature Shar Pei was developed by selectively breeding Shar Peis with recessive genes for smaller size. Originating from China over 2000 years ago as guard, fighting, and farm dogs. Miniaturized in the US in the 1970s for companionship. Features more wrinkles than standard; recognized by some clubs like CKC.",
   featuresJa:
-    "体高約43cm、体重17kgまでの小型犬。短く剛毛の馬毛状コートで、茶、白、茶色系、灰、黒などの毛色があります。大きな頭部に短いマズル、小さな三角耳、太く巻きつく尾が特徴。全身の深いしわが印象的で、筋肉質ながら頑丈な体躯をしています。脚は直立し、並行です。",
+    "体高約43cm、体重17kgまでの中型犬。短く剛毛の馬毛状コートで、茶、白、茶色系、灰、黒などの毛色があります。大きな頭部に短いマズル、小さな三角耳、太く巻きつく尾が特徴。全身の深いしわが印象的で、筋肉質ながら頑丈な体躯をしています。脚は直立し、並行です。",
   featuresEn:
     "Shoulder height up to 43 cm (17 in), weight up to 17 kg (38 lbs). Short, harsh horsehair coat in tan, white, brown shades, gray, black. Large head, short muzzle, small triangular ears, thick curled tail. Deep wrinkles cover the body on a muscular, sturdy frame with straight parallel legs.",
   traitsJa:

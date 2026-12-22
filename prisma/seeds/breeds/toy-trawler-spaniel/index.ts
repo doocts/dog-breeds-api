@@ -27,7 +27,7 @@ export default {
   healthJa:
     "絶滅種のため詳細な健康データはありませんが、小型スパニエル特有の耳のトラブルや眼疾患に注意が必要でした。長い被毛の手入れが重要で、定期的なブラッシングを欠かせません。保存個体ロビンは9歳で亡くなり、平均寿命は小型犬並みと推測されます。現代の類似品種のように、肥満や関節ケアに配慮した生活が理想です。",
   healthEn:
-    "As an extinct breed, specific health data is unavailable, but prone to ear issues and eye problems common in small Spaniels. Long coat requires regular grooming. Specimen Robin lived to 9 years; lifespan likely similar to toy dogs. Modern analogs suggest monitoring obesity and joints.",
+    "As an extinct breed, specific health data is unavailable, but prone to ear issues and eye problems common in small Spaniels. Long coat requires regular grooming. Specimen Robin lived to 9 years; lifespan likely similar to small dogs. Modern analogs suggest monitoring obesity and joints.",
   notesJa:
     "他の名前としてミニチュア・トローラー・スパニエルとも呼ばれます。トリングの自然史博物館に1911年生まれのロビンという標本が保存され、犬種の姿を伝えています。レディ・ウェントワース氏の著書で、キング・チャールズ・スパニエルの再現に用いられた記述があります。主要ケネルクラブでは認定されていません。",
   notesEn:

@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The St. Hubert Hound was bred by monks at the Saint Hubert Monastery in Belgium during the 8th and 9th centuries to honor St. Hubert, the patron saint of hunters. It spread to France and England, becoming the ancestor of the Bloodhound. Many were lost during the French Revolution, and the breed is now considered extinct. Its exceptional tracking skills were historically used in law enforcement.",
   featuresJa:
-    "セント・ヒューバートは大型のセントハウンドで、がっしりした体躯に長い垂れ耳が印象的です。頭部は大きくしわが寄り、深い表情を湛えています。被毛は短く密で、黒や茶の毛色が一般的。脚は強靭で持久力に優れ、嗅覚は犬種随一です。体高58～69cm、体重36～54kg程度。頑丈ながら敏捷性も持ち合わせています。",
+    "セント・ヒューバートは超大型のセントハウンドで、がっしりした体躯に長い垂れ耳が印象的です。頭部は大きくしわが寄り、深い表情を湛えています。被毛は短く密で、黒や茶の毛色が一般的。脚は強靭で持久力に優れ、嗅覚は犬種随一です。体高58～69cm、体重36～54kg程度。頑丈ながら敏捷性も持ち合わせています。",
   featuresEn:
-    "The St. Hubert Hound is a large scent hound with a sturdy build and long drooping ears that are distinctive. The head is large with wrinkles, giving a profound expression. The coat is short and dense, typically black or tan. Legs are strong for endurance, with unmatched scenting ability. Height ranges from 58-69 cm, weight 36-54 kg. Robust yet agile.",
+    "The St. Hubert Hound is a giant scent hound with a sturdy build and long drooping ears that are distinctive. The head is large with wrinkles, giving a profound expression. The coat is short and dense, typically black or tan. Legs are strong for endurance, with unmatched scenting ability. Height ranges from 58-69 cm, weight 36-54 kg. Robust yet agile.",
   traitsJa:
     "セント・ヒューバートは穏やかで忍耐強い気質を持ち、家族に深い愛情を示します。一度匂いを追えば諦めない強い本能があります。子供や他の動物とも穏やかに接し、攻撃性は低いです。ただし頑固な一面もあり、確かなリーダーシップと一貫した訓練が欠かせません。精神的な刺激を与えると、より幸福に過ごせます。",
   traitsEn:

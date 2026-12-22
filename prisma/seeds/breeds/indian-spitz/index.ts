@@ -17,11 +17,11 @@ export default {
   historyEn:
     "Introduced to India in the 19th century by British colonizers from German Spitz stock, the breed was selectively bred over years to withstand Indian summers while retaining intelligence. It surged in popularity during the 1980s-1990s due to import restrictions on foreign dogs, becoming a middle-class family staple. Resembling Samoyeds or Pomeranians, they were common sights riding scooters or guarding gates. Recognized by the Kennel Club of India but not major international bodies.",
   featuresJa:
-    "体高は25〜45cm、体重5〜20kgの小型犬です。二重被毛は主にミルキー・ホワイトで、ふさふさの巻き尾と尖った立ち耳が特徴。胸は柔らかく、脚はやや短めで頭部が大きく見えます。目は緑や青の虹彩が表情豊かに映えます。より小型のものと大型のものに分かれますが、いずれもポメラニアンより大きく被毛は短め。暑さに強く、抜け毛は季節的に多いものの手入れは比較的簡単です。キツネのような鋭い顔立ちが愛らしい印象を与えます。",
+    "体高は25〜45cm、体重5〜20kgの中型犬です。二重被毛は主にミルキー・ホワイトで、ふさふさの巻き尾と尖った立ち耳が特徴。胸は柔らかく、脚はやや短めで頭部が大きく見えます。目は緑や青の虹彩が表情豊かに映えます。より小型のものと大型のものに分かれますが、いずれもポメラニアンより大きく被毛は短め。暑さに強く、抜け毛は季節的に多いものの手入れは比較的簡単です。キツネのような鋭い顔立ちが愛らしい印象を与えます。",
   featuresEn:
-    "Small dogs measuring 25-45 cm at the withers and weighing 5-20 kg, with a milky white double coat, fluffy curled tail over the back, and pointed erect ears. Soft chest, slightly shorter legs emphasizing a larger head, and expressive eyes with green or blue irises. Exists in smaller (22-25 cm, 5-7 kg) and bigger (35-45 cm, 12-20 kg) varieties, larger and shorter-coated than Pomeranians. Heat-tolerant with seasonal shedding; grooming is relatively low-maintenance.",
+    "Medium-sized dogs measuring 25-45 cm at the withers and weighing 5-20 kg, with a milky white double coat, fluffy curled tail over the back, and pointed erect ears. Soft chest, slightly shorter legs emphasizing a larger head, and expressive eyes with green or blue irises. Exists in smaller (22-25 cm, 5-7 kg) and bigger (35-45 cm, 12-20 kg) varieties, larger and shorter-coated than Pomeranians. Heat-tolerant with seasonal shedding; grooming is relatively low-maintenance.",
   traitsJa:
-    "愛情深く忠実で家族にべったりです。遊び好きでエネルギッシュ、毎日散歩や遊びが必要です。賢く訓練しやすい一方、頑固な一面も。見知らぬ人には鋭く吠え、優れた番犬となります。子供や他の犬とも上手くやりますが、小型ながら勇敢。小さな家でも大きな家でも適応し、留守番は寂しがります。高めの鳴き声で感情豊か。インドの家庭で長年愛されてきた気質です。",
+    "愛情深く忠実で家族にべったりです。遊び好きでエネルギッシュ、毎日散歩や遊びが必要です。賢く訓練しやすい一方、頑固な一面も。見知らぬ人には鋭く吠え、優れた番犬となります。子供や他の犬とも上手くやりますが、体格に似合わず勇敢。小さな家でも大きな家でも適応し、留守番は寂しがります。高めの鳴き声で感情豊か。インドの家庭で長年愛されてきた気質です。",
   traitsEn:
     "Affectionate and loyal, forming strong family bonds. Playful and energetic, needing daily exercise. Intelligent and trainable but can be stubborn. Wary of strangers with sharp barking, excellent watchdogs. Sociable with children and dogs, bold despite size. Adaptable to apartments or large homes but dislikes being alone. Expressive with high-pitched vocalizations.",
   healthJa:

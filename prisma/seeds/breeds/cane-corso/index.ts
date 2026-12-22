@@ -9,9 +9,9 @@ export default {
   maxWeight: 50,
   sizeSlug: "giant",
   descriptionJa:
-    "イタリアン・コルソ・ドッグは、イタリア原産のマスティフ系大型犬です。筋肉質で堂々とした体躯を持ち、護衛犬やコンパニオンとしてだけでなく、家畜の保護、大型動物の狩猟、牧牛犬としても活躍してきた長い歴史を有します。知能が高く忠実で、家族への献身的な愛情を示します。強い保護本能から、適切なしつけと社会化が欠かせません。短い被毛は手入れが容易で、活発な運動を好みます。経験豊富な飼い主に適した、威厳ある犬種です。",
+    "イタリアン・コルソ・ドッグは、イタリア原産のマスティフ系超大型犬です。筋肉質で堂々とした体躯を持ち、護衛犬やコンパニオンとしてだけでなく、家畜の保護、大型動物の狩猟、牧牛犬としても活躍してきた長い歴史を有します。知能が高く忠実で、家族への献身的な愛情を示します。強い保護本能から、適切なしつけと社会化が欠かせません。短い被毛は手入れが容易で、活発な運動を好みます。経験豊富な飼い主に適した、威厳ある犬種です。",
   descriptionEn:
-    "The Cane Corso is an Italian mastiff-type large dog with a muscular and imposing build. It has a long history as a guard dog, companion, and protector of livestock, and was also used for hunting large game and herding cattle. Known for high intelligence and loyalty to family, its strong protective instincts require proper training and socialization. The short coat is easy to maintain, and it thrives on active exercise. It is an ideal and dignified companion for experienced owners.",
+    "The Cane Corso is an Italian mastiff-type giant dog with a muscular and imposing build. It has a long history as a guard dog, companion, and protector of livestock, and was also used for hunting large game and herding cattle. Known for high intelligence and loyalty to family, its strong protective instincts require proper training and socialization. The short coat is easy to maintain, and it thrives on active exercise. It is an ideal and dignified companion for experienced owners.",
   historyJa:
     "イタリアン・コルソ・ドッグは古代ローマの戦犬に起源を持ち、イタリア半島で狩猟、牧畜、財産警護に用いられ、特に南部のプーリア地方で保存されてきました。1960年代の社会変化に伴い希少化しましたが、1980年頃から残存個体による復活が始まり、1983年には犬種協会が設立されました。1994年にイタリアのケネルクラブで公認され、FCIには1996年に暫定登録、2007年に正式登録されました。2010年にはアメリカン・ケネルクラブでも公認され、現在は家庭犬や警護犬として世界的に人気です。",
   historyEn:

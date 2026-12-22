@@ -29,9 +29,9 @@ export default {
   healthEn:
     "Shilluk Greyhounds are prone to sighthound-specific issues like heart and joint problems, eye conditions. Injury prevention is key due to high activity; maintain balanced diet and regular exercise to avoid obesity. Consider genetic risks and source from reputable breeders. Monthly check-ups aid early detection. Standard tolerance to heat and cold.",
   notesJa:
-    "スーダンのシルック族がホワイトナイル平原で守り続けた犬種です。大型の視覚ハウンドとして狩猟に特化し、グレイハウンドの俊足を備えます。主要ケネルクラブ未登録で、絶滅危惧種に分類されます。サルーキやスルーギとの類似が指摘され、伝統文化の一部です。保存活動が地域で進められています。",
+    "スーダンのシルック族がホワイトナイル平原で守り続けた犬種です。小型の視覚ハウンドとして狩猟に特化し、グレイハウンドの俊足を備えます。主要ケネルクラブ未登録で、絶滅危惧種に分類されます。サルーキやスルーギとの類似が指摘され、伝統文化の一部です。保存活動が地域で進められています。",
   notesEn:
-    "Preserved by Sudan's Shilluk tribe on White Nile plains, this large sighthound specializes in hunting with Greyhound-like speed. Unrecognized by major kennel clubs, it's endangered. Similarities to Saluki and Sloughi noted, integral to tribal culture. Preservation efforts continue locally.",
+    "Preserved by Sudan's Shilluk tribe on White Nile plains, this small sighthound specializes in hunting with Greyhound-like speed. Unrecognized by major kennel clubs, it's endangered. Similarities to Saluki and Sloughi noted, integral to tribal culture. Preservation efforts continue locally.",
   countrySlug: "sudan",
   originJa: "スーダン、シルック族の居住地域（ホワイトナイル川平原）",
   originEn: "Sudan, Shilluk people's region (White Nile plains)",

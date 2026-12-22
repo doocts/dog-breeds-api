@@ -9,9 +9,9 @@ export default {
   maxWeight: 32,
   sizeSlug: "large",
   descriptionJa:
-    "アッペンツェラー・キャトル・ドッグは、スイス原産の中型犬種です。黒・茶・白の三色毛色が特徴で、筋肉質で敏捷性に富んだ体躯を持ちます。家畜の牧畜や番犬、荷引きの作業犬として活躍してきました。知能が高く忠実で、家族を守る保護本能が強い一方、見知らぬ人には警戒心を示します。活発な性格ゆえに十分な運動が必要です。",
+    "アッペンツェラー・キャトル・ドッグは、スイス原産の大型犬種です。黒・茶・白の三色毛色が特徴で、筋肉質で敏捷性に富んだ体躯を持ちます。家畜の牧畜や番犬、荷引きの作業犬として活躍してきました。知能が高く忠実で、家族を守る保護本能が強い一方、見知らぬ人には警戒心を示します。活発な性格ゆえに十分な運動が必要です。",
   descriptionEn:
-    "The Appenzeller Sennenhund is a medium-sized Swiss herding breed with a distinctive tricolor coat of black, tan, and white. Muscular and agile, it was developed as a versatile farm dog for driving cattle, guarding property, and draft work. Intelligent and loyal, they are protective of family but wary of strangers, requiring ample exercise.",
+    "The Appenzeller Sennenhund is a large Swiss herding breed with a distinctive tricolor coat of black, tan, and white. Muscular and agile, it was developed as a versatile farm dog for driving cattle, guarding property, and draft work. Intelligent and loyal, they are protective of family but wary of strangers, requiring ample exercise.",
   historyJa:
     "アッペンツェラー・キャトル・ドッグは、スイスのアッペンツェル地方を原産とする4種のセネンフントのうちの1種です。最初の文献記録は、フリードリヒ・フォン・チュディによって1853年に出版された書籍に見られます。19世紀末、林務官マックス・シーバーの尽力により、1898年頃にスイスのケネルクラブに犬種として認定されました。1906年には犬種学者アルバート・ハイムの主導で専門クラブが設立され、1914年に最初の犬種標準が作成されました。FCIによる正式な公認は1954年のことです。現在、その遺伝子プールの狭さから、スイスの団体プロスペキエララによって絶滅危惧種に指定されています。",
   historyEn:

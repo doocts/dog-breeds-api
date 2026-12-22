@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Petit Gascon Saintongeois was developed in the mid-20th century by hunters in southwestern France. They selectively bred smaller dogs from litters of the Grand Gascon Saintongeois to create a hound better suited for hunting hare and other small game. Its larger ancestor, the Grand, was itself recreated in the mid-19th century by Count Joseph de Carayon-Latour, who crossed the last of the old Saintonge Hounds with the Grand Bleu de Gascogne, preserving the noble lineage for modern hunting.",
   featuresJa:
-    "中型で筋肉質、引き締まった体躯を持ち、体高54～62cm、体重23～30kg程度です。短く滑らかな被毛は白地で、黒い斑やティッキングが入ります。頭部も黒く、頬や目の上には淡いタンのマーキングが特徴。頭頂部はやや突出し、マズルは短めでストップは浅めです。胸は広く、首は短く脚は長い。耳は前方に付いた長めの垂れ耳で、尾はサーベル状。全体に気品あるハウンドらしい姿をしています。",
+    "大型で筋肉質、引き締まった体躯を持ち、体高54～62cm、体重23～30kg程度です。短く滑らかな被毛は白地で、黒い斑やティッキングが入ります。頭部も黒く、頬や目の上には淡いタンのマーキングが特徴。頭頂部はやや突出し、マズルは短めでストップは浅めです。胸は広く、首は短く脚は長い。耳は前方に付いた長めの垂れ耳で、尾はサーベル状。全体に気品あるハウンドらしい姿をしています。",
   featuresEn:
-    "A medium-sized, lean, and muscular hound, standing 54-62 cm tall and weighing 23-30 kg. The short, dense coat is white with black patches, sometimes with black speckling. The face and ears are black, with pale tan on the cheeks and above the eyes. A distinctive tan 'roe buck mark' may appear on the upper thigh. It has an elongated head with a deep chest, strong back, pendulous lips, a well-developed black nose, dark chestnut eyes, and long, low-set drop ears. The elegant, saber-shaped tail completes its classic hound silhouette.",
+    "A large, lean, and muscular hound, standing 54-62 cm tall and weighing 23-30 kg. The short, dense coat is white with black patches, sometimes with black speckling. The face and ears are black, with pale tan on the cheeks and above the eyes. A distinctive tan 'roe buck mark' may appear on the upper thigh. It has an elongated head with a deep chest, strong back, pendulous lips, a well-developed black nose, dark chestnut eyes, and long, low-set drop ears. The elegant, saber-shaped tail completes its classic hound silhouette.",
   traitsJa:
     "穏やかで愛情深く、忠実で知的な性格です。優れた嗅覚と響く声を持ち、パックでの協調性も高いため、集団での狩猟を得意とします。グラン種と比較すると扱いやすい気性ですが、しつけの飲み込みや状況判断力はわずかに劣るとも言われます。家族には優しく、他の犬に対しても友好的で外交的な一面も。多くの運動量を必要とするため、アウトドア活動を好む経験豊富な飼い主に向いています。",
   traitsEn:

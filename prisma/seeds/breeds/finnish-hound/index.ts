@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Finnish Hound's ancestors can be traced to the 18th century, but the modern breed was developed in Finland during the 1800s through crosses of French, German, and Swedish hounds. The goal was to create a versatile hunter for hilly terrain and deep snow, capable of tracking not only fox and hare but also larger game like lynx and moose. The first standard was established in 1932, and it has since become one of Finland's most popular breeds. Primarily used for hunting, it signals its position with a distinctive baying bark and remains rare outside its native Finland.",
   featuresJa:
-    "体高はオス55～61cm、メス52～58cm、体重20～25kgの大型犬。体は長方形で胸が深く、筋肉質ながら重すぎません。頭部は貴族的で、スカルはドーム状、マズルはスカルと同等の長さで、シザーバイトが特徴です。被毛は短く密生したダブルコートで、黒・白・タンのトライカラーが典型的。耳は垂れ耳、目は暗褐色。尾は中程度の長さでわずかに湾曲します。寒冷地に適した耐久性のある体格で、軽快なトロットで歩きます。",
+    "体高はオス55～61cm、メス52～58cm、体重20～25kgの中型犬。体は長方形で胸が深く、筋肉質ながら重すぎません。頭部は貴族的で、スカルはドーム状、マズルはスカルと同等の長さで、シザーバイトが特徴です。被毛は短く密生したダブルコートで、黒・白・タンのトライカラーが典型的。耳は垂れ耳、目は暗褐色。尾は中程度の長さでわずかに湾曲します。寒冷地に適した耐久性のある体格で、軽快なトロットで歩きます。",
   featuresEn:
     "Height ranges from 55-61 cm for males and 52-58 cm for females, with a weight of 20-25 kg. The body is rectangular with a deep chest, muscular yet not heavy. Its head is noble, with a domed skull and a muzzle as long as the skull, and features a tight scissor bite. The short, dense double coat is a typical tricolor of black, tan, and white. It has pendant ears and dark brown eyes. The tail is medium length and slightly curved. The breed moves with a light, efficient trot and a long-reaching stride, built for endurance in cold climates.",
   traitsJa:

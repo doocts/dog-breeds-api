@@ -9,9 +9,9 @@ export default {
   maxWeight: 50,
   sizeSlug: "giant",
   descriptionJa:
-    "イタリア原産の**カーネ・ディ・マチェライオ**は、力強く筋肉質な大型犬です。カーネ・コルソの祖先にあたる犬とされ、護衛や番犬としての本能が強い犬種。忠実で家族を守る姿勢が特徴で、歴史的に屠畜業者や農家で重宝されてきました。優れた運動能力と警戒心を持ち、適切なしつけで信頼できるパートナーとなります。",
+    "イタリア原産の**カーネ・ディ・マチェライオ**は、力強く筋肉質な超大型犬です。カーネ・コルソの祖先にあたる犬とされ、護衛や番犬としての本能が強い犬種。忠実で家族を守る姿勢が特徴で、歴史的に屠畜業者や農家で重宝されてきました。優れた運動能力と警戒心を持ち、適切なしつけで信頼できるパートナーとなります。",
   descriptionEn:
-    "The **Cane di Macellaio** from Italy is a powerfully muscular large breed, regarded as an ancestor of the Cane Corso. Renowned for its guarding and watch dog instincts, it has historically been valued by butchers and farmers. With excellent athleticism and vigilance, proper training makes it a reliable companion.",
+    "The **Cane di Macellaio** from Italy is a powerfully muscular giant breed, regarded as an ancestor of the Cane Corso. Renowned for its guarding and watch dog instincts, it has historically been valued by butchers and farmers. With excellent athleticism and vigilance, proper training makes it a reliable companion.",
   historyJa:
     "カーネ・ディ・マチェライオはイタリア、特にシチリアやプーリア地方で古くから存在した犬種です。古代ローマのモロッサス系犬を起源とし、屠畜業者による肉の保護や家畜の番、狩猟に用いられました。カーネ・コルソの開発において再現が試みられた古いタイプで、第二次世界大戦後にはほぼ絶滅寸前となりました。1980年代以降の保存努力により、一部で血統が残っています。頑丈な体躯で農村部の守護者として活躍した歴史を持ちます。",
   historyEn:

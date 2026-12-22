@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Bouvier des Ardennes has existed in Belgium's Ardennes region since at least the 19th century, developed as a versatile and hardy cattle drover. Established after 1910 through crosses of the Bouvier des Flandres, Belgian Malinois, and possibly the Briard, it was bred to withstand harsh climates. Its roles extended beyond herding to include hunting large game, pulling carts, and guarding livestock. During the World Wars, it was also used by poachers. The decline of farms in the 20th century decimated its population, and the breed was thought extinct until a few dogs were found in 1985. Revival efforts began using the 1923 standard, but the breed suffers from compromised genetic diversity due to this population bottleneck.",
   featuresJa:
-    "中型で頑丈な体型を持ち、体高はオス62〜68cm、メス59〜65cm、体重はオス35〜40kg、メス27〜35kgです。短く厚みのある体躯に、硬く乱れた粗い被毛が特徴。毛色は黒、フォーン、ブルー、グレーなど。広い頭部と強い顎、しっかりした骨格が作業向きの印象を与えます。尾は高く付け根が太く、自然尾か断尾が許容されます。自然な姿勢で判断される、素朴で力強い外見です。",
+    "大型で頑丈な体型を持ち、体高はオス62〜68cm、メス59〜65cm、体重はオス35〜40kg、メス27〜35kgです。短く厚みのある体躯に、硬く乱れた粗い被毛が特徴。毛色は黒、フォーン、ブルー、グレーなど。広い頭部と強い顎、しっかりした骨格が作業向きの印象を与えます。尾は高く付け根が太く、自然尾か断尾が許容されます。自然な姿勢で判断される、素朴で力強い外見です。",
   featuresEn:
-    "Medium-sized with a sturdy build: males 62-68 cm tall, 35-40 kg; females 59-65 cm, 27-35 kg. Short, thick-set body with harsh, tousled coat in black, fawn, blue, gray. Broad head, strong jaws, and heavy bone structure suited for work. Tail thick and high-set, natural or docked acceptable. Judged in natural stance, presenting a rugged, powerful appearance.",
+    "Large with a sturdy build: males 62-68 cm tall, 35-40 kg; females 59-65 cm, 27-35 kg. Short, thick-set body with harsh, tousled coat in black, fawn, blue, gray. Broad head, strong jaws, and heavy bone structure suited for work. Tail thick and high-set, natural or docked acceptable. Judged in natural stance, presenting a rugged, powerful appearance.",
   traitsJa:
     "非常に賢く、適応力が高くどんな状況にも対応します。遊び好きで好奇心旺盛、家族に献身的ですが、守るべきものを守る際は頑固で決断力があります。従順で訓練しやすく、作業意欲が強い一方、エネルギッシュなので十分な運動が必要です。屋外生活に適し、過酷な労働にも耐えます。社会化をしっかり行えば、信頼できる番犬となります。",
   traitsEn:

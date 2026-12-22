@@ -9,15 +9,15 @@ export default {
   maxWeight: 54,
   sizeSlug: "giant",
   descriptionJa:
-    "モロシア・エピラスは古代ギリシャに由来する大型犬種です。強靭な体躯と勇敢な気質で、守護犬や狩猟犬として重宝されました。家族には優しく献身的ですが、見知らぬ人には警戒心が強いため、早期の社会化が欠かせません。希少な存在ながら、ギリシャ国内で保存の取り組みが進められています。",
+    "モロシア・エピラスは古代ギリシャに由来する超大型犬種です。強靭な体躯と勇敢な気質で、守護犬や狩猟犬として重宝されました。家族には優しく献身的ですが、見知らぬ人には警戒心が強いため、早期の社会化が欠かせません。希少な存在ながら、ギリシャ国内で保存の取り組みが進められています。",
   descriptionEn:
-    "The Molossus of Epirus is a large ancient Greek breed renowned for its robust build and courageous temperament. Bred as a guardian and hunting dog, it is gentle and devoted to family but wary of strangers, requiring early socialization. Though rare, preservation efforts continue in Greece.",
+    "The Molossus of Epirus is a giant ancient Greek breed renowned for its robust build and courageous temperament. Bred as a guardian and hunting dog, it is gentle and devoted to family but wary of strangers, requiring early socialization. Though rare, preservation efforts continue in Greece.",
   historyJa:
     "モロシア・エピラスは、紀元前400年以前から存在したとされる古代ギリシャの犬種です。北西ギリシャとアルバニア南西部にまたがるエピラス地方で、モロッシア人によって育種されました。主に家畜の守護や狩猟、時には戦争に用いられ、狼や熊といった猛獣から羊や牛の群れを守りました。この地域の険しい山岳地帯で鍛えられた強靭さは、古代ローマにも伝わり、多くのマスティフ系犬種の祖先とされています。現在ギリシャでは少数ながら残り、Greek Kennel Clubに認められ、救済組織による保護活動が行われています。",
   historyEn:
     "The Molossus of Epirus dates back before 400 BC in ancient Greece, developed by the Molossians in the Epirus region spanning northwestern Greece and southern Albania. Primarily used for livestock guarding against wolves and bears, as well as hunting and warfare, its rugged strength suited the mountainous terrain. It influenced Roman breeds and is considered an ancestor of modern mastiffs. Recognized by the Greek Kennel Club, a rescue organization works to preserve the few remaining examples.",
   featuresJa:
-    "モロシア・エピラスは巨大な頭部と強靭な骨格を持つ大型犬です。短く密集した被毛は体色によって異なり、濃い茶色の小さな目と頭に密着する垂れ耳が特徴。太く筋肉質な首、深い胸、斜めに入る肩からなる長方形の体躯は威圧感に満ちています。尾は基部が太く、中程度の長さ。力強い顎と頑丈な体は、守護犬としての役割を体現。古代の描写から、敏捷性も兼ね備えた印象的な外見です。",
+    "モロシア・エピラスは巨大な頭部と強靭な骨格を持つ超大型犬です。短く密集した被毛は体色によって異なり、濃い茶色の小さな目と頭に密着する垂れ耳が特徴。太く筋肉質な首、深い胸、斜めに入る肩からなる長方形の体躯は威圧感に満ちています。尾は基部が太く、中程度の長さ。力強い顎と頑丈な体は、守護犬としての役割を体現。古代の描写から、敏捷性も兼ね備えた印象的な外見です。",
   featuresEn:
     "The Molossus of Epirus features a colossal head, strong bones, and powerful jaws on a large frame. Its short, dense coat varies in color, with small dark brown eyes and drop ears close to the head. A thick muscular neck, deep chest, sloping shoulders, and rectangular body create an imposing presence. The medium tail is thick-based and more furred than the body. This build embodies its guardian role with agility suggested in ancient depictions.",
   traitsJa:

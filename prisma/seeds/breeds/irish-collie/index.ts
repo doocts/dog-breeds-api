@@ -17,9 +17,9 @@ export default {
   historyEn:
     "Between the 5th and 1st centuries BC, Celtic groups like the Cruthins, Erainns, and Goidils brought herding dogs to Ireland, possibly the oldest in the British Isles. Irish Collies served as versatile farm dogs, especially for cattle in Ireland's livestock trade. Used for centuries as working dogs, interbreeding has nearly erased pure lines. Some remain in remote farms, offering hope for pure breeding revival.",
   featuresJa:
-    "中型犬で、ボーダー・コリーに似た外見を持ちます。長く厚い被毛は黒、白、灰色など。作業犬として高速で動き、知能と本能が優れています。ウィックロー地方のものは大型で短尾や太尾の特徴がありましたが、交雑で失われました。粗毛質で耐久性が高く、岩山や荒地に適応。牧羊だけでなく家畜移送にも対応する頑健さです。",
+    "大型犬で、ボーダー・コリーに似た外見を持ちます。長く厚い被毛は黒、白、灰色など。作業犬として高速で動き、知能と本能が優れています。ウィックロー地方のものは大型で短尾や太尾の特徴がありましたが、交雑で失われました。粗毛質で耐久性が高く、岩山や荒地に適応。牧羊だけでなく家畜移送にも対応する頑健さです。",
   featuresEn:
-    "Medium-sized with appearance akin to Border Collies. Features long, thick coat in black, white, or gray. Excels in speed, intelligence, and herding instinct. Wicklow variants were larger with bob or thick tails, now lost to crossbreeding. Rough coat suits rugged terrain like rocky hills, adapting to sheep herding and livestock transport.",
+    "Large with appearance akin to Border Collies. Features long, thick coat in black, white, or gray. Excels in speed, intelligence, and herding instinct. Wicklow variants were larger with bob or thick tails, now lost to crossbreeding. Rough coat suits rugged terrain like rocky hills, adapting to sheep herding and livestock transport.",
   traitsJa:
     "非常に賢く、herding作業に集中力と持久力を発揮します。家族に忠実で穏やかな気質。強い群れ意識があり、子犬期からの訓練が欠かせません。活発で広い空間を必要とし、精神的刺激を与える遊びが理想です。労働意欲が高く、退屈を嫌います。適応力があり、厳しい環境でも活躍します。",
   traitsEn:

@@ -9,17 +9,17 @@ export default {
   maxWeight: 54,
   sizeSlug: "giant",
   descriptionJa:
-    "ブラッドハウンドは世界一の嗅覚を持つ大型のセントハウンドです。しわの多い顔と長く垂れた耳が特徴的で、追跡や捜索救助に優れています。穏やかで愛情深い性格のため、家族犬としても人気がありますが、強い追跡本能により散歩時は注意が必要です。短い毛並みのお手入れは簡単ですが、耳や皮膚のしわの清潔を保つことが大切です。大型犬特有の健康管理をしっかり行えば、長く寄り添える良きパートナーとなります。",
+    "ブラッドハウンドは世界一の嗅覚を持つ超大型のセントハウンドです。しわの多い顔と長く垂れた耳が特徴的で、追跡や捜索救助に優れています。穏やかで愛情深い性格のため、家族犬としても人気がありますが、強い追跡本能により散歩時は注意が必要です。短い毛並みのお手入れは簡単ですが、耳や皮膚のしわの清潔を保つことが大切です。大型犬特有の健康管理をしっかり行えば、長く寄り添える良きパートナーとなります。",
   descriptionEn:
-    "The Bloodhound is a large scent hound renowned for the world's best sense of smell. Its wrinkled face and long drooping ears are distinctive features, excelling in tracking and search and rescue. Gentle and affectionate, it's popular as a family dog, but its strong tracking instinct requires caution during walks. The short coat is easy to maintain, though cleaning ears and skin folds is essential. With proper health management for a large breed, it makes a loyal long-term companion.",
+    "The Bloodhound is a giant scent hound renowned for the world's best sense of smell. Its wrinkled face and long drooping ears are distinctive features, excelling in tracking and search and rescue. Gentle and affectionate, it's popular as a family dog, but its strong tracking instinct requires caution during walks. The short coat is easy to maintain, though cleaning ears and skin folds is essential. With proper health management for a large breed, it makes a loyal long-term companion.",
   historyJa:
     "ブラッドハウンドの起源は、10世紀頃にベルギーのサン・ヒュベール修道院の僧侶たちが育てた猟犬に遡ります。その名は血を追う能力からではなく、「高貴な血統の犬」を意味する言葉に由来します。1066年にウィリアム征服王によってイギリスへもたらされ、獲物や人物の追跡に用いられました。19世紀にはフランスの同名犬種を絶滅の危機から救う役割も果たしました。現在も警察犬や救助犬として活躍する一方、家庭犬としても愛されており、ベルギー、フランス、イギリスの影響を受けた貴重な歴史を有します。",
   historyEn:
     "The Bloodhound's origins trace back to hounds bred around the 10th century by monks at the St. Hubert Monastery in Belgium. The name 'Bloodhound' does not refer to tracking blood, but rather to its status as a 'blooded' or pure-blood hound of aristocratic lineage. William the Conqueror brought them to England in 1066, where they were used for tracking game and people. In the 19th century, they helped save the French Chien de St. Hubert from extinction. Today, they excel in police and rescue work while serving as beloved family pets, with a history influenced by Belgium, France, and the United Kingdom.",
   featuresJa:
-    "ブラッドハウンドは体高58～70cm、体重36～72kgの堂々とした大型犬です。頭部は長くしわが多く、深い位置に沈んだハシバミ色から黄色の目を持ちます。耳は非常に長く柔らかく垂れ、鼻は黒く発達しています。短く硬めのコートは黒タン、レバータン、赤の配色が一般的です。体の皮膚はよく伸び、喉下のたるみはデューラップと呼ばれます。これは獲物に噛まれても深手を負いにくくするための防御機能であり、優れた追跡能力を支える重要な特徴です。筋肉質の体躯と長いマズルが、その嗅覚の強さを象徴しています。",
+    "ブラッドハウンドは体高58～70cm、体重36～72kgの堂々とした超大型犬です。頭部は長くしわが多く、深い位置に沈んだハシバミ色から黄色の目を持ちます。耳は非常に長く柔らかく垂れ、鼻は黒く発達しています。短く硬めのコートは黒タン、レバータン、赤の配色が一般的です。体の皮膚はよく伸び、喉下のたるみはデューラップと呼ばれます。これは獲物に噛まれても深手を負いにくくするための防御機能であり、優れた追跡能力を支える重要な特徴です。筋肉質の体躯と長いマズルが、その嗅覚の強さを象徴しています。",
   featuresEn:
-    "Bloodhounds stand 58-70 cm tall and weigh 36-72 kg, with a majestic, large build. The head is long and wrinkled, with deep-set hazel to yellow eyes. The ears are extremely long and soft, drooping low, and the nose is black and well-developed. The short, hard coat comes in black and tan, liver and tan, or red. Its famously loose skin and deep dewlap serve as protection, allowing the dog to escape if grabbed or bitten by prey. This, along with its muscular frame and long muzzle, epitomizes its scenting prowess.",
+    "Bloodhounds stand 58-70 cm tall and weigh 36-72 kg, with a majestic, giant build. The head is long and wrinkled, with deep-set hazel to yellow eyes. The ears are extremely long and soft, drooping low, and the nose is black and well-developed. The short, hard coat comes in black and tan, liver and tan, or red. Its famously loose skin and deep dewlap serve as protection, allowing the dog to escape if grabbed or bitten by prey. This, along with its muscular frame and long muzzle, epitomizes its scenting prowess.",
   traitsJa:
     "ブラッドハウンドは穏やかで忍耐強い性格を持ち、子供や他の動物とも優しく接します。愛情深く家族に忠実ですが、匂いに夢中になると頑固に周囲を無視します。しつけは一貫したポジティブな指導が効果的です。エネルギーは中程度で、嗅覚ゲームや長めの散歩を好みます。群れ意識が強く、他の犬とも仲良くしますが、リード必須です。ゆったりとした優しい巨人として家庭に温かさをもたらします。",
   traitsEn:

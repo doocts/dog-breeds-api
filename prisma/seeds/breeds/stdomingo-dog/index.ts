@@ -17,9 +17,9 @@ export default {
   historyEn:
     "In the 16th century, Spanish Greyhounds brought by Spanish explorers to Haiti and the Dominican Republic escaped and feralized, hybridizing with local dogs to become established. Farmers and Spaniards domesticated them as watchdogs and guard dogs. Mentioned in Buffon's 18th-century 'Histoire Naturelle,' gaining fame; in 1840, Charles Hamilton Smith illustrated its striking beauty in color. Forest clearance reduced habitat, leading to livestock attacks and mass poisoning, resulting in extinction.",
   featuresJa:
-    "体高42〜52cm、体重16〜22kgの大型犬で、短毛の滑らかな被毛が特徴です。立ち耳とブラシ状の尾を持ち、中程度の脚長に中頭型のバランスの良い体型。グレイハウンド由来の優美なシルエットと筋肉質の持久力豊かなプロポーションを備えています。野犬とは思えない洗練された姿で、当時の図版でもその美しさが際立っていました。狩猟や守護に適した機能美あふれる外見です。",
+    "体高42〜52cm、体重16〜22kgの中型犬で、短毛の滑らかな被毛が特徴です。立ち耳とブラシ状の尾を持ち、中程度の脚長に中頭型のバランスの良い体型。グレイハウンド由来の優美なシルエットと筋肉質の持久力豊かなプロポーションを備えています。野犬とは思えない洗練された姿で、当時の図版でもその美しさが際立っていました。狩猟や守護に適した機能美あふれる外見です。",
   featuresEn:
-    "Large breed measuring 42-52cm in height and 16-22kg in weight, featuring short smooth coat. Prick ears and brush tail, moderate leg length, mesocephalic head forming balanced proportions. Elegant Greyhound-derived silhouette with muscular endurance. Refined appearance beyond typical feral dogs, highlighted in historical illustrations. Functional beauty suited for hunting and guarding.",
+    "Medium-sized breed measuring 42-52cm in height and 16-22kg in weight, featuring short smooth coat. Prick ears and brush tail, moderate leg length, mesocephalic head forming balanced proportions. Elegant Greyhound-derived silhouette with muscular endurance. Refined appearance beyond typical feral dogs, highlighted in historical illustrations. Functional beauty suited for hunting and guarding.",
   traitsJa:
     "勇敢で粘り強い狩猟本能を持ち、野生環境で執拗に獲物を追いました。警戒心が強く、家の番犬や畑の守護に優れ、忠実な家族保護本能を備えています。野生的な気質から訓練には専門性が必要でしたが、単独でも群れでも柔軟に働けました。美しさゆえに輸出された個体は人懐っこさも見せたそうです。過酷な環境に適応したタフネスが魅力です。",
   traitsEn:

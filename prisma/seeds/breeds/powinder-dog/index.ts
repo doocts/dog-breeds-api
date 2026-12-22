@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Powinder Dog developed in Afghanistan as a livestock guardian. Part of transhumance traditions from Portugal across to the Caucasus, protecting domesticated animals from predators over thousands of years. Bred in harsh mountainous terrain, gaining thick weatherproof coats and powerful builds. Closely related to the Powendah dog of northwest Pakistan. Essential flock guardians in pastoral history.",
   featuresJa:
-    "ポウインダー・ドッグは大型で力強い体格を持ち、厚く耐候性の被毛が特徴です。被毛色は純白から狼灰色、豊かな赤、ブラックアンドタンまで多様。頭蓋の形状はマスティフとは異なりますが、強靭な骨格と独立した気質を備えています。荘厳な風貌と保護本能が際立ち、山岳地帯での機動性に優れています。家畜守護に適した威厳ある姿です。",
+    "ポウインダー・ドッグは超大型で力強い体格を持ち、厚く耐候性の被毛が特徴です。被毛色は純白から狼灰色、豊かな赤、ブラックアンドタンまで多様。頭蓋の形状はマスティフとは異なりますが、強靭な骨格と独立した気質を備えています。荘厳な風貌と保護本能が際立ち、山岳地帯での機動性に優れています。家畜守護に適した威厳ある姿です。",
   featuresEn:
-    "The Powinder Dog has a large powerful build with thick weatherproof coat. Coat colors vary from pure white to wolf-grey, rich red, black and tan. Skull conformation differs from mastiffs, but features strong bone, independent mind. Majestic appearance and protective instinct suited for mountainous terrain mobility. Ideal for livestock protection with dignified presence.",
+    "The Powinder Dog has a giant powerful build with thick weatherproof coat. Coat colors vary from pure white to wolf-grey, rich red, black and tan. Skull conformation differs from mastiffs, but features strong bone, independent mind. Majestic appearance and protective instinct suited for mountainous terrain mobility. Ideal for livestock protection with dignified presence.",
   traitsJa:
     "ポウインダー・ドッグは家族に深く忠実で、強い保護本能を発揮します。独立心が強く自立した性格ですが、訓練により信頼できるパートナーとなります。見知らぬ人には警戒心を示し優れた番犬として機能。活発で広大な空間を必要とし、日常的な長時間の運動が不可欠です。荘厳さと活力が共存する魅力的な気質です。",
   traitsEn:

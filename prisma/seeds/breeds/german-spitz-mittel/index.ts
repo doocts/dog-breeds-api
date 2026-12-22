@@ -9,17 +9,17 @@ export default {
   maxWeight: 11,
   sizeSlug: "small",
   descriptionJa:
-    "ジャーマン・ミッテル・スピッツは中型でコンパクトな体型のスピッツ犬種です。キツネのような魅力的な顔立ちとカールした尾が特徴的。豊かな長毛は首周りにフリル状の豪華な毛を形成し、顔の毛は短く滑らか。四肢は羽状の毛で覆われ、尾は長く広がる毛で覆われています。活発で警戒心が強く、家族に忠実。初心者でも扱いやすいですが、日々の毛の手入れが欠かせません。寿命は13〜15年と長く、穏やかな散歩を好みます。",
+    "ジャーマン・ミッテル・スピッツは小型でコンパクトな体型のスピッツ犬種です。キツネのような魅力的な顔立ちとカールした尾が特徴的。豊かな長毛は首周りにフリル状の豪華な毛を形成し、顔の毛は短く滑らか。四肢は羽状の毛で覆われ、尾は長く広がる毛で覆われています。活発で警戒心が強く、家族に忠実。初心者でも扱いやすいですが、日々の毛の手入れが欠かせません。寿命は13〜15年と長く、穏やかな散歩を好みます。",
   descriptionEn:
-    "The German Spitz (Mittel) is a medium-sized, compact spitz breed with an attractive foxy face and curled tail. It has an abundant long coat, especially forming a frill around the neck, with short smooth hair on the face. Pricked ears are covered in soft short hair, limbs are well feathered, and the tail is profusely haired. Active and alert, loyal to family, suitable for novice owners but requires daily grooming. Lifespan is 13-15 years, enjoys gentle hour-long walks.",
+    "The German Spitz (Mittel) is a small, compact spitz breed with an attractive foxy face and curled tail. It has an abundant long coat, especially forming a frill around the neck, with short smooth hair on the face. Pricked ears are covered in soft short hair, limbs are well feathered, and the tail is profusely haired. Active and alert, loyal to family, suitable for novice owners but requires daily grooming. Lifespan is 13-15 years, enjoys gentle hour-long walks.",
   historyJa:
     "ジャーマン・ミッテル・スピッツはドイツ原産の古い犬種です。バイキングが中世にスカンジナビアの大型牧羊犬を連れてきたのが起源とされ、農場で牧畜や番犬として活躍しました。5種類のサイズがあるドイツ・スピッツの中間サイズで、1700年代にはイギリス上流社会で人気を博し、ポメラニアンの小型化にも寄与。知性豊かで独立心が強く、現在もコンパニオンとして愛されています。中央ヨーロッパで最も一般的な犬種の一つでした。",
   historyEn:
     "The German Spitz (Mittel) originates from Germany, descending from larger Nordic herding dogs like Samoyeds brought by Vikings in the Middle Ages. Used on farms for herding and guarding, it is the medium size among five German Spitz varieties. By the 1700s, it became fashionable in British society and contributed to developing the smaller Pomeranian. Intelligent and independent, it was once the most common dog in Central Europe and remains a beloved companion.",
   featuresJa:
-    "中型でコンパクトな体型を持ち、キツネ顔に尖った立ち耳、カールした尾がスピッツらしい魅力です。豊かな長毛は二重構造で、首周りに豪華なフリルが形成されます。顔の毛は短く滑らか、四肢は羽状に毛が生え、尾は長く広がる毛で覆われています。毛色は白、黒、茶、オレンジ、グレーなど多彩。活発で敏捷性が高く、警戒心の強さが番犬向き。日常的なブラッシングで美しい被毛を保てます。",
+    "小型でコンパクトな体型を持ち、キツネ顔に尖った立ち耳、カールした尾がスピッツらしい魅力です。豊かな長毛は二重構造で、首周りに豪華なフリルが形成されます。顔の毛は短く滑らか、四肢は羽状に毛が生え、尾は長く広がる毛で覆われています。毛色は白、黒、茶、オレンジ、グレーなど多彩。活発で敏捷性が高く、警戒心の強さが番犬向き。日常的なブラッシングで美しい被毛を保てます。",
   featuresEn:
-    "Medium-sized and compact with a foxy face, pricked ears, and curled tail typical of spitz breeds. Abundant long double coat forms a profuse frill around the neck; face hair is short and smooth, limbs well feathered, tail covered in long spreading hair. Coat colors include white, black, brown, orange, grey-shaded, and mixes. Active, agile, and alert, making it an effective watchdog. Daily grooming maintains its luxurious coat.",
+    "Small and compact with a foxy face, pricked ears, and curled tail typical of spitz breeds. Abundant long double coat forms a profuse frill around the neck; face hair is short and smooth, limbs well feathered, tail covered in long spreading hair. Coat colors include white, black, brown, orange, grey-shaded, and mixes. Active, agile, and alert, making it an effective watchdog. Daily grooming maintains its luxurious coat.",
   traitsJa:
     "活発で警戒心が強く、家族に献身的。人間との時間を好み、一人きりを嫌います。知能が高く訓練しやすい一方、独立心から根気強いしつけが必要。見知らぬ人や音に敏感で吠えやすいため、早期社会化が重要です。遊び好きで自信家、攻撃性や神経質さはありません。初心者向きですが、他のペットや子供との共生には訓練を。退屈すると騒がしくなるので、刺激を与え続けましょう。",
   traitsEn:
