@@ -74,6 +74,7 @@ export default {
     "cranial-cruciate-ligament-rupture",
   ],
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   roleSlug: "work",
   coatSlug: "double",
   earSlugs: ["prick"],

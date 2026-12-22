@@ -8,6 +8,7 @@ export default {
   minWeight: 12,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "シャーペンドースはオランダ原産の牧羊犬で、ふさふさとした長毛と活発な性格が魅力の中型犬です。羊の群れを管理するのに適した耐久力と敏捷性を備え、家族の良き伴侶としても優れています。知能が高く忠実で、遊び心あふれる様子が愛されています。運動を好み、屋外活動にぴったり。定期的なブラッシングで美しい被毛を保てます。",
   descriptionEn:

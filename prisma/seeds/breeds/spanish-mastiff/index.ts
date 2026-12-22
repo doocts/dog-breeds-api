@@ -8,6 +8,7 @@ export default {
   minWeight: 65,
   maxWeight: 120,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "スパニッシュ・マスティフはスペイン原産の巨大なマスティフ犬種です。家畜を守るための番犬として古くから活躍し、力強い体躯と落ち着いた気質が特徴。家族には愛情深く、勇敢に領土を守ります。しっかりとした社会化と訓練が鍵となります。",
   descriptionEn:

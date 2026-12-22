@@ -8,6 +8,7 @@ export default {
   minWeight: 34,
   maxWeight: 55,
   sizeSlug: "large",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "スイス原産のバーニーズ・マウンテン・ドッグは、大型で穏やかな作業犬種です。黒・赤褐色・白の美しい三色毛色が特徴で、家族に献身的。牧畜や荷車引きに使われてきた歴史を持ち、賢く訓練しやすい性格です。ただし大型犬特有の関節問題に注意が必要です。愛情深く、子どもにも優しい一面があります。",
   descriptionEn:

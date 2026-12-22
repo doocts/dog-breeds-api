@@ -8,6 +8,7 @@ export default {
   minWeight: 36,
   maxWeight: 90,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "土佐闘犬は日本原産の大型犬種です。もともと闘犬として作出されましたが、現在は番犬や愛玩犬として飼われています。落ち着いた気質と力強い体躯が特徴で、家族には穏やかですが警戒心が強い一面もあります。早期からの社会化としっかりしたしつけが大切です。短い被毛は手入れがしやすく、赤やフォーン、ブリンドルなどの色があります。大型ゆえに経験豊富な飼い主向きの犬種です。",
   descriptionEn:

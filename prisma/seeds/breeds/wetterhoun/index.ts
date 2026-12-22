@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 35,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ヴェッターフーンはオランダのフリースラント州原産の大型犬種です。カールした厚い防水コートを持ち、水陸両用で小型獣や水鳥の狩猟に優れます。家族に忠実で警戒心が強い性格が魅力。希少な犬種として知られています。",
   descriptionEn:

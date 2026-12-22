@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 8,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ミニチュア・シュナウザーは、特徴的な眉毛と髭が印象的な小型犬です。活発で賢く、家族に忠実な性格が魅力。農場でネズミ捕りに活躍した歴史を持ち、警戒心の強さと遊び心を併せ持っています。体はがっしりとしており、密で硬い被毛が特徴です。定期的な運動とブラッシングで健康を保ち、知的な遊びを好みます。コンパニオンとして最適な存在です。",
   descriptionEn:

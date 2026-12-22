@@ -8,6 +8,7 @@ export default {
   minWeight: 16,
   maxWeight: 29,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "シャー・ペイは独特なしわと忠実な性格で知られる中国原産の犬種です。短く硬い被毛を持ち、家族を守る強い本能があります。早期の社会化と一貫したしつけが鍵。皮膚や目の健康管理に注意が必要です。",
   descriptionEn:

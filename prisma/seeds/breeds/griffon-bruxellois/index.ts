@@ -8,6 +8,7 @@ export default {
   minWeight: 3,
   maxWeight: 6,
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "ブリュッセル・グリフォンはベルギー原産の小型犬種です。粗いワイヤー状の被毛と短い鼻、大きな丸い目が特徴的な表情豊かな顔立ちをしています。活発で好奇心旺盛、飼い主に非常に忠実な性格が魅力。コンパニオン犬として最適で、頑丈な体格ながら優雅な動きを見せます。小柄ながら勇敢で警戒心が強く、優れた番犬としても知られています。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 23,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ポリッシュ・ローランド・シープドッグはポーランド原産の中型牧羊犬です。ふさふさとした厚い被毛が特徴で、羊の牧畜や護衛に長けた頑健な体格を持ちます。知能が高く忠実で、家族に深い愛情を注ぎます。毎日の運動と精神的な刺激を必要とし、定期的なブラッシングで美しいコートを保てます。警戒心が強く優れた番犬となり、子供や他の動物とも上手に共存します。活発で遊び好きな性格が魅力です。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 20,
   maxWeight: 30,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "チェコスロバキアン・ウルフドッグは、オオカミに酷似した外見を持つ大型犬です。1950年代の軍事実験でジャーマン・シェパードとカルパチアン・ウルフを交配して作出されました。高い知能と耐久力、忠誠心が特徴で、作業犬やスポーツに適しています。活発で精神的な刺激を必要とするため、経験豊富な飼い主に適した犬種です。適切な社会化と訓練で信頼できるパートナーとなります。",
   descriptionEn:

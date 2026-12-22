@@ -8,6 +8,7 @@ export default {
   minWeight: 2,
   maxWeight: 7,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "トイ・ショロイツクインツレはメキシコ原産の古代犬種で、トイ、ミニチュア、スタンダードの3サイズに無毛と被毛の2品種があります。体高25～36cm、体重2～7kgの小型で、優雅な筋肉質の体躯が特徴です。忠実で警戒心が強く、家族の守護者として活躍します。無毛種は肌の保護ケアが必要ですが、穏やかで賢い性格が魅力。適度な運動で室内でも満足するコンパニオンです。",
   descriptionEn:

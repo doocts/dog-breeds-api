@@ -8,6 +8,7 @@ export default {
   minWeight: 7.5,
   maxWeight: 10,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ジャーマン・ハンティング・テリアはドイツ原産のコンパクトな狩猟犬です。勇敢で持久力があり、狐やアナグマなどの獲物を地上・地下で追跡します。家族には忠実で愛情深い一方、高い獲物本能を持つため、十分な運動と訓練が欠かせません。知能が高く作業意欲旺盛。活発な生活を好み、経験豊富な飼い主に適したパートナーです。",
   descriptionEn:

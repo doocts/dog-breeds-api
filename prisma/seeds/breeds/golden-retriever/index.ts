@@ -8,6 +8,7 @@ export default {
   minWeight: 24,
   maxWeight: 34,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ゴールデン・レトリーバーはスコットランド原産の中大型犬種です。穏やかで愛情深い性格と美しい金色の被毛が特徴。家庭犬として人気で、盲導犬やセラピー犬としても活躍します。知能が高く訓練しやすく、子供や他の動物とも良好な関係を築きます。水仕事に優れ、活発な運動を好む一方で、室内でも落ち着いた存在です。遺伝性疾患に注意が必要ですが、適切なケアで長く健康を保てます。",
   descriptionEn:

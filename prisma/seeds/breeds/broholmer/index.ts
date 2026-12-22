@@ -46,6 +46,7 @@ export default {
     "gastric-dilatation-volvulus",
   ],
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   roleSlug: "guard",
   coatSlug: "smooth",
   earSlugs: ["drop"],

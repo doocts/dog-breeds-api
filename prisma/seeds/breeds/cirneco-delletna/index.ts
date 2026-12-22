@@ -8,6 +8,7 @@ export default {
   minWeight: 8,
   maxWeight: 12,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "チルネコ・デル・エトナはイタリア・シチリア島原産のサイトハウンドです。エトナ山周辺の険しい地形で小型獣を狩るために古くから用いられてきました。細身で筋肉質な体躯に鋭い嗅覚を持ち、素早い動きが特徴。家庭犬としても穏やかで忠実な性格が愛されています。独立心が強く、活発な運動を好む点も魅力の一つです。",
   descriptionEn:

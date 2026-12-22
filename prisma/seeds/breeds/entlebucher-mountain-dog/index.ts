@@ -8,6 +8,7 @@ export default {
   minWeight: 20,
   maxWeight: 30,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "エントレブッハー・キャトル・ドッグは、スイスの山岳地帯で生まれた大型の牧牛犬です。スイス・マウンテンドッグ4種の中で最も小柄ながら、頑強で俊敏。トライカラーの美しい被毛を持ち、活発で忠実な性格が魅力です。牧畜作業に優れ、家族ペットとしても適応します。毎日十分な運動を欠かさず、早期のしつけで素晴らしいパートナーに育ちます。",
   descriptionEn:

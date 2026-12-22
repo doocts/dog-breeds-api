@@ -8,6 +8,7 @@ export default {
   minWeight: 2,
   maxWeight: 7,
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "狆は優雅で愛らしい小型犬種です。シルキーな長毛と特徴的な平らな顔立ちが印象的。猫のようなしなやかな動きと明るい性格を持ち、静かな室内生活に適しています。貴族的な気品を備え、家族に寄り添う忠実なコンパニオンとして人気です。穏やかで遊び好きな一面もあり、日常を楽しく彩ります。",
   descriptionEn:

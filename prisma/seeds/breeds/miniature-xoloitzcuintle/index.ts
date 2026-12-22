@@ -8,6 +8,7 @@ export default {
   minWeight: 7,
   maxWeight: 14,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "メキシコ原産の古代犬種、ミニチュア・ショロイツクインツレは、Toy、Miniature、Standardの3サイズのうち中間サイズに位置づけられます。ヘアレスとコーティッドの2つの品種があり、筋肉質で洗練された体躯が特徴です。忠実な番犬として知られ、穏やかで警戒心の強い性格。家庭犬としても適しており、日々の適度な運動で健康を保てます。肌の保護ケアがヘアレス犬のポイント。歴史的に神聖視され、現代でも愛されるコンパニオンです。",
   descriptionEn:

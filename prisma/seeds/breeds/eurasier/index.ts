@@ -8,6 +8,7 @@ export default {
   minWeight: 18,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ユーラシアはドイツ原産のスピッツ系大型犬です。厚いダブルコートが特徴で、穏やかで落ち着いた性格を持ち、家族に深い愛情を注ぎます。見知らぬ人には控えめながら、攻撃性はなく静かな警戒心を示します。家族との密接な接触を好み、ケネル飼いには不向きです。知能が高くポジティブな訓練に素直に応じ、子供や他の犬とも良好な関係を築きやすい優れたコンパニオン犬です。",
   descriptionEn:

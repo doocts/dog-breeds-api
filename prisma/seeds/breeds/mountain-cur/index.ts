@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 27,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "オリジナル・マウンテン・カーはアメリカ原産の作業犬種です。狩猟や牧畜に優れ、勇敢で知能の高い性格が特徴。短い被毛で様々な色合いを持ち、家族を守る忠実なパートナーとなります。エネルギッシュな性質から、十分な運動と訓練が必要です。過酷な地形でも活躍する頑丈な体格が魅力です。",
   descriptionEn:

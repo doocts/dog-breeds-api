@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 22,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "スパニッシュ・ウォーター・ドッグは、ウール状のカールした被毛が特徴の中型犬です。スペイン原産のこの犬種は、牧羊や水鳥の回収、漁業補助など多目的に活躍してきました。活発で忠実な性格を持ち、家族の良き伴侶となります。運動量が多く、水遊びを好みます。定期的なグルーミングと訓練が必要です。陽気で警戒心も備え、家庭犬として適しています。",
   descriptionEn:

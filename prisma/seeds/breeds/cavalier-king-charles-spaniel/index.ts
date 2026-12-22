@@ -8,6 +8,7 @@ export default {
   minWeight: 5.4,
   maxWeight: 8.2,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "キャバリア・キング・チャールズ・スパニエルは優雅な動きと大きな瞳が魅力の小型犬です。シルキーな中長毛を持ち、穏やかで愛情深い性格が家族に寄り添います。英国王族に愛された歴史を持ち、室内でのんびり過ごしつつ適度な運動を楽しむバランスの取れたコンパニオン。心臓や神経系の疾患に注意が必要ですが、適切なケアで長く健やかに暮らせます。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 41,
   maxWeight: 59,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "ブルマスティフはイギリス原産の超大型犬種です。力強く筋肉質な体躯を持ち、忠実で保護本能の強い性格が特徴。19世紀に不法猟師から領地を守るために作出され、静かに忍び寄り侵入者を押さえ込む能力に優れています。家族には穏やかで愛情深く、優れた番犬として信頼されます。一貫したしつけと適度な運動で、健康的に暮らせます。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 15,
   maxWeight: 23,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "紀州犬は日本原産の狩猟犬です。紀伊半島で育まれたこの犬種は、猪や鹿を追うことに優れています。筋肉質な体躯に立ち耳、巻き尾が特徴的。白が最も多い毛色ですが、赤や胡麻色も見られます。忠実で警戒心が強く、家族には穏やかです。静かな環境を好み、運動量の多い生活に適します。天然記念物に指定された貴重な犬種です。",
   descriptionEn:

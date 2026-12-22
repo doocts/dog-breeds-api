@@ -217,7 +217,8 @@ A breed may not have every text yet. Then the `En` and `Ja` fields return `null`
 
 | Field | Type | Description |
 |---|---|---|
-| `size` | `Size` | Body size category |
+| `size` | `Size` | Body size category, from the weight |
+| `kennelClubSize` | `Size` | Size the American Kennel Club gives, or else The Royal Kennel Club; null when neither lists the breed |
 | `country` | `Country` | Country of origin |
 | `role` | `Role` | Breed purpose / working role |
 | `coat` | `Coat` | Coat type |

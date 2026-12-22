@@ -8,6 +8,7 @@ export default {
   minWeight: 14,
   maxWeight: 23,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ツリーイング・テネシー・ブリンドルは、アメリカ原産の中型犬種です。スリムで俊敏な体躯を持ち、獲物を木に追い立てるツリーイング能力に優れています。短く柔らかなブリンドル色の被毛が特徴で、勇敢で賢く、忠実な性格が魅力。活発な運動を好み、家族に寄り添う優れたコンパニオンです。狩猟本能が強く、屋外活動を伴う生活に適しています。",
   descriptionEn:

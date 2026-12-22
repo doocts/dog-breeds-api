@@ -8,6 +8,7 @@ export default {
   minWeight: 9,
   maxWeight: 18,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ミニチュア・アメリカン・シェパードは中型の牧羊犬種です。知能が高く訓練しやすく、活発で忠実な性格が魅力。コンパクトな体躯ながら本物の牧畜作業犬としての資質を持ち、家族の良き伴侶となります。適度な運動と精神的な刺激を与えることで、健康的に過ごせます。",
   descriptionEn:

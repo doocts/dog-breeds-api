@@ -8,6 +8,7 @@ export default {
   minWeight: 22,
   maxWeight: 40,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ジャーマン・シェパード・ドッグは大型で敏捷性に富み、筋肉質の体躯を持つ犬種です。高い知能と忠誠心で知られ、軍用犬や警察犬、番犬として世界的に評価されています。家族には愛情深く穏やかな性格を示しますが、見知らぬ人には警戒心が強い傾向があります。活発で定期的な運動を必要とし、精神的な刺激も欠かせません。適切な訓練と社会化により、優れた家庭犬としても活躍します。",
   descriptionEn:

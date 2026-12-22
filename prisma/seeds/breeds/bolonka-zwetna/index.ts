@@ -8,6 +8,7 @@ export default {
   minWeight: 3,
   maxWeight: 5,
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "ボロンカ・ツヴェトナはロシア原産の小型伴侶犬です。コンパクトでやや細長い体型を持ち、体高24〜26cm、体重3〜5kg程度。くるくるとした柔らかい被毛が特徴で、黒や茶、白など多彩な色合いが魅力です。穏やかで愛情深い性格が家族に寄り添います。",
   descriptionEn:

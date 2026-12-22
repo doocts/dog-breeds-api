@@ -8,6 +8,7 @@ export default {
   minWeight: 15,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "チェコ共和国原産のボヘミアン・シェパード・ドッグは、古くから牧羊と番犬として活躍した中型犬種です。活発で知的な性格が魅力で、家族ペットとしても優れています。長く厚い被毛が特徴で、黒にタン色のマークが入ります。敏捷性と持久力に富み、現代ではアジリティや捜索救助など多様な役割を果たします。穏やかで子どもに優しく、忠実なパートナーとして人気です。",
   descriptionEn:

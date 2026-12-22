@@ -8,6 +8,7 @@ export default {
   minWeight: 10,
   maxWeight: 10.5,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "スカイ・テリアは、スコットランドのスカイ島原産のテリア犬種です。長い低めの体型と豊かな被毛が特徴的。勇敢で忠実な性格を持ち、家族に深い愛情を注ぎます。知性が高くしつけやすい一方、独立心も強いです。現在は希少種として知られ、絶滅危惧の状況にあります。",
   descriptionEn:

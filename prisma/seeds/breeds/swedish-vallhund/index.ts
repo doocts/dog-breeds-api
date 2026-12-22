@@ -8,6 +8,7 @@ export default {
   minWeight: 11,
   maxWeight: 16,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "スウェーディッシュ・ヴァルフントは、スウェーデン原産の中型で頑丈な牧畜犬です。長い体躯に短い脚を持ち、狼のような外見が特徴的。バイキング時代から牛の牧畜に用いられてきた歴史を持ち、活発で賢く、家族に忠実な性格です。警戒心が強く優れた番犬としても活躍します。ダブルコートは灰色や赤系統の色合い。十分な運動と精神的な刺激を与えれば、愛情深い家庭犬となります。",
   descriptionEn:

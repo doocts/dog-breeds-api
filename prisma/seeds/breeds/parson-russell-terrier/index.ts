@@ -8,6 +8,7 @@ export default {
   minWeight: 5,
   maxWeight: 8,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "パーソン・ラッセル・テリアは、18世紀のフォックス・テリアの原型とされる、活発で勇敢な小型テリア犬種です。イギリスのジョン・ラッセル牧師によって馬上でのキツネ狩りのために開発され、ジャック・ラッセル・テリアのコンフォメーション・ショー向けの犬種として公認されています。脚が長く、エネルギッシュで賢く、家族に忠実ですが、豊富な運動とトレーニングを必要とします。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 21,
   maxWeight: 30,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "バルバド・ダ・テルセイラはポルトガル・アゾレス諸島テルセイラ島原産の大型牧牛犬です。知能が高く訓練しやすく、家族思いで活発な性格が魅力。家畜の牧畜や番犬として活躍し、運動神経に優れたアスリート体型を持ちます。長いウェーブのかかったダブルコートは独特の風貌を生み、家族の一員として穏やかに寄り添います。経験豊富な飼い主に適した、忠実で喜びに満ちた犬種です。",
   descriptionEn:

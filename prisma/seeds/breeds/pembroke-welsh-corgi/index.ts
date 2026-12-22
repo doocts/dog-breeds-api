@@ -8,6 +8,7 @@ export default {
   minWeight: 10,
   maxWeight: 14,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ウェルシュ・コーギー・ペンブロークは、低身長で頑丈な体格を持つ小型から中型の牧牛犬です。大きな立ち耳と短い脚が特徴的。活発で賢く、家族に愛情深い性格が魅力です。元来の牧畜本能を残しつつ、現代では優れたコンパニオンドッグとして人気を博しています。適度な運動と精神的な刺激を与えることで、健康的で幸せな生活を送れます。",
   descriptionEn:

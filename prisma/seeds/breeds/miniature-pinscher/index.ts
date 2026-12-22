@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 6,
   sizeSlug: "small",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "ドイツ原産のミニチュア・ピンシャーは、小型ながら堂々とした佇まいが魅力の犬種です。短く光沢のある被毛を持ち、活発で勇敢な性格が特徴。ハクニー歩様と呼ばれる高く脚を上げる優雅な歩き方で知られています。家族に忠実で警戒心が強く、優れた番犬としても活躍します。十分な運動と訓練により、賢く愛らしいパートナーとなります。",
   descriptionEn:

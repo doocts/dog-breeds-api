@@ -8,6 +8,7 @@ export default {
   minWeight: 54,
   maxWeight: 91,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "セント・バーナードはスイス・イタリア国境のアルプス原産の超大型犬種です。元々はグレート・セント・バーナード峠のホスピスで救助犬として活躍しました。穏やかで優しい性格が魅力で、家族に忠実。大型ゆえの健康管理が重要です。",
   descriptionEn:

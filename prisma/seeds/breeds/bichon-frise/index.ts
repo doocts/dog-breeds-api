@@ -8,6 +8,7 @@ export default {
   minWeight: 5,
   maxWeight: 10,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ビション・フリーゼは小型で頑丈な非スポーツ系犬種です。長いカールした白い毛並みが特徴で、暗い目と鼻が際立ちます。陽気で愛情深く、家族に寄り添う優れたコンパニオンドッグ。定期的なグルーミングが必要ですが、抜け毛が少なくアレルギー持ちの方にも適します。社交的で遊び好き、賢く訓練しやすい性格が魅力です。",
   descriptionEn:

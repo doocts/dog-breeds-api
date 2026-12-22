@@ -8,6 +8,7 @@ export default {
   minWeight: 10,
   maxWeight: 13,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "プーミーはハンガリー原産の中型牧羊犬です。特徴的なコルクスクリュー状のカールした被毛と活発な表情が魅力。知能が高く敏捷性に優れ、羊や牛の群れをコントロールする作業に長けています。家族に対しては忠実で愛情深く、遊び好き。十分な運動と精神的な刺激を与えることで、素晴らしいパートナーとなります。",
   descriptionEn:

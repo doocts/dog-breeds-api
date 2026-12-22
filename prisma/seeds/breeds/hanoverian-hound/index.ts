@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 40,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ハノーヴァリアン・ハウンドはドイツ原産のセントハウンドで、傷ついた大型獣の血の臭いを追跡する専門家です。頑丈な体躯と優れた嗅覚を持ち、狩猟犬として長い歴史を有します。落ち着いた性格で飼い主に忠実ですが、作業意欲が強いため都会での生活には向かず、アクティブな環境が適しています。希少種ながら、そのニーズが満たされれば、家族の一員としても穏やかな一面を見せます。",
   descriptionEn:

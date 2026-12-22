@@ -8,6 +8,7 @@ export default {
   minWeight: 16,
   maxWeight: 18,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "バセー・ブルー・ド・ガスコーニュは、フランス原産のセントハウンド犬種です。長く低い体躯に短い脚を持ち、特徴的な青みがかった被毛が印象的。優れた嗅覚を活かした狩猟犬として知られ、穏やかで愛情深い性格が家族ペットとしても適しています。運動量が多く、独立心の強さからしつけには忍耐を要しますが、忠実なパートナーとなります。",
   descriptionEn:

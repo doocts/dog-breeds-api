@@ -8,6 +8,7 @@ export default {
   minWeight: 22,
   maxWeight: 30,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ハンガリー原産のワイアーヘアード・ヴィズラは、狩猟犬として開発された中型犬です。密でワイヤー状のコートが特徴で、ビズラの近縁種にあたります。陸上や水辺での狩猟に優れ、家庭では穏やかで優しい性格を示します。黄金錆色の被毛が全身を覆い、鼻から爪先まで調和した自色が魅力。運動を好み、活発な遊びを楽しむ犬種です。家族との絆を深く結び、忠実な伴侶となります。",
   descriptionEn:

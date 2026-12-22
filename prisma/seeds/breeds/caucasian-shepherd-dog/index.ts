@@ -8,6 +8,7 @@ export default {
   minWeight: 45,
   maxWeight: 100,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "コーカシアン・シェパード・ドッグはコーカサス地方原産の大型護畜犬です。力強く堂々とした体躯を持ち、家族を守る強い本能を備えています。経験ある飼い主に適した犬種で、忠実さと警戒心のバランスが魅力。厚い被毛が厳しい気候に耐え、今日も守護者として活躍しています。",
   descriptionEn:

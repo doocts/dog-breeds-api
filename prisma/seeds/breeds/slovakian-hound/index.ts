@@ -56,6 +56,7 @@ export default {
   originEn: "Forested regions of Slovakia",
   diseaseSlugs: [],
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   roleSlug: "scent",
   coatSlug: "short",
   earSlugs: ["drop"],

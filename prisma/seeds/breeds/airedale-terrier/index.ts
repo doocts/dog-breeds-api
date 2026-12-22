@@ -48,6 +48,7 @@ export default {
   originEn: "England, Aire Valley, Yorkshire",
   diseaseSlugs: ["hip-dysplasia", "elbow-dysplasia", "atopic-dermatitis", "hypothyroidism"],
   sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   roleSlug: "terrier",
   coatSlug: "wire",
   earSlugs: ["button"],

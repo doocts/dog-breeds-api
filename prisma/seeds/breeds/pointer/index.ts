@@ -8,6 +8,7 @@ export default {
   minWeight: 20,
   maxWeight: 34,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "イングリッシュ・ポインターは英国原産の優れた狩猟犬です。獲物を指し示すポインティング動作で知られ、短く滑らかな被毛を持ち、レモン＆ホワイト、オレンジ＆ホワイトなどの美しい毛色が特徴。活発で知的な性格から、運動好きなご家庭にぴったりのコンパニオン。毎日十分な運動を確保し、家族の一員として接することで、忠実で愛情深いパートナーとなります。",
   descriptionEn:

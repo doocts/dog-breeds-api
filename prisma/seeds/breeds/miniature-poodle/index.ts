@@ -8,6 +8,7 @@ export default {
   minWeight: 4,
   maxWeight: 8,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ミニチュア・プードルは優雅な立ち姿が魅力の小型犬です。細長い吻と長い首を持ち、豊かなカールした毛並みが特徴。さまざまな色で現れ、スタイリングが楽しめます。知能が高く運動神経も優れ、家族の良き伴侶となります。定期的なブラッシングで美しい毛並みを保ち、健康管理を心がけましょう。",
   descriptionEn:

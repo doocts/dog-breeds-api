@@ -8,6 +8,7 @@ export default {
   minWeight: 9,
   maxWeight: 16,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "クロムフォルレンダーは、第二次世界大戦後のドイツで生まれた中型コンパニオンドッグです。敏感で愛情深く、忠実な性格が魅力。独特の「笑顔」と挨拶代わりのくしゃみが特徴で、ワイヤーヘアとスムースヘアの2タイプがあります。適度な運動と精神的刺激を好み、家族の一員として穏やかに寄り添います。希少な犬種ながら、活発さと従順さを兼ね備えた存在です。",
   descriptionEn:

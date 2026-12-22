@@ -8,6 +8,7 @@ export default {
   minWeight: 6,
   maxWeight: 10,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "チェスキー・テリアはチェコ共和国原産の小型テリア犬種です。短足で筋肉質の体躯を持ち、長くシルキーな被毛が特徴。垂れ耳と長い髭が真剣な表情を生み出します。狩猟本能が強く敏捷ですが、家族に対しては穏やかで愛情深い性格。比較的珍しい犬種ながら、忠実なコンパニオンとして人気を集めています。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 7,
   maxWeight: 11,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "柴犬は日本原産の小型犬種です。キリッとした立ち耳とクルリと巻いた尾、厚い二重被毛が特徴的。古くから小型獲物の狩猟に用いられ、警戒心が強く敏捷な動作を見せます。独立心が強い一方で家族には忠実。適度な運動と早期の社会化が飼育の鍵となります。日本国内で最も人気の高い日本犬種の一つです。",
   descriptionEn:

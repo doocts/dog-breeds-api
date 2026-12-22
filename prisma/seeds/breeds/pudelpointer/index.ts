@@ -8,6 +8,7 @@ export default {
   minWeight: 20,
   maxWeight: 30,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "プードルポインターはドイツ原産の多才な猟犬です。穏やかで自己抑制が効き、強い狩猟本能を持ちながら獲物や銃に怯えません。陸上と水上での作業に優れ、知能が高く訓練しやすい性格が魅力。家庭でも落ち着いた伴侶として愛されます。ワイヤー状の被毛は耐水性があり、脱毛が少ない点も利点です。適切な運動と社会化で、信頼できるパートナーとなります。",
   descriptionEn:

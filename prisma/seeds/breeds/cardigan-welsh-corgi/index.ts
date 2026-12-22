@@ -8,6 +8,7 @@ export default {
   minWeight: 11,
   maxWeight: 17,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ウェルシュ・コーギー・カーディガンは、ウェールズのカーディガンシャー原産の古い牧牛犬種です。長い胴体と短い脚、ふさふさの長い尾が特徴的。厚いダブルコートを持ち、赤、セーブル、ブリンドル、ブルーマールなどの多彩な毛色が見られます。知能が高く忠実で、家族に献身的な性格。牧羊本能が強く、作業犬としても優れています。コンパニオンとしても愛らしい表情が魅力です。",
   descriptionEn:

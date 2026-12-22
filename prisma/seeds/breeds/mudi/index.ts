@@ -8,6 +8,7 @@ export default {
   minWeight: 8,
   maxWeight: 13,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ムーディはハンガリー原産の牧羊犬種です。知能が高く、敏捷で警戒心が強い多目的作業犬として知られています。家畜の誘導や守護、ネズミ捕りなどに優れ、家族への忠誠心も深い性格です。活発な性質のため、毎日の運動と精神的な刺激が欠かせません。定期的なケアで長く健康に付き合えます。",
   descriptionEn:

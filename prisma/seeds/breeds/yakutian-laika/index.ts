@@ -62,6 +62,7 @@ export default {
   originEn: "Sakha Republic (Yakutia), Russia",
   diseaseSlugs: ["hip-dysplasia"],
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   roleSlug: "sled",
   coatSlug: "double",
   earSlugs: ["prick"],

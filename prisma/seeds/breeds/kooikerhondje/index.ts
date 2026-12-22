@@ -8,6 +8,7 @@ export default {
   minWeight: 9,
   maxWeight: 11,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "コーイケルホンディエは、オランダ原産の小型から中型のスパニエル系犬種です。白地にオレンジ赤の斑が入った美しい被毛と、黒い耳飾りが特徴的。かつてアヒルをおびき寄せる囮犬として活躍し、現在は活発で忠実なコンパニオンとして愛されています。敏捷性が高く、家族に寄り添う優しい性格が魅力です。",
   descriptionEn:

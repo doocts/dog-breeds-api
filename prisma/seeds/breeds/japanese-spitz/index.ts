@@ -8,6 +8,7 @@ export default {
   minWeight: 5,
   maxWeight: 10,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "日本スピッツは純白のふわふわしたダブルコートとキツネのような愛らしい表情が魅力の小型犬です。明るく社交的な性格で家族に溶け込みやすく、適度な運動量で満足します。立ち耳と背中に沿ってカールした尾が特徴的。知能が高く訓練しやすく、初心者にもおすすめのコンパニオン犬です。定期的なブラッシングで美しい被毛を保ち、健康管理を徹底すれば長く幸せに暮らせます。",
   descriptionEn:

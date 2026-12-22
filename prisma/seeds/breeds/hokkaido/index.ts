@@ -8,6 +8,7 @@ export default {
   minWeight: 15,
   maxWeight: 25,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "北海道犬は日本原産の古い犬種です。厳しい自然環境で育まれた中型犬で、厚い二重被毛が特徴。狩猟犬としての耐久力と勇猛さを持ち、家族には忠実で警戒心の強い性格です。赤、白、黒などの多彩な毛色があり、小さめの三角耳とがっしりした体躯が印象的。適切な運動と社会化で素晴らしいコンパニオンとなります。",
   descriptionEn:

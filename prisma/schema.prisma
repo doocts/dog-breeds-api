@@ -66,8 +66,10 @@ model Breed {
   maxWeight                                 Float?
   minHeight                                 Float?
   maxHeight                                 Float?
-  size                                      Size?                                @relation(fields: [sizeSlug], references: [slug])
+  size                                      Size?                                @relation("BreedSize", fields: [sizeSlug], references: [slug])
   sizeSlug                                  String?
+  kennelClubSize                            Size?                                @relation("BreedKennelClubSize", fields: [kennelClubSizeSlug], references: [slug])
+  kennelClubSizeSlug                        String?
   country                                   Country?                             @relation(fields: [countrySlug], references: [slug])
   countrySlug                               String?
   role                                      Role?                                @relation(fields: [roleSlug], references: [slug])
@@ -116,6 +118,7 @@ model Breed {
   diseases                                  Disease[]
 
   @@index([sizeSlug])
+  @@index([kennelClubSizeSlug])
   @@index([countrySlug])
   @@index([roleSlug])
   @@index([bodySlug])
@@ -346,7 +349,9 @@ model Size {
   nameJa        String  @unique
   descriptionEn String?
   descriptionJa String?
-  breeds        Breed[]
+  breeds        Breed[] @relation("BreedSize")
+  // Breeds whose kennel club size is this one; the GraphQL schema does not list them.
+  kennelClubSizeBreeds Breed[] @relation("BreedKennelClubSize")
 }
 
 model BreedType {

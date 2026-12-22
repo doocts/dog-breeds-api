@@ -8,6 +8,7 @@ export default {
   minWeight: 6,
   maxWeight: 8,
   sizeSlug: "small",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "ランカシャー・ヒーラーはイングランド原産の小型牧牛犬です。頑丈で活発、短い被毛が特徴。牛の踵を噛んで追い立てる作業に優れ、賢く忠実な性格で家族にも愛されます。嬉しいときには唇を広げて人間のように「笑う」表情を見せることもあり、遊び心あふれる魅力的なパートナーです。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 23,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ツリーイング・ウォーカー・クーンハウンドは、アメリカ原産の優れた狩猟犬種です。バランスの取れた体躯と鋭い嗅覚を持ち、アライグマやリス、時にはクマやクーガーといった大型の獲物まで追跡し、木に追い詰める能力で知られています。遠くまで響く明瞭な吠え声も特徴的。エネルギッシュで賢く、家族にも優しい性格ですが、その能力を維持するためには毎日の十分な運動が欠かせません。",
   descriptionEn:

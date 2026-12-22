@@ -8,6 +8,7 @@ export default {
   minWeight: 20,
   maxWeight: 28,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "バルビーはフランス原産の古い水犬種です。厚くカールした被毛が特徴で、水鳥狩りの補助として活躍してきました。陽気で忠実な性格を持ち、家族に寄り添う優れたコンパニオンです。泳ぎが得意で活発ですが、定期的な毛の手入れが必要です。水辺での遊びを好み、穏やかな日常を共に過ごせます。",
   descriptionEn:

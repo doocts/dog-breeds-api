@@ -8,6 +8,7 @@ export default {
   minWeight: 8,
   maxWeight: 13,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "small",
   descriptionJa:
     "フレンチ・ブルドッグは、大きなコウモリ耳とシワのある顔が特徴的な中型犬です。愛情深く遊び心があり、家族に寄り添う優しい性格が魅力。コンパクトな体型でアパート暮らしにも適していますが、短頭種特有の呼吸器の問題に注意が必要です。穏やかで賢く、適度な運動と一貫したしつけで健康的に暮らせます。都市部でも人気の高いコンパニオンドッグです。",
   descriptionEn:

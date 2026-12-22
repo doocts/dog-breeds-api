@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "large",
   descriptionJa:
     "ボクサーはドイツ原産の中大型犬種です。筋肉質でアスレチックな体躯を持ち、短い滑らかな被毛が特徴。フォーン色やブリンドル色が多く、活発で愛情深い性格が家族に愛されています。狩猟や警備の歴史を持ちながら、優れた番犬としても活躍します。定期的な運動と注意深い健康管理が欠かせません。",
   descriptionEn:

@@ -8,6 +8,7 @@ export default {
   minWeight: 3,
   maxWeight: 4,
   sizeSlug: "toy",
+  kennelClubSizeSlug: "toy",
   descriptionJa:
     "マルチーズは純白のシルキーな長毛が特徴的な超小型犬です。穏やかで愛情深い性格を持ち、家族の一員として最適なコンパニオンですが、ネズミ捕りの犬としての一面も持ち合わせています。古代から貴族に愛されてきた優雅な佇まいが魅力で、定期的なブラッシングで美しい被毛を保ち、健康管理に留意すれば長く寄り添うパートナーとなります。",
   descriptionEn:

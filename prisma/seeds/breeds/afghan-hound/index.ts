@@ -92,6 +92,7 @@ export default {
     "allergies",
   ],
   sizeSlug: "medium",
+  kennelClubSizeSlug: "large",
   roleSlug: "sight",
   coatSlug: "silky",
   earSlugs: ["drop"],

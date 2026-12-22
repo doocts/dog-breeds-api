@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 35,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "スロヴェンスキー・ポインターは、頑健で多才なスロバキア原産の狩猟犬です。平原や森林、水辺でのポインティングと回収に優れるだけでなく、その優れた嗅覚からスイスなどでは山岳救助犬や捜索犬としても活躍しています。従順で訓練しやすく、家族に愛情深い性格ですが、原産国以外では非常に希少な存在です。特徴的なワイヤーヘアの被毛は耐候性に富み、あらゆる環境での作業を可能にします。",
   descriptionEn:

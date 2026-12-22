@@ -56,6 +56,7 @@ export default {
     "blindness",
   ],
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   roleSlug: "gun",
   coatSlug: "silky",
   earSlugs: ["drop"],

@@ -34,6 +34,7 @@ export default {
   originJa: "オーストラリアのニューサウスウェールズ州およびクイーンズランド州の広大な牧場",
   originEn: "Vast cattle stations of New South Wales and Queensland, Australia",
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   roleSlug: "heeler",
   coatSlug: "short",
   earSlugs: ["prick"],

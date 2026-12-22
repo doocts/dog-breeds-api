@@ -8,6 +8,7 @@ export default {
   minWeight: 25,
   maxWeight: 32,
   sizeSlug: "large",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "ジャーマン・ワイアーヘアード・ポインターは、中大型の狩猟犬です。針金のような硬いコートが特徴で、厳しい天候や茂みから体を守ります。特徴的な眉毛と髭を持ち、活発で持久力のある体格。陸上と水辺の両方で獲物を指し示し、回収する多才な能力を発揮します。家庭では愛情深く、遊び好きな優れたコンパニオンとなります。毎日十分な運動を必要とするため、アクティブな生活に適しています。",
   descriptionEn:

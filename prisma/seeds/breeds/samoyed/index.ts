@@ -8,6 +8,7 @@ export default {
   minWeight: 16,
   maxWeight: 30,
   sizeSlug: "medium",
+  kennelClubSizeSlug: "medium",
   descriptionJa:
     "サモエドはロシア北部シベリア原産の犬種です。厚い白いダブルコートが特徴で、極寒の環境に適応した美しい被毛を持ちます。友好的で知的な性格が魅力。そり引きや牧畜に使われてきた働き者です。立ち耳とカールした尾、常に笑っているような表情が愛らしい。定期的なブラッシングと豊富な運動が必要です。家族の一員として穏やかに寄り添います。",
   descriptionEn:

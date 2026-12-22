@@ -8,6 +8,7 @@ export default {
   minWeight: 50,
   maxWeight: 70,
   sizeSlug: "giant",
+  kennelClubSizeSlug: "giant",
   descriptionJa:
     "ナポリタン・マスティフはイタリア原産の巨大な守護犬です。しわくちゃの顔とたるんだ皮膚が特徴的な力強い体躯を持ち、見る者を圧倒する存在感を放ちます。家族に対しては穏やかで愛情深く、忠実な守り手として知られています。短い被毛はグレーやブラックなどの色合いが一般的。経験豊富な飼い主に適した犬種です。",
   descriptionEn:
