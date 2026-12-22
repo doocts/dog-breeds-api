@@ -7,7 +7,7 @@ type CountedRun = { data: Record<string, unknown>; queries: number };
 let runs = 0;
 
 /** Sends `query` to the app on the local D1 and counts the statements it prepares. */
-const runCounted = async (query: string): Promise<CountedRun> => {
+const runCounted = async (query: string, version?: string): Promise<CountedRun> => {
   let queries = 0;
   const countingDb = {
     withSession: (constraint: D1SessionConstraint) => {
@@ -28,8 +28,8 @@ const runCounted = async (query: string): Promise<CountedRun> => {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ query }),
     },
-    // A version of its own keeps each run out of the response cache.
-    { ...env, DB: countingDb as unknown as D1Database, CACHE_VERSION: `run-${runs}` },
+    // A version of its own keeps each run out of the response cache and the reference cache.
+    { ...env, DB: countingDb as unknown as D1Database, CACHE_VERSION: version ?? `run-${runs}` },
   );
   const body = await response.json<{ data: Record<string, unknown>; errors?: unknown }>();
   expect(body.errors).toBeUndefined();
@@ -104,6 +104,14 @@ describe("database queries of a breed list", () => {
       expect((await runCounted(QUERIES[name])).queries).toBe(before[name]);
     },
   );
+
+  it("reads the reference tables from memory while the data version stays the same", async () => {
+    const first = await runCounted(QUERIES.breedsDiscoveryIndex, "kept");
+    // Another operation name gives another response cache key, so the request reaches D1.
+    const again = await runCounted(`query Again ${QUERIES.breedsDiscoveryIndex}`, "kept");
+    expect(again.data).toEqual(first.data);
+    expect(again.queries).toBeLessThan(first.queries);
+  });
 
   it("reads only the breeds when no relation is asked for", async () => {
     const { data, queries } = await runCounted("{ breeds { slug name } }");
