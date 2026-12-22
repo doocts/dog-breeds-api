@@ -31,7 +31,7 @@ The Worker's runtime and binding types (`worker-configuration.d.ts`, not committ
 
 The Worker can send errors, and only errors, to [Sentry](https://sentry.io) (`src/monitoring.ts`): no tracing, no user data, no cookies, bodies or query strings; of the request headers only the User-Agent. Errors the app catches are logged with `console.error`, and those lines are what gets sent. The same lines are kept in Cloudflare's Workers Logs (`[observability]` in `wrangler.toml`), which records console output only, not a line for every request.
 
-When D1 sheds load ("D1 DB is overloaded"), each query is retried up to three times, with waits that reach across most of D1's 10-second window (`src/d1Retry.ts`), before it fails. To keep such bursts rare, the reference tables (every model but Breed) are read once per isolate and kept in memory for as long as `CACHE_VERSION`, the data version the edge cache is keyed by, stays the same (`src/referenceCache.ts`). One overload that still gets through is logged by several layers (the D1 adapter, GraphQL Yoga, the resolver); all of those reports share one Sentry fingerprint, `d1-overloaded`, so a burst shows up as a single issue.
+When D1 sheds load ("D1 DB is overloaded"), each query is retried twice with a short backoff (`src/d1Retry.ts`) before it fails. One overload that still gets through is logged by several layers (the D1 adapter, GraphQL Yoga, the resolver); all of those reports share one Sentry fingerprint, `d1-overloaded`, so a burst shows up as a single issue.
 
 Nothing is sent unless a DSN is configured, so local development and forks report nothing.
 

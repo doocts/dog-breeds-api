@@ -32,7 +32,7 @@ export const app = createGraphqlApp<Bindings>({
   },
   runtime: "cloudflare-workers",
   logTag: "worker",
-  createPrisma: ({ DB, CACHE_VERSION }) => createPrisma(DB, CACHE_VERSION),
+  createPrisma: ({ DB }) => createPrisma(DB),
   responseCache: responseCache(),
 });
 
