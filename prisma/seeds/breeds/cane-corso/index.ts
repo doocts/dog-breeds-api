@@ -7,7 +7,7 @@ export default {
   maxHeight: 70,
   minWeight: 40,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "イタリアン・コルソ・ドッグは、イタリア原産のマスティフ系大型犬です。筋肉質で堂々とした体躯を持ち、護衛犬やコンパニオンとしてだけでなく、家畜の保護、大型動物の狩猟、牧牛犬としても活躍してきた長い歴史を有します。知能が高く忠実で、家族への献身的な愛情を示します。強い保護本能から、適切なしつけと社会化が欠かせません。短い被毛は手入れが容易で、活発な運動を好みます。経験豊富な飼い主に適した、威厳ある犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "silver", "fawn", "red", "dark-wheaten"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "mask"],

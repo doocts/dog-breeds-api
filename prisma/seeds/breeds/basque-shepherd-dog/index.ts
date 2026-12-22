@@ -7,7 +7,7 @@ export default {
   maxHeight: 63,
   minWeight: 17,
   maxWeight: 30,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "バスク・シェパードはスペインとフランスにまたがるバスク地方原産の伝統的な牧羊犬です。ゴルベアコアとイレツアの2つのタイプに分かれ、羊や牛の管理に長けた多才な働き手。高い知能と忠実さを持ちながら、独立心も強い性格です。土地固有種として外見に多様性があり、活発で運動量の多い生活を好みます。家族には優しく、適度な刺激を与えれば現代の家庭でも良好なパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "gold", "black", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

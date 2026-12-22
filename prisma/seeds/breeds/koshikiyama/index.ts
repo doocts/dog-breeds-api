@@ -7,7 +7,7 @@ export default {
   maxHeight: 45,
   minWeight: 8,
   maxWeight: 15,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "甑山犬は鹿児島県甑島列島で古くから存在した希少な在来犬です。薩摩犬の先祖にあたるとされ、厳しい自然環境で育まれた小型犬種。猟犬や番犬として地域の人々に親しまれ、頑丈な体躯と忠実な気質が特徴です。現代ではほとんど見られなくなり、幻の犬種として語り継がれています。西郷隆盛の愛犬としても薩摩犬とともに甑山犬の血統が注目されます。純血種の保存は難しく、地元の伝承に基づく存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "red", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

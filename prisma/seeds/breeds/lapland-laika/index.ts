@@ -7,7 +7,7 @@ export default {
   maxHeight: 30,
   minWeight: 3,
   maxWeight: 7,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "ラップランド・ライカは、ロシア北部原産の狩猟犬種です。スピッツタイプの特徴を備え、厚い二重被毛が厳しい寒冷地に適応しています。持久力と敏捷性に優れ、狩猟やそり引きに長けた働き者。家族には忠実で愛情深い性格ですが、独立心が強く適切なしつけが必要です。活発な運動を好み、自然の中で本領を発揮します。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "silver", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

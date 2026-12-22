@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 28,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "シェンコッタ・ドッグはインドのタミル・ナドゥ州とケララ州の国境地帯、シェンコッタ周辺で育まれた希少な猟犬です。勇猛果敢な性格と強靭な体躯で知られ、特に大型哺乳類の狩猟に用いられてきました。絶滅危惧種であり、純粋な血統は極めて限られています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

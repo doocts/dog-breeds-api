@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 8,
   maxWeight: 16,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ダニッシュ・バセットはデンマーク原産の短足セントハウンド犬種です。優れた嗅覚を活かした狩猟犬として開発され、希少な存在ながら独特の魅力を持っています。垂れ耳と頑丈な体躯が特徴で、穏やかな性格が家族に寄り添います。手入れのしやすさと持久力が評価されています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

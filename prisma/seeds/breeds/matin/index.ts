@@ -7,7 +7,7 @@ export default {
   maxHeight: 78,
   minWeight: 45,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "マティンはフランス原産の絶滅したサイトハウンド犬種です。イノシシやオオカミ狩りに用いられた大型で力強い体躯を持ち、短く滑らかな被毛が特徴。勇敢で持久力のある狩猟犬として知られていましたが、現在は姿を消しています。筋肉質の体と大きな頭部が印象的で、当時の貴族に重宝されました。適切なトレーニングで優れた能力を発揮したでしょう。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "mask"],

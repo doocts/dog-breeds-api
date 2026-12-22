@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 32,
   maxWeight: 77,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "チベタン・ハウンドはチベット原産の希少な狩猟犬種です。カムパス遊牧民によって育種され、アオヒツジやシカ、ジャコウジカを狩るために使われてきました。リードをつないで獲物を捜索し、発見すると主人に知らせて追いかけます。崖に追い詰める猟法を得意とし、訓練によりアオヒツジの反撃をかわす術を身につけています。資料が少なく歴史は不明瞭ですが、チベットの高地で独自に発展した犬種です。体躯は頑健で、過酷な環境に適応しています。飼育は遊牧民の手によるものが主で、一般的な家庭犬としては稀少です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

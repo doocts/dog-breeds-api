@@ -7,7 +7,7 @@ export default {
   maxHeight: 53,
   minWeight: 18,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "スミスフィールド・キャトル・ドッグは、かつてロンドンのスミスフィールド市場で活躍した牧牛犬です。コラリータイプの大型犬で、シャギーな被毛と自然なボブテールが特徴。勇敢で忠実な性格を持ち、牛の管理に優れていました。現在は絶滅した希少な遺産犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "silver", "red", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],

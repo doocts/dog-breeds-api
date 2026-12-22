@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 22,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "1987年にドイツで作出されたエロは、家族向けの理想的なコンパニオン犬として開発されました。ユーラシア、オールドイングリッシュ・シープドッグ、チャウチャウを交配し、後にサモエドやダルメシアンを加えて遺伝的多様性を高めています。穏やかで友好的な性格を持ち、遊び好きで従順。獲物追い本能が低く、他の犬や子どもとも良好な関係を築きます。中型犬で厚いダブルコートが特徴。外見に幅があり、狐のような印象を与える個体も。健康的な体質ですが、定期的なケアが欠かせません。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "cream", "silver", "red", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "other"],

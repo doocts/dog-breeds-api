@@ -7,7 +7,7 @@ export default {
   maxHeight: 71,
   minWeight: 40,
   maxWeight: 54,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "モロシア・エピラスは古代ギリシャに由来する大型犬種です。強靭な体躯と勇敢な気質で、守護犬や狩猟犬として重宝されました。家族には優しく献身的ですが、見知らぬ人には警戒心が強いため、早期の社会化が欠かせません。希少な存在ながら、ギリシャ国内で保存の取り組みが進められています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

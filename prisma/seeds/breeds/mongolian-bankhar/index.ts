@@ -7,7 +7,7 @@ export default {
   maxHeight: 75,
   minWeight: 50,
   maxWeight: 60,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "モンゴリアン・バンカルは、モンゴルのステップ地帯に古くから暮らす家畜守護犬のランドレースです。遊牧民の家畜を狼や雪豹などの捕食者から守る役割を果たしてきました。大型で頑強な体躯を持ち、厚い二重被毛が厳しい寒冷気候に適応しています。20世紀の社会主義時代に個体数が激減しましたが、現在は保護プロジェクトにより復活の兆しを見せています。独立心が強く、忠実で勇敢な性質が特徴。モンゴル文化では人間と同じ霊を持つ特別な存在として尊ばれています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "black", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 23,
   minWeight: 7,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ダックスフントは胴長短足の独特な体型が特徴的なドイツ原産の小型猟犬です。アナグマや小型動物を狩るために作出され、現在は忠実で活発な性格が家庭犬として人気を集めています。スムース、ワイヤー、ロングヘアの3種類の被毛があり、標準とミニチュアのサイズ区分も存在します。勇敢で独立心が強く、大きな声で吠える一面も。毎日の運動と根気強いしつけが健康的な生活の鍵となります。",
   descriptionEn:
@@ -81,7 +81,7 @@ export default {
     "otitis-externa",
   ],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "red",

@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 41,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "スウィンフォード・バンドッグは、アメリカで獣医師ジョン・スウィンフォード博士が開発した希少な保護犬です。イングリッシュ・マスティフとアメリカン・ピット・ブル・テリアなどの交配により、中世の守護犬を現代的に再現。家族を守る強靭で安定した気質が特徴です。大柄で筋肉質、運動神経に優れ、忠実な番犬として活躍します。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle"],

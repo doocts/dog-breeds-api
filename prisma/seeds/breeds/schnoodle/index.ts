@@ -40,7 +40,7 @@ export default {
 
   diseaseSlugs: ["patellar-luxation"],
 
-  sizeSlug: "small",
+  sizeSlug: "medium",
   roleSlug: "other",
   coatSlug: "curly",
   bodySlug: "other",
@@ -68,5 +68,5 @@ export default {
   japanKennelClubSlug: null,
 
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
 };

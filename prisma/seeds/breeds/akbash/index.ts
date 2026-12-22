@@ -7,7 +7,7 @@ export default {
   maxHeight: 86,
   minWeight: 40,
   maxWeight: 64,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "トルコ原産のアクバシュは、家畜の番犬や家庭でのペットとして使われる大型の白い犬種です。しっかりとしたトレーニングが必要で、遺伝的な健康問題を抱えることがあります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 25,
   maxWeight: 28,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ポルスレーヌはフランス原産のセントハウンドで、優れた嗅覚と美しい白い被毛が特徴です。狩猟犬として小型獣を追うのに適し、家族の伴侶としても穏やかで愛情深い性格が魅力。活動的な日常を好み、十分な運動で健康を保てます。短い毛並みのお手入れは簡単ですが、持久力の高さから長時間の散歩が欠かせません。珍しい犬種ゆえに、飼い主は専門知識を深めると良いでしょう。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "fawn", "orange", "lemon"],
   eyeSlugs: ["black", "brown"],
   patternSlugs: ["solid", "spot", "ticked"],

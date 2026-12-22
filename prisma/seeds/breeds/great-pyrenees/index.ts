@@ -7,7 +7,7 @@ export default {
   maxHeight: 80,
   minWeight: 55,
   maxWeight: 75,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "グレート・ピレニーズは、フランスのピレネー山脈原産の大型犬種です。厚い白い二重被毛に覆われ、荘厳で優雅な姿が特徴。家畜を守る護衛犬として長い歴史を持ち、穏やかで忠実な性格が家族を優しく見守ります。独立心が強く、しっかりとしたしつけが大切です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "badger", "silver", "tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["other", "piebald"],

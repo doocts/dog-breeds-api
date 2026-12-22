@@ -7,7 +7,7 @@ export default {
   maxHeight: 65,
   minWeight: 26,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ウォーラーはドイツのヴェスターヴァルト地方原産の若い牧羊犬です。活発で知的な性格が魅力で、家族との絆を深く築きながら強い仕事意欲を示します。健康と性格を重視した独自の育種プログラムにより、多様な外見を持ちつつ頑健な体質を保っています。初心者にも適したコントロールしやすく、喜びに満ちたパートナーとして活躍します。屋外活動を好み、知的な遊びにも熱心に応じます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["cream", "fawn", "silver", "red", "tan", "white", "yellow"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

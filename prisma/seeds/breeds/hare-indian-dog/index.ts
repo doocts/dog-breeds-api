@@ -7,7 +7,7 @@ export default {
   maxHeight: 48,
   minWeight: 7,
   maxWeight: 9,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "ヘア・インディアン・ドッグは、カナダ北部原産の絶滅した犬種です。ヘア・インディアン族が狩猟に用いた中型犬で、コヨーテの速さと犬の従順さを併せ持っていました。細長い吻と立ち耳、ブッシュテールが特徴。19世紀に伝統狩猟の衰退と他犬種との交雑により姿を消しました。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "silver", "tan", "white"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid", "tan", "parti"],

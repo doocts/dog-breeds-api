@@ -91,7 +91,7 @@ export default {
     "cataracts",
     "allergies",
   ],
-  sizeSlug: "large",
+  sizeSlug: "medium",
   roleSlug: "sight",
   coatSlug: "silky",
   earSlugs: ["drop"],
@@ -116,5 +116,5 @@ export default {
   unitedKennelClubSlug: "sighthound-and-pariah",
   japanKennelClubSlug: "group-10-sighthounds",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

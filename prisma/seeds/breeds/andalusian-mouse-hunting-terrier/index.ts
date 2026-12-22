@@ -7,7 +7,7 @@ export default {
   maxHeight: 43,
   minWeight: 6,
   maxWeight: 13,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "アンダルシアン・マウス・ハンティング・テリアは、スペインのアンダルシア地方で生まれたテリア系の犬種です。ワイナリーの樽の間でネズミを狩る仕事に特化し、敏捷で活発な体質が魅力。ジャックラッセル・テリアに似た外見を持ちながら、より細身で長い脚が特徴です。家庭でも明るく社交的な性格で、子供たちとも上手に遊べます。狩猟本能が強いため、十分な運動が必要です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 35,
   minWeight: 9,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ハワイアン・ポイ・ドッグは、ハワイ先住民が大切に飼育した絶滅犬種です。子供たちの霊的守護者として、また食料源として重宝されました。ポリネシア起源のパライア犬で、独特の体型と穏やかな気質が特徴。タロイモのポイを主食とし、肥満しやすい体質でした。ヨーロッパ人入植後の交配と文化変容により、20世紀初頭に純血種は姿を消しました。この犬はハワイの伝統文化を象徴する存在として記憶されています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

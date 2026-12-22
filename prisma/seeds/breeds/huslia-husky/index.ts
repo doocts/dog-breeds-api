@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 20,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アラスカ州ハスリア村で育まれたハスリア・ハスキーは、犬ぞりの世界で輝く存在です。過酷な冬の長距離レースに挑む持久力と速さが特徴。村人たちの誇りであり、Iditarodレースのチェックポイントとしても知られるハスリアの伝統を体現しています。筋肉質の体躯と厚い被毛が極寒の環境に適応。家族的な温かさと働き者らしい忠誠心を併せ持ちます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver", "other"],
   eyeSlugs: ["blue", "brown", "other"],
   patternSlugs: ["other"],

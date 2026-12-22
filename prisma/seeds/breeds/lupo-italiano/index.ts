@@ -7,7 +7,7 @@ export default {
   maxHeight: 68,
   minWeight: 40,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ルーポ・イタリアーノはイタリア原産の犬で、野生の狼とジャーマン・シェパードの交配を起源とする大型犬です。狼のような外見を持ちながら、知能の高さと忠誠心が特徴。見知らぬ人には警戒心を示しますが、家族には深い愛情を注ぎます。山岳救助や捜索活動に優れ、スタミナと鋭い感覚を備えています。独立心が強く、しっかりとした指導が必要です。厚い被毛は灰色基調で、過酷な環境にも耐えます。この犬は一般販売されず、訓練された飼育者のみに貸与される希少な存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["silver", "fawn", "cream", "black"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

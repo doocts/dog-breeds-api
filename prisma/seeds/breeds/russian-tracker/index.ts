@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 45,
   maxWeight: 68,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ロシアン・トラッカーは絶滅した大型犬種で、ロシアン・レトリーバーとも呼ばれます。シベリアやコーカサス山脈の厳しい環境で何百年も羊の群れを守り、牧畜に活躍しました。厚い黄金色のダブルコートが寒さや野生動物から身を守ります。肩高76cm、体重68kgを超える堂々とした体躯ながら、素早く機敏。狼などの捕食者を追い払う勇敢さを持ち、知能も高く自立心が強い性格でした。ゴールデン・レトリーバーの祖先の一つとされ、伝説的な忠実さと耐久力で語り継がれています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "yellow"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid"],

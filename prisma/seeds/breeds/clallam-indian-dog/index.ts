@@ -50,7 +50,7 @@ export default {
   originEn:
     "Pacific Northwest North America (Coast Salish territory, Washington State and British Columbia)",
   diseaseSlugs: [],
-  sizeSlug: "small",
+  sizeSlug: "medium",
   roleSlug: "other",
   coatSlug: "double",
   earSlugs: ["prick"],
@@ -75,5 +75,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
 };

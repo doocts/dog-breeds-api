@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 23,
   maxWeight: 57,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ヴァレー・ブルドッグはカナダのノバスコシア州アナポリス・バレーで生まれたハイブリッド犬種です。イングリッシュ・ブルドッグとボクサーの交配により、筋肉質で頑丈な体格と優れた気質を備えています。コンパクトな体躯ながら運動能力が高く、家族に寄り添う愛情深い性格が魅力。穏やかで遊び心があり、子どもや他の犬とも良好な関係を築きやすいです。日常的な運動と適度なケアで健康を維持できます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "red", "white", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "tan"],

@@ -40,7 +40,7 @@ export default {
 
   diseaseSlugs: ["hip-dysplasia", "patent-ductus-arteriosus"],
 
-  sizeSlug: "small",
+  sizeSlug: "medium",
   roleSlug: "companion",
   coatSlug: "medium",
   bodySlug: null,
@@ -68,5 +68,5 @@ export default {
   japanKennelClubSlug: null,
 
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
 };

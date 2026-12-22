@@ -7,7 +7,7 @@ export default {
   maxHeight: 74,
   minWeight: 35,
   maxWeight: 60,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ポルトガル原産のラフェイロ・ド・アレンティジョは、家畜や農場を守る大型の護衛犬です。落ち着いた表情と強い警戒心を持ち、夜間に特に活発に領地を監視します。忠実で自信に満ちた性格が特徴で、適切な社会化と訓練により家族の一員としても適応します。広いスペースを必要とし、初心者には取り扱いが難しい犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "yellow", "black", "wolf-grey"],
   eyeSlugs: ["other", "brown"],
   patternSlugs: ["other", "brindle", "bicolor"],

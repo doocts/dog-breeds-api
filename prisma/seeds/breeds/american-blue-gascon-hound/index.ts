@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 22,
   maxWeight: 41,
-  sizeSlug: "giant",
+  sizeSlug: "large",
   descriptionJa:
     "アメリカン・ブルー・ガスコン・ハウンドは、優れた嗅覚と持久力を持つ大型のセントハウンドです。家族に献身的で、狩猟犬としての能力と家庭犬としての適性を兼ね備えています。特徴的な長いベイ音が魅力の一つ。活発で広い空間を必要とする犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "roan"],

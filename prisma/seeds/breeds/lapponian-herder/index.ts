@@ -7,7 +7,7 @@ export default {
   maxHeight: 51,
   minWeight: 25,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ラポニアン・ハーダーはフィンランド原産のスピッツタイプの牧畜犬です。トナカイの群れを管理するためにサーミ人によって開発され、寒冷な北極圏の環境に適応した頑健な体格が特徴。立ち耳と厚い二重被毛を持ち、黒や茶色を基調とした美しい毛色が魅力です。穏やかで忠実な性格が家族にも適しており、作業意欲の高さと知能の良さで多様な役割を果たします。持久力と敏捷性を兼ね備え、現代でも優れた労働犬として評価されています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "silver", "dark-grey", "reddish-brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["bicolor", "tan"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 71,
   minWeight: 38,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "アメリカン・アキタは、重厚で筋肉質な体格を持つ大型犬です。厚い二重被毛が特徴で、力強い存在感を放ちます。家族への深い忠誠心と保護本能が強く、勇気ある守護者として知られています。定期的な運動とグルーミング、社会化訓練が欠かせません。知能が高く訓練に応じますが、独立心の強さから一貫したリーダーシップが必要です。遺伝性疾患への注意も重要です。静かな威厳を保ちつつ、家族に寄り添う優しい一面も持ち合わせています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "red", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["brindle", "other", "mask"],

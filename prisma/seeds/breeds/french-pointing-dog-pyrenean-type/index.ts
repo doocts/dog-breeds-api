@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 17,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "フレンチ・ピレニアン・ポインターは、フランス原産の優れた狩猟犬です。細身で敏捷な体躯を持ち、美しい斑点模様の被毛が特徴。穏やかで愛情深い性格から、家族の良き伴侶としても人気があります。高い運動欲求を満たすことが大切です。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 14,
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["roan", "parti", "tan"],

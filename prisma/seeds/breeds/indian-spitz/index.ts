@@ -7,7 +7,7 @@ export default {
   maxHeight: 45,
   minWeight: 5,
   maxWeight: 20,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "インディアン・スピッツはインドで人気のコンパニオンドッグです。ふわふわの白い二重被毛とキツネのような鋭い表情が魅力。英国植民地時代にドイツ・スピッツから派生し、インドの暑い気候に適応しました。警戒心が強く家族を守る優れた番犬としても知られます。穏やかで適応力が高く、小さなアパートから広い家まで幅広い環境に適合します。毎日の適度な運動と遊びで活発さを発揮し、家族の一員として深い絆を築きます。訓練しやすくトイレも覚えやすい性格です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "black", "cream"],
   eyeSlugs: ["brown", "blue", "green"],
   patternSlugs: ["solid"],

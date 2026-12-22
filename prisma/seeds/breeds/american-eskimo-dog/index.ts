@@ -7,7 +7,7 @@ export default {
   maxHeight: 48,
   minWeight: 3,
   maxWeight: 16,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "アメリカン・エスキモー・ドッグは、美しい白い厚手の二重被毛を持つ中型犬種です。知能が高く、警戒心が強く、家族に忠実な性格が魅力。活発で遊び好きですが、しつけ次第で優れたコンパニオンとなります。トイ、ミニチュア、スタンダードの3サイズがあり、どれも白い毛色が特徴です。定期的なブラッシングで美しい毛並みを保てます。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "white-and-biscuit"],
   eyeSlugs: ["black", "brown"],
   patternSlugs: ["solid", "bicolor"],

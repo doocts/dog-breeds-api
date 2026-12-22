@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 30,
   maxWeight: 38,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "スペイン・マヨルカ島原産のカ・デ・ブーは、力強く筋肉質な体躯を持つ大型犬種です。古くから闘犬や牛追い、番犬として活躍してきました。短い被毛と頑丈な骨格が特徴で、勇敢さと忠実心を併せ持ちます。家族に対しては穏やかで愛情深い一方、見知らぬ人には警戒心を示します。適切な社会化と堅実なしつけが成功の鍵。経験豊富な飼い主に適した、信頼できる守護者です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "tan"],

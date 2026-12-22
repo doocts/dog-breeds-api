@@ -7,7 +7,7 @@ export default {
   maxHeight: 62,
   minWeight: 26,
   maxWeight: 38,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ベルガマスコ・シェパード・ドッグは、イタリアのアルプス原産の牧羊犬です。特徴的なフェルト状の被毛が全身を覆い、厳しい山岳環境から身を守ります。中型で頑丈な体格を持ち、独立心が強く忠実な性格が魅力。家族や家畜を守る本能が強く、穏やかで忍耐強いパートナーとして知られています。定期的な被毛の手入れが必要ですが、低脱毛で手間が少ない点も人気です。知能が高く、訓練次第で優れたコンパニオン犬になります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["silver", "black", "brown", "fawn"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],

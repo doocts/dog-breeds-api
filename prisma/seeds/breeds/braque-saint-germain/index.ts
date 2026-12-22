@@ -7,7 +7,7 @@ export default {
   maxHeight: 62,
   minWeight: 18,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "サン・ジェルマン・ポインターはフランス原産の優れた狩猟犬です。ポインターとしての本能を備え、鳥猟や小型獣の追跡に優れています。筋肉質で洗練された体躯を持ち、短く密集した白地にオレンジの斑模様の被毛が特徴。穏やかで社交的な性格のため、家族犬としても適しています。活発な運動を好み、広いスペースを必要としますが、訓練性が高く従順です。優れた嗅覚と広い行動範囲を活かしたフィールドワークで知られています。健康管理に留意すれば、長く良好なコンディションを保てます。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 13,
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "fawn", "lemon"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan", "spot"],

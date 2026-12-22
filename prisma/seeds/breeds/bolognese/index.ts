@@ -7,7 +7,7 @@ export default {
   maxHeight: 30,
   minWeight: 2.5,
   maxWeight: 4,
-  sizeSlug: "small",
+  sizeSlug: "toy",
   descriptionJa:
     "イタリアのボローニャ原産の小型犬種、ボロニーズは純白の長くふわふわした被毛が特徴です。穏やかで忠実な性格を持ち、家族の一員として常に寄り添います。遊び好きで人懐っこく、コンパニオンドッグとして理想的。適度な運動と毎日のブラッシングで健康を保てます。アパート暮らしにも適応し、低い運動量で済む点も魅力です。知能が高く訓練しやすいため、初心者にもおすすめの犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 40,
   minWeight: 8,
   maxWeight: 12,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "レッド・デコイ・ドッグは、かつてイギリスの湿地帯で鴨猟に欠かせないデコイ犬として活躍した小型の猟犬です。現在は絶滅していますが、その赤い毛色と遊び心あふれる動作で水鳥をおびき寄せ、ノヴァ・スコシア・ダック・トーリング・レトリーバーの祖先と考えられています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

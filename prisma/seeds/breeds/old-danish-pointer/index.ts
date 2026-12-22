@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 26,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "オールド・デーニッシュ・ポインターはデンマーク原産のポインティングドッグです。白地にブラウンのマークが入った中型犬で、勇敢で多才な猟犬として知られています。狩猟時にはハンターと連絡を保ちながらゆっくりと進み、地を荒らさず獲物を指し示します。家庭では忠実で落ち着いたコンパニオンとなり、十分な運動を与えれば穏やかに過ごせます。室内では静かで活動的な一面を外で発揮する、バランスの取れた性格が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["bicolor", "parti"],

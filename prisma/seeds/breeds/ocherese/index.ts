@@ -7,7 +7,7 @@ export default {
   maxHeight: 30,
   minWeight: 2,
   maxWeight: 5,
-  sizeSlug: "small",
+  sizeSlug: "toy",
   descriptionJa:
     "オシュリーズはアメリカで開発された小型の愛玩犬です。抜け毛が少なく低アレルギー性で、穏やかで愛情深い性格が魅力。Janet Dilger氏が1970年代に作出を始め、家族の優しいコンパニオンとして人気を集めています。遊び好きながらも落ち着きがあり、室内飼いに適したサイズ感が特徴です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "white", "cream", "brown", "black"],
   eyeSlugs: ["black", "brown"],
   patternSlugs: ["solid", "parti"],

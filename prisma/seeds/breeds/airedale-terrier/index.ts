@@ -47,7 +47,7 @@ export default {
   originJa: "イギリス・ヨークシャー州エア渓谷",
   originEn: "England, Aire Valley, Yorkshire",
   diseaseSlugs: ["hip-dysplasia", "elbow-dysplasia", "atopic-dermatitis", "hypothyroidism"],
-  sizeSlug: "large",
+  sizeSlug: "medium",
   roleSlug: "terrier",
   coatSlug: "wire",
   earSlugs: ["button"],
@@ -72,5 +72,5 @@ export default {
   unitedKennelClubSlug: "terrier",
   japanKennelClubSlug: "group-3-terriers",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
 };

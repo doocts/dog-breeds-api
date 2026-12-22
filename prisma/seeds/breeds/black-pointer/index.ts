@@ -7,7 +7,7 @@ export default {
   maxHeight: 69,
   minWeight: 20,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ブラック・ポインターはイギリス原産のポインター犬種の一つです。イングリッシュ・ポインターの実猟用変種として知られ、黒い被毛が特徴的。獲物を嗅ぎ当てポインティングで位置を示す優れた猟犬です。短い光沢のある被毛を持ち、低メンテナンス。活発でスタミナ豊かな性格が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

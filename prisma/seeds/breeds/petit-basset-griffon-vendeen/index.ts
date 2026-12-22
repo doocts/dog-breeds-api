@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 11,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "プチ・バセット・グリフォン・バンデーンは、フランス原産の小型セントハウンドです。活発で陽気な性格が魅力で、家族や他の犬と楽しく過ごせます。粗くワイヤー状の被毛を持ち、低く頑丈な体躯で棘の生えた藪の中を駆け抜けるのに適しています。狩猟本能が強く、定期的な運動が欠かせません。友好的で社交的な一面もあり、子供たちとも良好な関係を築けます。しつけには根気が必要ですが、愛情深いコンパニオンとして最適です。",
   descriptionEn:
@@ -74,7 +74,7 @@ export default {
     "dermatitis",
   ],
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "cream", "fawn", "gold", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor", "bicolor"],

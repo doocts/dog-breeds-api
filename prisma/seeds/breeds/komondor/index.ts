@@ -7,7 +7,7 @@ export default {
   maxHeight: 80,
   minWeight: 36,
   maxWeight: 60,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "コモンドールはハンガリー原産の大型牧畜警備犬です。特徴的な白いコード状の被毛が全身を覆い、羊の群れに溶け込みながら捕食者から家畜を守る役割を果たしてきました。独立心が強く保護本能に優れ、家族に対しては忠実で穏やかな性格です。ただし見知らぬ人には警戒心を示します。筋肉質で運動神経に富み、被毛の発達には2〜3年かかります。ハンガリーの国宝の一つとして保護・保存される犬種です。定期的なメンテナンスと早期の社会化訓練が欠かせず、広いスペースと経験ある飼い主が適しています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "ivory"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

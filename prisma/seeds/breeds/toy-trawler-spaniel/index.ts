@@ -7,7 +7,7 @@ export default {
   maxHeight: 33,
   minWeight: 4.5,
   maxWeight: 6.8,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "トイ・トローラー・スパニエルは、イギリス原産の絶滅したスパニエル系トイ犬です。16世紀のキング・チャールズ・スパニエルに似た外見を持ち、体高23〜33cm、体重4.5〜6.8kgの小型犬。元々はスポーツドッグとして用いられ、その後トイ犬・ショードッグとして人気を博しました。1920年頃に絶滅危惧状態となり、現在は標本のみが残っています。チャーミングな表情とバランスの取れた体型が特徴です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["brown", "white", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

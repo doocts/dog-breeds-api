@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 22,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "スコッチ・コリーは、スコットランド原産の牧羊犬で、長く美しい被毛と優れた知能が特徴です。家族に忠実で穏やかな性格を持ち、牧羊作業から家庭犬まで幅広く活躍してきました。定期的なブラッシングが必要で、運動量も豊富に与えましょう。遺伝性疾患に注意し、健康管理を徹底することが大切です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["blue", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["sable", "tricolor", "merle"],

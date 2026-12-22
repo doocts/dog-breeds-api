@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 5,
   maxWeight: 23,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ショロイツクインツレはメキシコ原産の古代犬種です。3000年以上前に遡る歴史を持ち、アステカ時代から神聖視されてきました。無毛種と被毛種の2つのタイプがあり、トイ、ミニチュア、スタンダードの3サイズに分かれます。忠実で警戒心が強く、優れた番犬として知られています。体温が高いため癒し効果があると信じられ、静かで清潔好きな性格です。家族に献身的ですが、見知らぬ人には慎重です。メキシコの国犬として位置づけられています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "non-sporting",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue", "other", "brown", "silver"],
   eyeSlugs: ["brown", "black"],
   patternSlugs: ["solid"],

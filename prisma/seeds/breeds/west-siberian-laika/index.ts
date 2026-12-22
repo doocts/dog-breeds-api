@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ウエスト・シベリアン・ライカはロシアの西シベリア原産のスパイツ系狩猟犬です。厚い二重被毛が特徴で、厳しい寒冷地での狩猟に適しています。ヘラジカやクマなどの大型獣から小動物まで幅広く追跡・樹上させる能力を持ちます。勇敢で忠実な性格ながら、見知らぬ人には警戒心が強いです。高い知能と運動量を必要とするため、経験ある飼い主向き。適切な訓練で優れた家族犬にもなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "silver", "red", "black", "fawn", "wolf-grey"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["solid", "tan", "piebald", "sable"],

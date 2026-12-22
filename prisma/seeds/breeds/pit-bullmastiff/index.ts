@@ -7,7 +7,7 @@ export default {
   maxHeight: 74,
   minWeight: 45,
   maxWeight: 68,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ピット・ブルマスティフは、アメリカンピットブルテリアとブルマスティフのミックス犬です。大型で筋肉質な体躯を持ち、穏やかな巨人として知られます。忠実で愛情深く、家族を守る本能が強い一方、遊び心も豊かです。体高64〜74cm、体重45〜68kg程度の堂々とした風貌が特徴。短い毛並みで手入れが容易ですが、運動量が多く、毎日しっかりとした散歩が必要です。早期の社会化と一貫したトレーニングで、優れた家庭犬となります。子供好きで保護本能が強いため、活発な家族に適しますが、他のペットとの相性には注意を。大型犬らしい力強さを活かし、警護役としても活躍します。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "red", "black", "cream", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

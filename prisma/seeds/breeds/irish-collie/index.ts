@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 20,
   maxWeight: 40,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アイリッシュ・コリーはアイルランド原産の古い牧羊犬です。ケルト人の移住とともにブリテン諸島に伝わり、牛や羊の牧畜に欠かせない働き手でした。言葉の由来はゲール語の「有用な」という意味を持つcollie。現代では純粋種が少なくなり、ボーダー・コリーに似た作業犬として地域に残っています。知能の高さと耐久力が魅力。希少性が高く、保存の試みが進められています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid"],

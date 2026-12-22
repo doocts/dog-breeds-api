@@ -7,7 +7,7 @@ export default {
   maxHeight: 30,
   minWeight: 2.7,
   maxWeight: 5.4,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "トイ・マンチェスター・テリアは、北米でマンチェスター・テリアを小型化したテリア犬種です。黒とタンの滑らかな短毛に覆われ、体重12ポンド（約5.4kg）以下で自然に立つ耳が特徴。活発で明るく、敏捷性に富んだ運動家です。コンパクトな体躯ながら、ネズミ捕り本能と優雅なシルエットを持ち合わせ、都市部から田舎まで幅広い環境に適応します。知能が高く訓練しやすく、家族に忠実な優れたコンパニオン。定期的な運動と精神的な刺激を与えれば、穏やかで愛らしいパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "terrier",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "black-and-mahogany"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan", "bicolor"],

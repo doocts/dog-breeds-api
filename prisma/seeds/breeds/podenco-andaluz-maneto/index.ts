@@ -7,7 +7,7 @@ export default {
   maxHeight: 35,
   minWeight: 8.5,
   maxWeight: 11.5,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "スペイン南部のアンダルシア地方原産の小型猟犬、ポデンコ・アンダルース・マネート。短い脚と大きな立ち耳が特徴的なダックスフントのようなポデンコです。忠実で人懐っこい性格を持ち、2004年にスペインで固有犬種として認められました。ウサギ狩猟に優れ、活発で愛らしいコンパニオンとしても人気です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],

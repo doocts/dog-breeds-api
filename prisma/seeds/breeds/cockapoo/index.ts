@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 9.1,
   maxWeight: 10.9,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "コッカープーはコッカースパニエルとプードルを交配した人気のハイブリッド犬です。愛情深く明るい性格と、低アレルゲンで抜け毛の少ない美しいコートが魅力。家族の一員として穏やかに寄り添い、活発に遊ぶ姿が愛されています。小型から中型サイズで、室内飼いに適したコンパニオン犬として多くの家庭で迎え入れられています。知能の高さと人懐っこさが、初心者にも扱いやすい理由です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "brown", "gold", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

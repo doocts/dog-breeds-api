@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 25,
   maxWeight: 27,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アリエージョワはフランスのアリエージュ地方原産のセントハウンドです。優れた嗅覚と持久力を備え、野ウサギ狩りに特化したパックハンターですが、シカやイノシシの狩猟にも用いられます。穏やかで友好的な性格が魅力で、家族の一員としても愛されていますが、都会での生活にはあまり適していません。短い被毛と細身の体躯が特徴的。狩猟の伝統を保ちつつ、現代では広大な環境での屋外活動を好む活発なコンパニオンとして注目されています。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 12,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan", "tricolor", "other", "ticked"],

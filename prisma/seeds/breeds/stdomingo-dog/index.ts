@@ -7,7 +7,7 @@ export default {
   maxHeight: 52,
   minWeight: 16,
   maxWeight: 22,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "セント・ドミンゴ・ドッグは、ハイチ及びドミニカ共和国原産の野生化した絶滅犬種です。16世紀にスペイン人が持ち込んだスパニッシュ・グレイハウンドが基盤となり、地元の犬と交雑して森林地帯に適応しました。家の番犬や畑の守護犬として利用され、美しい姿で海外輸出もされましたが、森林破壊により家畜を襲うようになり、毒殺などで絶滅したとされています。野犬らしい強靭さと優美さを併せ持つ希少種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

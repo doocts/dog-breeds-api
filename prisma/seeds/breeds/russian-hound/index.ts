@@ -7,7 +7,7 @@ export default {
   maxHeight: 69,
   minWeight: 27,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ロシアン・ハウンドはロシア原産の狩猟犬種です。優れた嗅覚と持久力を備え、野ウサギやキツネ、オオカミなどの追跡に長けています。気性がよく元気で、家族に愛情深い性格が魅力。家庭ではおとなしく心地よい声でコミュニケーションを取ります。適度な運動と社会化で、信頼できるコンパニオンとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "white", "other"],
   eyeSlugs: ["black"],
   patternSlugs: ["other"],

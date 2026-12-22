@@ -7,7 +7,7 @@ export default {
   maxHeight: 56,
   minWeight: 20,
   maxWeight: 39,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ジョアンギはインド南東部原産の希少な犬種です。主にアーンドラ・プラデーシュ州やカルナータカ州、タミル・ナードゥ州などで見られ、漁師やアヒル飼育者によって狩猟、牧畜、番犬として育てられてきました。短く密な被毛を持ち、敏捷性と持久力に優れています。家族や一人の主人に忠実で、静かな性格が特徴です。吠えずに体言語で意思疎通を図る「沈黙の狩人」とも呼ばれます。適切な社会化と訓練で優れた家庭犬となります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "silver", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle"],

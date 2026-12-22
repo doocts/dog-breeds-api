@@ -7,7 +7,7 @@ export default {
   maxHeight: 29,
   minWeight: 3.6,
   maxWeight: 6.4,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "キング・チャールズ・スパニエルは、シルキーな長いコートが特徴の小型犬種です。穏やかで愛情深い性格を持ち、家族の一員として優れたコンパニオンとなります。平らな顔立ちに大きな丸い目、長い垂れ耳が愛らしい印象を与えます。主に4つの毛色があり、静かな環境での生活に適しています。ただし健康管理に注意が必要です。飼い主との強い絆を築き、常にそばにいたいと思う犬種です。初心者にも扱いやすい一面があります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "brown",

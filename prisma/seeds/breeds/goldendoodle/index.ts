@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 6.8,
   maxWeight: 36.3,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ゴールデン・ドゥードルはゴールデン・レトリーバーとプードルを交配したデザイナードッグです。友好的で知的な性格、低アレルギー性の被毛が特徴。家族ペットとして人気を集めています。小型から大型までサイズが多様で、活発な運動を好みます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["cream", "red", "black", "gold", "brown", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

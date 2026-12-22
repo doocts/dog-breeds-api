@@ -7,7 +7,7 @@ export default {
   maxHeight: 72,
   minWeight: 45,
   maxWeight: 60,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "エストレラ・マウンテン・ドッグはポルトガルのセラ・ダ・エストレラ山脈原産の大型護衛犬です。力強く筋肉質な体躯と厚い被毛を持ち、家畜や家族を守る本能が強い犬種。忠実で穏やかな性格ながら、見知らぬ人には警戒心を示します。長毛と短毛の2種類があり、過酷な山岳環境に適応した耐久力と独立心が特徴です。現代でも、保護動物であるイベリアオオカミから家畜の群れを守るという重要な役割を担っています。適切な社会化と一貫したトレーニングにより、優れた家庭犬としても活躍します。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "yellow", "silver", "wolf-grey"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "mask"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 70,
   minWeight: 40,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "イタリア原産の**カーネ・ディ・マチェライオ**は、力強く筋肉質な大型犬です。カーネ・コルソの祖先にあたる犬とされ、護衛や番犬としての本能が強い犬種。忠実で家族を守る姿勢が特徴で、歴史的に屠畜業者や農家で重宝されてきました。優れた運動能力と警戒心を持ち、適切なしつけで信頼できるパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "fawn", "silver"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle"],

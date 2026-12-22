@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 37,
   maxWeight: 62,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "クーバースはハンガリー原産の護畜犬です。純白の厚い被毛に覆われた堂々とした大型犬で、家畜を守る勇敢さと家族への深い忠誠心が特徴。知性が高く独立心も強い一方、適切な訓練で優れた家族犬となります。定期的な運動と社交化が欠かせません。耐寒性に優れ、広大な土地で活躍する姿が本来の姿です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "ivory-white", "cream"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

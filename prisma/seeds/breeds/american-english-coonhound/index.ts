@@ -7,7 +7,7 @@ export default {
   maxHeight: 69,
   minWeight: 20,
   maxWeight: 29,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "アメリカン・イングリッシュ・クーンハウンドは、南部アメリカ原産のセントハウンドです。優れた嗅覚と持久力でアライグマ狩りに特化し、夜通し追跡します。筋肉質で優雅な体躯を持ち、短い被毛は耐久性に優れています。友好的で社交的な性格が魅力で、家族の一員としても適しています。十分な運動を必要とし、活発な生活環境が理想です。忠実で穏やかな一面もあり、適切なしつけで信頼できるパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "blue",

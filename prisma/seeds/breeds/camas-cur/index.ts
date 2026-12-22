@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 16,
   maxWeight: 45,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "カミュ・カーはアメリカ南部原産の希少なカー系犬種です。狩猟や牧畜に特化した多目的ワーキングドッグとして知られ、筋肉質で活発な体格が特徴。短い被毛を持ち、忠実で勇敢な性格が飼い主に愛されています。ツリーイング能力に優れ、クマやイノシシなどの大型獲物を追うのに適しています。家族には愛情深く、アクティブな生活を共にするのにぴったりのパートナーです。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["yellow", "fawn", "brown", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle"],

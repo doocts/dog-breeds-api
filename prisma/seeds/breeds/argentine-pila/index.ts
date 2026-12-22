@@ -7,7 +7,7 @@ export default {
   maxHeight: 45,
   minWeight: 5,
   maxWeight: 15,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "アルゼンティニアン・ヘアレス・ドッグは、アルゼンチン原産の希少な無毛犬種です。小型から中型サイズで、滑らかな肌を持ち、頭部や尾にわずかな毛が生えることがあります。愛玩犬として作出され、遊び好きで愛情深い性格が魅力。皮膚の手入れが重要で、寒さや日光に敏感です。絶滅危惧種として知られ、保護活動が進められています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "spot"],

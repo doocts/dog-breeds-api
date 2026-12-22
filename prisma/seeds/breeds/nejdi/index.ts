@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 16,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ネイディはサウジアラビアのネジド地方に由来するスムースコートのサイトハウンドです。優雅な体躯と優れた視力を活かし、砂漠での狩猟に適した犬種。独立心が強く、家族には深い忠誠を示しますが、見知らぬ人には警戒します。豊富な運動と精神的な刺激が欠かせず、経験ある飼い主に適しています。砂漠の厳しい環境で鍛えられた耐久力を持ち、俊敏な動きが魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "cream", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

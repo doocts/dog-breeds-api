@@ -80,7 +80,7 @@ export default {
   originJa: "南部アフリカ",
   originEn: "Southern Africa",
   diseaseSlugs: [],
-  sizeSlug: "medium",
+  sizeSlug: "large",
   roleSlug: "work",
   coatSlug: "short",
   earSlugs: ["prick"],
@@ -105,5 +105,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

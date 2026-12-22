@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 25,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アクアリウスは、かつて水鳥狩りに活躍した希少な犬種です。残念ながら絶滅してしまいましたが、水かきのある足と防水性のカールした被毛が特徴で、水辺での優れた能力が知られています。イングリッシュ・ウォーター・スパニエルとも呼ばれるこの犬は、スペイン系スパニエルを基に改良された歴史を持ちます。中型犬らしい頑丈な体躯と活発な性格が魅力でした。現在は現代のレトリーバーなどにその血が受け継がれています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid"],

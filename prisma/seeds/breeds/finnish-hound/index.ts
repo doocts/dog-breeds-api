@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 20,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "フィニッシュ・ハウンドはフィンランド原産の狩猟犬種です。トライカラーの美しい被毛を持ち、穏やかで友好的な性格が魅力。キツネや野ウサギを追う優れた嗅覚と持久力で知られています。家族ペットとしても適しており、子どもや他の犬とも良好な関係を築きます。活発な運動を好むため、広いスペースでの散歩が欠かせません。狩猟本能が強い一方で、落ち着いた日常を送れる多才な犬種です。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 12,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "saddle"],

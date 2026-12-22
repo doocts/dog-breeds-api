@@ -7,7 +7,7 @@ export default {
   maxHeight: 60,
   minWeight: 23,
   maxWeight: 29,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "エジプシャン・シープドッグは、エジプト原産の牧畜犬種です。アルマントとも呼ばれ、羊の放牧や家畜の守護に優れた能力を発揮します。勇敢で忠実な性格が特徴で、家族や群れを守るために果敢に立ち向かいます。長い毛並みの粗い被毛を持ち、黒や三毛などの多彩な色合いが魅力。エジプト国内では今も活躍していますが、国外では珍しい犬種です。知能が高く訓練しやすいため、しっかりとした指導のもとで良好なパートナーとなります。運動量が多く、毎日十分な活動が必要です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "silver", "yellow", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 25,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "シラー・シュトーヴァレはスウェーデン原産のセントハウンド犬種です。野ウサギやキツネの狩猟に優れ、活発で持久力のある体格が特徴。黒とタンの被毛を持ち、家族にも愛情深いコンパニオンとして人気があります。適度な運動と訓練で素晴らしいパートナーとなります。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 12,
   isHumanReviewed: true,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan", "saddle", "tricolor"],

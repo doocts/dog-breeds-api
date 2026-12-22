@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 21.8,
   maxWeight: 29.9,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ショートヘアード・ハンガリアン・ビズラはハンガリー原産の優雅な狩猟犬です。黄金がかった錆色の短毛に覆われ、筋肉質で引き締まった体躯を持ちます。忠実で愛情深く、家族の一員として寄り添う姿が魅力。高い運動能力と知性を備え、狩猟やスポーツに優れます。穏やかな性格ながらエネルギッシュで、毎日の長時間の運動が欠かせません。子どもや他のペットとも良好な関係を築きやすい社交性があります。短毛のためお手入れは簡単ですが、精神的安定のため常に一緒に過ごす環境が理想です。この犬種はハンガリーの9大犬種の一つとして国家的に認められています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "gundogs",
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "red", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

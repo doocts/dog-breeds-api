@@ -7,7 +7,7 @@ export default {
   maxHeight: 48,
   minWeight: 18,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アメリカン・スタッフォードシャー・テリアは、筋肉質でがっしりとした体躯を持つ中型犬です。広い頭部と強靭な顎が特徴的で、かつてブルドッグとテリアの交配により闘犬として作出されました。現代では忠実で愛情深い家庭犬として人気を集めています。賢く自信に満ち、家族に対しては穏やかで献身的。適切なしつけと早期の社会化により、優れたコンパニオンとなります。ただし、他の犬に対して警戒心を示す場合があるため、注意が必要です。活発な性格ゆえに毎日の運動が欠かせません。短い被毛は手入れが容易で、室内飼いに適しています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "terriers",
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "blue",

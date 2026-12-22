@@ -7,7 +7,7 @@ export default {
   maxHeight: 46,
   minWeight: 9,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "アメリカ南部原産の希少なツリーイング・ドッグ、オリジナル・ケージャン・スクウィレル・ドッグは、リス狩りに特化した小型犬です。視覚・嗅覚・聴覚を駆使して獲物を木に追い立てる能力に優れています。忠実で訓練しやすく、家族の良きコンパニオンとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["yellow", "red", "black", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor", "brindle"],

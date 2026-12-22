@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 40,
   maxWeight: 45,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "フィラ・ダ・テルセイラは、ポルトガルのアゾレス諸島テルセイラ島原産の絶滅した犬種です。家畜守護や農家の番犬として活躍した中型モロッサーで、特徴的なコルクねじ状の短い尾が有名でした。短く滑らかな被毛を持ち、頑丈な体格で厳しい環境に適応していました。見知らぬ人や他犬に警戒心が強く、経験豊富な飼い主に適した性格です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "yellow", "tan", "red", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "mask", "brindle"],

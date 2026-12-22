@@ -7,7 +7,7 @@ export default {
   maxHeight: 72,
   minWeight: 40,
   maxWeight: 54,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ブラッドハウンドは世界一の嗅覚を持つ大型のセントハウンドです。しわの多い顔と長く垂れた耳が特徴的で、追跡や捜索救助に優れています。穏やかで愛情深い性格のため、家族犬としても人気がありますが、強い追跡本能により散歩時は注意が必要です。短い毛並みのお手入れは簡単ですが、耳や皮膚のしわの清潔を保つことが大切です。大型犬特有の健康管理をしっかり行えば、長く寄り添える良きパートナーとなります。",
   descriptionEn:
@@ -75,5 +75,5 @@ export default {
   eyeSlugs: ["brown", "other", "hazel", "yellow"],
   patternSlugs: ["tan", "solid", "saddle", "bicolor"],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
 };

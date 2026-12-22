@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 7,
   maxWeight: 11,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "ジャーマン・ミッテル・スピッツは中型でコンパクトな体型のスピッツ犬種です。キツネのような魅力的な顔立ちとカールした尾が特徴的。豊かな長毛は首周りにフリル状の豪華な毛を形成し、顔の毛は短く滑らか。四肢は羽状の毛で覆われ、尾は長く広がる毛で覆われています。活発で警戒心が強く、家族に忠実。初心者でも扱いやすいですが、日々の毛の手入れが欠かせません。寿命は13〜15年と長く、穏やかな散歩を好みます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "non-sporting",
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "brown", "cream", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

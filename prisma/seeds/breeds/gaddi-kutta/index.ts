@@ -7,7 +7,7 @@ export default {
   maxHeight: 79,
   minWeight: 30,
   maxWeight: 45,
-  sizeSlug: "giant",
+  sizeSlug: "large",
   descriptionJa:
     "インドのヒマラヤ山脈北部原産のガディ・クッタは、大型で筋肉質なマスティフ系犬種です。ガディ族の遊牧民によって家畜の守護と牧畜のために育種され、豹や狼などの捕食者から羊やヤクを守る役割を担います。運動能力が高く、持久力に優れた体躯を持ち、家族には穏やかで忠実な性格を示します。寒冷な高山環境に適応した厚い二重被毛が特徴で、警戒心が強く見知らぬ者には威嚇的な一面もあります。公認犬種ではなく希少ですが、その力強さと献身性で知られています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["cream", "fawn", "yellow", "brown", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

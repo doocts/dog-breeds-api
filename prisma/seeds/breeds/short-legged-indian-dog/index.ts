@@ -7,7 +7,7 @@ export default {
   maxHeight: 40,
   minWeight: 10,
   maxWeight: 20,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ショートレッグド・インディアン・ドッグは、北米大陸原産の古代犬種です。ネイティブアメリカンの部族と共に暮らした小型で短足の犬で、狩猟や運搬、番犬として活躍しました。矮小で細身の体躯を持ち、鋭い感覚と勇敢な気質が特徴。短毛の被毛に覆われ、ビーバーやウッドチャックなどの地中狩猟を得意とします。水辺での作業もこなす多才な能力が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["brown", "fawn", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

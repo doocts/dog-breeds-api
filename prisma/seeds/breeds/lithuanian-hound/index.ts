@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 27,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "リトアニアン・ハウンドはリトアニア原産の希少な狩猟犬種です。中型で頑丈な体躯を持ち、短く艶やかな黒毛にタン色のマークが入ります。ノウサギ、キツネ、イノシシを追う優れた持久力と嗅覚が特徴。家族には穏やかで忠実な伴侶として愛されます。活発で運動量が多く、長い散歩やランニングを好みます。被毛の手入れは簡単で、時折のブラッシングで十分です。リトアニアの厳しい自然環境に適応した丈夫な体質を持ち、希少ながらも熱心なブリーダーにより保存されています。この犬種は中世から続く狩猟の伝統を体現する存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["bicolor"],

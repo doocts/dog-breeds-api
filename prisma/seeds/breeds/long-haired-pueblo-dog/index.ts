@@ -7,7 +7,7 @@ export default {
   maxHeight: 48,
   minWeight: 11,
   maxWeight: 16,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ロングヘアード・プエブロ・ドッグはアメリカ南西部プエブロ族に古くから伴侶だった小型犬です。長く密集した毛並みが特徴で、狩猟や牧畜、樹上追跡に優れていました。儀式用のウィッグや織物に毛が利用された歴史を持ちます。現在は絶滅した希少種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["yellow", "black", "blue", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid", "other"],

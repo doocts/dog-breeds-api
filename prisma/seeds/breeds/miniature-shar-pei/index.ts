@@ -7,7 +7,7 @@ export default {
   maxHeight: 43,
   minWeight: 11,
   maxWeight: 17,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ミニチュア・シャー・ペイは、中国原産のシャー・ペイを小型化した純血種です。全身に特徴的なしわがあり、愛情深く家族に忠実。短い毛並みで手入れが簡単ですが、水嫌いが強く運動量を確保する必要があります。平均寿命は約10年。遊び好きで子供や他の犬とも良好な関係を築けます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["tan", "white", "brown", "silver", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

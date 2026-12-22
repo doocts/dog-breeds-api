@@ -7,7 +7,7 @@ export default {
   maxHeight: 35,
   minWeight: 7,
   maxWeight: 10,
-  sizeSlug: "large",
+  sizeSlug: "small",
   descriptionJa:
     "シルック・グレイハウンドは、スーダン原産の希少なサイトハウンド犬種です。シルック族によって古くから飼育され、俊足と優れた視覚を活かした狩猟に特化しています。細身で優雅な体躯を持ち、伝統的にガゼルなどの獲物を追う役割を果たしてきました。現代では個体数が少なく、保存が求められる存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

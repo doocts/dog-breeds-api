@@ -7,7 +7,7 @@ export default {
   maxHeight: 31,
   minWeight: 7,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "アメリカン・ブルネーズは、フロリダで開発された比較的新しい犬種です。フレンチ・ブルドッグとペキニーズを主な親種とし、重厚な骨格と短い脚が特徴的な小型犬。遊び心あふれる陽気な性格で、家族に愛されるコンパニオンとして人気を集めています。筋肉質の体躯に大きな頭部を持ち、愛らしい表情が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "cream", "fawn", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor", "tuxedo"],

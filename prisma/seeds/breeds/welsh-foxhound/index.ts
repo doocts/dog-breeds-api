@@ -7,7 +7,7 @@ export default {
   maxHeight: 70,
   minWeight: 27,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ウェルシュ・フォックスハウンドは、ウェールズ原産の希少な中型セントハウンドです。厳しい岩山地帯で単独でキツネを狩るために作出されました。他のフォックスハウンドとは異なり、優れた持久力と鋭い嗅覚を頼りに独力で狩りを行います。天候から身を守る、硬くぼさぼさしたラフコートが特徴的です。活発で忠実な性格ですが、強い狩猟本能と独立心を持つため、豊富な運動量と経験豊富な飼い主による一貫したリーダーシップを必要とします。家庭犬として飼われることは稀な犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "white", "tan", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "tan", "saddle"],

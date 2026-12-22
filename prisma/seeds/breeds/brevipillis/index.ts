@@ -7,7 +7,7 @@ export default {
   maxHeight: 46,
   minWeight: 11,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ブレヴィピリスは絶滅した希少な犬種です。イタリアで小型の獲物狩猟に用いられた小型犬で、短毛のコンパクトな体型が特徴です。歴史的な記録では、イタリアン・グレイハウンドやパグとの交配で生まれた個体が確認されています。黒やブリンドル地に白のマークが入る被毛を持ち、絶滅犬種カテゴリに分類されます。詳細な血統情報は少なく、研究が進むにつれ新たな事実が明らかになる可能性があります。この犬種の存在は、過去の狩猟文化を物語る貴重な遺産です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

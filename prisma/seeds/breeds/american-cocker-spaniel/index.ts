@@ -7,7 +7,7 @@ export default {
   maxHeight: 39,
   minWeight: 9,
   maxWeight: 13,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "アメリカン・コッカー・スパニエルは、陽気で愛情深い性格が魅力の小型犬種です。長い垂れ耳とシルキーな被毛が特徴的で、家族の一員として穏やかな日常を共に過ごせます。定期的なブラッシングと耳のケアが欠かせず、適度な運動で健康を保てます。知能が高くしつけやすいため、初心者にもおすすめです。狩猟本能を残しつつ、現代ではコンパニオンとして人気を集めています。子どもや他のペットとも仲良く、温かな家庭環境にぴったりです。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   newZealandKennelClubSlug: "gundogs",
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "silver", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 50,
   minWeight: 22,
   maxWeight: 36,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "パティはタミル文明に由来するインド原産の在来犬種です。タミル語で家畜管理犬を意味するキダイ・ナアイ、キダーリ・ナアイとも呼ばれます。タミル地方の伝統的な牧羊犬として知られ、頑健な体格と実用性が特徴。主なケネルクラブからの公認はなく、希少な存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["tan", "black", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

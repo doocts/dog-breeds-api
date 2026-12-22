@@ -61,7 +61,7 @@ export default {
   originJa: "ロシア サハ共和国（ヤクーチア）",
   originEn: "Sakha Republic (Yakutia), Russia",
   diseaseSlugs: ["hip-dysplasia"],
-  sizeSlug: "large",
+  sizeSlug: "medium",
   roleSlug: "sled",
   coatSlug: "double",
   earSlugs: ["prick"],
@@ -86,5 +86,5 @@ export default {
   unitedKennelClubSlug: null,
   japanKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
 };

@@ -7,7 +7,7 @@ export default {
   maxHeight: 63,
   minWeight: 27,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ブービエ・デ・アルデンヌは、ベルギーのアルデンヌ地方原産の希少な牧牛犬です。頑丈で耐久性のある体躯を持ち、粗くゴワゴワした被毛が特徴。過酷な環境に適応した作業犬として、家畜の誘導や番犬に優れます。知能が高く忠実で、家族を守る強い本能を備えています。活発で適度な運動を好み、経験ある飼い主に適したパートナーです。日常の手入れは簡単で、低メンテナンスな魅力があります。",
   descriptionEn:
@@ -63,7 +63,7 @@ export default {
   ],
   diseaseSlugs: ["hip-dysplasia", "glaucoma"],
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "fawn", "blue", "silver"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "ticked"],

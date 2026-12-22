@@ -7,7 +7,7 @@ export default {
   maxHeight: 55,
   minWeight: 4,
   maxWeight: 29,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ラブラワワはラブラドール・レトリーバーとチワワのミックスで生まれた珍しいデザイナードッグです。メス側のラブラドールにオス側のチワワの遺伝子を人工授精で組み合わせるのが一般的。個体差が大きく、体格も小型から中型まで様々です。忠実で賢く、遊び好き。家族に寄り添う優しい性格が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "cream", "white", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

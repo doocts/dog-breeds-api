@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 39,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "カシミール・シープドッグは、インドのカシミール地方で家畜を守るために古くから飼育されてきた大型の護畜犬です。強靭な体躯と厚い二重被毛を持ち、厳しい山岳地帯の寒冷気候に適応しています。忠実で勇敢な性格が特徴で、家族や家畜を狼や豹などの捕食者から守ります。遊牧民のバカールワル族とともに何世紀にもわたり共生し、独立心が強く訓練には忍耐が必要です。知能が高く学習能力に優れていますが、他の犬に対して警戒心が強い傾向があります。適切な社交化により穏やかな一面も見せます。希少な犬種で、絶滅の危機が指摘されています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "fawn", "red", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor", "parti"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 18,
   maxWeight: 27,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "プロット・ハウンドはノースカロライナ州の州犬として知られる、力強いセントハウンドです。元々はクマやイノシシといった大型獣を狩るために作出された、勇敢で粘り強い猟犬。家庭では穏やかで忠実な伴侶となりますが、その優れた追跡能力から警察犬（K9）として訓練される個体もいます。筋肉質な体躯と特徴的なブリンドル模様の被毛を持ち、豊富な運動量を必要とします。経験豊富で活動的な飼い主に最適なパートナーとして、今日もその能力を発揮しています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue", "brown", "tan", "yellow", "red", "silver"],
   eyeSlugs: ["brown", "hazel"],
   patternSlugs: ["brindle", "solid"],

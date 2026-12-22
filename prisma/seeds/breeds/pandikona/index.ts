@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 20,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "パンディコナはインドのアーンドラ・プラデーシュ州原産の原始的なサイトハウンド犬種です。村の守護や狩猟に適した勇敢で独立心の強い性格が特徴。絶滅危惧種として知られ、厳しい気候に適応した丈夫な体質を持ちます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "black", "tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

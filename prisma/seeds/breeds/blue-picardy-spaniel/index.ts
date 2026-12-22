@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 19.5,
   maxWeight: 20.5,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ブルー・ピカルディー・スパニエルはフランス原産の穏やかで遊び好きな狩猟犬種です。青みがかった灰黒色の被毛が特徴で、スタミナ豊富な体格を持ちます。家族との時間を大切にし、子供にも優しい性格が魅力。豊富な運動量を必要とするため、アクティブな生活環境が適しています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue", "silver"],
   eyeSlugs: ["brown"],
   patternSlugs: ["roan", "ticked", "spot"],

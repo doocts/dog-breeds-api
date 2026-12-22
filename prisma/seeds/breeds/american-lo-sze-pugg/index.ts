@@ -7,7 +7,7 @@ export default {
   maxHeight: 25,
   minWeight: 2.5,
   maxWeight: 5.5,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "アメリカン・ロージー・パッグは、古の中国ロージェ系統のパグをアメリカで再現した小型愛玩犬です。短い吻と大きな目、豊かな表情が魅力のコンパクトな体躯を持ち、陽気で賢い性格が家族の良き伴侶となります。短毛または長毛の被毛が許容され、どんな色柄も受け入れます。アパート暮らしにも適した、活発ながら穏やかな存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "silver", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

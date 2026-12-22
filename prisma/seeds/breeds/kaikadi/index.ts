@@ -7,7 +7,7 @@ export default {
   maxHeight: 46,
   minWeight: 10,
   maxWeight: 20,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "インドのマハラシュトラ州とグジャラート州に起源を持つカイカディは、遊牧民カイカディ族が育てるサイトハウンドです。細身で俊敏な体躯を持ち、狩猟や警備に優れた能力を発揮します。小型ながら驚異的なスピードを誇り、家族の一員として忠実なパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

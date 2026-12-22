@@ -7,7 +7,7 @@ export default {
   maxHeight: 81,
   minWeight: 41,
   maxWeight: 65,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "アナトリアン・シェパード・ドッグは、古代から続くトルコ原産の家畜守護犬です。頑強で威圧的な体躯を持ち、保護的で領土意識が強い一方、知能が高く忍耐強く、深い忠誠心を備えています。筋肉質の体で優れた作業守護犬として重宝されます。羊や山羊の群れの一員として生活し、捕食者から守る役割を果たします。過酷な気候に耐える被毛と敏捷性が特徴です。適切な環境で飼育すれば、献身的な家族の守護者となります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "white", "other", "wolf-grey", "wheaten"],
   eyeSlugs: ["brown"],
   patternSlugs: ["brindle", "mask", "other"],

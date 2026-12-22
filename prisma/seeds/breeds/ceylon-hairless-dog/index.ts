@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 16,
   maxWeight: 43,
-  sizeSlug: "small",
+  sizeSlug: "large",
   descriptionJa:
     "セイロン・ヘアレス・ドッグはスリランカ原産の希少な無毛犬種です。遺伝的突然変異による滑らかな肌が特徴で、古代から現地で特別な存在として扱われてきました。活発で忠実な性格を持ち、家族に深い愛情を示します。無毛ゆえの皮膚ケアが飼育のポイント。温かい気候を好み、運動を十分に与えることで健康を保てます。主要な血統登録団体からの認定はなく、保存が課題となっています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

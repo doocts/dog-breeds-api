@@ -7,7 +7,7 @@ export default {
   maxHeight: 23,
   minWeight: 3.2,
   maxWeight: 6.4,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "ペキニーズは、中国原産の古代愛玩犬です。コンパクトな体躯に王族らしい気品ある佇まいと独特のローリングゲイトが特徴。長い被毛がライオンのたてがみを思わせ、忠実で洗練された性格が魅力です。短頭種特有の健康課題もありますが、室内飼いに適した穏やかな伴侶犬。静かな環境で深い絆を築きます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "blue",

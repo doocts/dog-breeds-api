@@ -7,7 +7,7 @@ export default {
   maxHeight: 64,
   minWeight: 24,
   maxWeight: 35,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "カナリア諸島ラ・パルマ島原産のパストール・ガリフィアーノは、牧羊犬として羊やヤギを管理する役割で知られる希少な犬種です。筋肉質で敏捷な体躯を持ち、知能が高く忠実でエネルギッシュな性格が魅力。家族に優しく、活発な生活を好みます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["brown", "fawn", "gold", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

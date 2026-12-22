@@ -7,7 +7,7 @@ export default {
   maxHeight: 55,
   minWeight: 20,
   maxWeight: 55,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "クーフントは古いドイツの牧牛犬で、過酷な地形での牛の放牧に長けた頑強な作業犬です。ウェスターヴァルダー・クーフントとジーガーランダー・クーフントの2系統があり、持久力と機敏さを兼ね備えています。家族に対しては愛情深く忠実な伴侶としても優れています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

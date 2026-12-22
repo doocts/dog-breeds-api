@@ -7,7 +7,7 @@ export default {
   maxHeight: 46,
   minWeight: 22,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "コンチネンタル・ブルドッグは、スイス原産の新しい犬種です。2000年代初頭に開発され、イングリッシュ・ブルドッグの良さを保ちつつ、健康で運動能力の高い体質を目指しています。中型で筋肉質の体躯を持ち、短い滑らかな被毛が特徴。自信に満ち、友好的で家族思いの性格が魅力です。活発ながら落ち着きもあり、適度な運動で満足します。呼吸がしやすく、日常の活動に耐久力があります。初めての犬飼育者にもおすすめの、愛らしいコンパニオン。健康管理を徹底すれば、長く寄り添うパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle", "mask"],

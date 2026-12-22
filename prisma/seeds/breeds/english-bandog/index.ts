@@ -7,7 +7,7 @@ export default {
   maxHeight: 76,
   minWeight: 36,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "イングリッシュ・バンドッグは、中世イングランドで生まれた力強い警備犬です。昼間は鎖で繋がれ、夜間に放たれて財産を守る役割を担いました。マスティフ系の頑強さと敏捷性を併せ持ち、忠実な守護者として知られています。現代では希少ですが、その歴史的な遺産を継ぐ存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["brindle"],

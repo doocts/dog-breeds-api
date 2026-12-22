@@ -7,7 +7,7 @@ export default {
   maxHeight: 66,
   minWeight: 40,
   maxWeight: 57,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ペロ・デ・プレサ・カナリオはスペインのカナリア諸島原産の大型犬種です。筋肉質で頑強な体躯を持ち、伝統的に家畜の護衛や番犬として活躍してきました。穏やかな表情と警戒心の強い視線が特徴的。家族には忠実ですが、見知らぬ人に対しては慎重です。早期の社会化と堅実なトレーニングが不可欠で、経験豊富な飼い主に適しています。力強さと敏捷性を兼ね備え、護衛本能が強い犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "fawn"],
   eyeSlugs: ["brown", "amber"],
   patternSlugs: ["solid", "brindle", "mask"],

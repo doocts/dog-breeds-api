@@ -7,7 +7,7 @@ export default {
   maxHeight: null,
   minWeight: 44,
   maxWeight: 51,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "肥後狼犬は熊本県原産の希少な日本犬です。ニホンオオカミの血を引く和製ウルフドッグとして知られ、イノシシ猟に優れた狩猟能力を持ちます。狼に近いワイルドな外見と野生の本能が特徴ですが、現在は絶滅危惧の状況にあります。保存会の努力により血統が維持されていますが、純粋な個体は少なく、他の犬種との交配が進んでいます。飼い主に忠実で静かな性格が魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["yellow", "silver"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 68,
   minWeight: 30,
   maxWeight: 45,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アメリカ合衆国アラスカ州で20世紀半ばに作出されたアラスカン・ハスキーの一系統です。犬ぞりレースのために開発された系統で、純血犬種ではありません。ギャレス・ライトという犬ぞりレーサーが作出し、レッドの被毛、青い瞳、垂れ耳が特徴的な外見を持っていました。非常に脚が速く、短距離レースで数々の勝利を収めました。現在は絶滅した系統です。",
   descriptionEn:
@@ -52,7 +52,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red"],
   eyeSlugs: ["blue"],
   patternSlugs: ["solid"],

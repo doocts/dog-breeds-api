@@ -7,7 +7,7 @@ export default {
   maxHeight: 30,
   minWeight: 4,
   maxWeight: 7,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "ピーラム・スパニエルは18世紀のヨーロッパ王室で愛された小型のスパニエルです。フランス宮廷からイギリスに持ち込まれ、チャールズ2世の時代に王族の寵愛を集めました。現在は絶滅した希少な犬種で、ブラック・アンド・タンの美しい毛色と融合した足が特徴。愛玩犬として貴族の肖像画にしばしば描かれ、優雅な佇まいが印象的です。スパニエルらしい穏やかな気質を持ち、忠実なコンパニオンでした。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["bicolor"],

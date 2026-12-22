@@ -7,7 +7,7 @@ export default {
   maxHeight: 33,
   minWeight: 8,
   maxWeight: 12,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "マルキースィエはオランダ原産の小型犬で、黒く光沢のある長いシルキーコートが特徴です。17～18世紀の絵画に描かれた古いタイプを基に1970年代から再構築された伴侶犬。友好的で活発、賢く訓練しやすい性格が魅力です。適度な運動を好み、家族に寄り添う優しい存在。比較的健康で長寿傾向があります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 16,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "タイ・リッジバック・ドッグはタイ東部原産の頑健な中型犬種です。背中に逆向きに生える特徴的なリッジが最大の魅力。筋肉質で敏捷性に優れ、狩猟や番犬として長年活躍してきました。家族には忠実で愛情深い一方、見知らぬ人には警戒心が強い性格です。短い被毛は手入れが容易で、活発な運動を好みます。知能が高く訓練に応じやすいですが、独立心も強いため一貫したしつけが大切。タイではマー・タイと呼ばれ、数世紀にわたり純血を保ってきました。現在も珍しい犬種として注目を集めています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "black", "blue", "fawn", "silver"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "mask"],

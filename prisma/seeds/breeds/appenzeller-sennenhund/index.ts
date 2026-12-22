@@ -7,7 +7,7 @@ export default {
   maxHeight: 56,
   minWeight: 22,
   maxWeight: 32,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アッペンツェラー・キャトル・ドッグは、スイス原産の中型犬種です。黒・茶・白の三色毛色が特徴で、筋肉質で敏捷性に富んだ体躯を持ちます。家畜の牧畜や番犬、荷引きの作業犬として活躍してきました。知能が高く忠実で、家族を守る保護本能が強い一方、見知らぬ人には警戒心を示します。活発な性格ゆえに十分な運動が必要です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "white", "havana-brown", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],

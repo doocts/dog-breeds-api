@@ -7,7 +7,7 @@ export default {
   maxHeight: 31,
   minWeight: 7,
   maxWeight: 13,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ドーギーはダックスフントとペンブローク・ウェルシュ・コーギーの交配種です。小型で活発な性格を持ち、家族に深く愛情を注ぎます。短い脚と長い胴体が特徴的。遊び好きで賢く、しつけやすい点が魅力です。ただし、親犬種の遺伝的疾患に注意が必要です。室内犬として適しており、日常の散歩や遊びで十分な運動が得られます。見知らぬ人にも友好的ですが、適度な警戒心があります。寿命は12〜15年程度と長く、愛玩犬として人気を集めています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "red", "brown", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

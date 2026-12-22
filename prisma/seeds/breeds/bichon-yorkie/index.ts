@@ -7,7 +7,7 @@ export default {
   maxHeight: 31,
   minWeight: 2.3,
   maxWeight: 6,
-  sizeSlug: "toy",
+  sizeSlug: "small",
   descriptionJa:
     "ビション・ヨーキーはビション・フリーゼとヨークシャー・テリアのミックス犬。小型でエネルギッシュ、好奇心旺盛な性格が魅力です。忠実で人懐っこく、家族のコンパニオンにぴったり。適度なグルーミングで美しい被毛を保てます。高めの吠え声が特徴ですが、早期のしつけでコントロール可能です。さまざまな環境に適応し、愛らしい姿で人気を集めています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "brown", "other"],
   eyeSlugs: ["other"],
   patternSlugs: ["other"],

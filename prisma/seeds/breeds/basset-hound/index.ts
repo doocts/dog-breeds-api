@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 20,
   maxWeight: 34,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "バセット・ハウンドはフランス原産の短足のセントハウンドです。長い垂れ耳としわくちゃの顔、優れた嗅覚が特徴的。穏やかで愛情深い性格を持ち、家族に寄り添う優れたコンパニオン犬として人気です。頑固な一面もありますが、忍耐強い訓練で良好な関係を築けます。肥満や耳の感染症に注意が必要。定期的な運動とケアで長く健康に暮らせます。",
   descriptionEn:
@@ -71,5 +71,5 @@ export default {
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "bicolor"],
   isHumanReviewed: true,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
 };

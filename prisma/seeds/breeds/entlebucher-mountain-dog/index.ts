@@ -7,7 +7,7 @@ export default {
   maxHeight: 52,
   minWeight: 20,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "エントレブッハー・キャトル・ドッグは、スイスの山岳地帯で生まれた小型の牧牛犬です。スイス・マウンテンドッグ4種の中で最も小柄ながら、頑強で俊敏。トライカラーの美しい被毛を持ち、活発で忠実な性格が魅力です。牧畜作業に優れ、家族ペットとしても適応します。毎日十分な運動を欠かさず、早期のしつけで素晴らしいパートナーに育ちます。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 81,
   minWeight: 34,
   maxWeight: 50,
-  sizeSlug: "giant",
+  sizeSlug: "large",
   descriptionJa:
     "スコットランド原産のディアハウンドは、鹿狩りに特化した大型のサイトハウンドです。グレイハウンドを基調とした優雅な体躯を持ち、犬種の中でも最も背の高い部類に入ります。粗くワイヤー状の被毛が特徴で、青やブリンドルなどの毛色が見られます。性格は穏やかで忠実、家族に対して優しく接しますが、狩猟本能が強く広いスペースでの運動が必要です。平均寿命は10.5年程度。拡張型心筋症や骨肉腫などの疾患に注意し、健康管理を徹底してください。大型犬ならではのゆったりとした佇まいが魅力です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "sighthound-and-pariah",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["blue", "fawn", "silver", "red", "yellow"],
   eyeSlugs: ["brown", "hazel"],
   patternSlugs: ["solid", "brindle"],

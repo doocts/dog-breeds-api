@@ -7,7 +7,7 @@ export default {
   maxHeight: 75,
   minWeight: 35,
   maxWeight: 55,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "カラカハン・ドッグはブルガリア原産の古い護畜犬種です。遊牧民の羊飼いが家畜を守るために用いてきた犬で、勇敢さと忠誠心が特徴。家族や財産をしっかり守りますが、独立心が強くしっかりしたしつけが必要です。広い敷地で自然に働く姿が理想的です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "silver", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 38,
   minWeight: 7,
   maxWeight: 14,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "パグルはパグとビーグルの交配種で、愛らしい顔立ちと遊び心あふれる性格が魅力の小型犬です。しわのある額と垂れ耳が特徴的。友好的で家族に寄り添う優れたコンパニオンとして人気を集めています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["tan", "red", "black", "fawn", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["other"],

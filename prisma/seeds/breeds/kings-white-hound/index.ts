@@ -7,7 +7,7 @@ export default {
   maxHeight: 65,
   minWeight: 25,
   maxWeight: 28,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "キングス・ホワイト・ハウンドは、フランス原産のセントハウンドです。美しい白い毛色が特徴で、王族に愛された狩猟犬。優れた嗅覚を持ち、確実な追跡能力を備えています。穏やかな性格ながら、運動量が多く経験ある飼い主向き。希少な犬種として知られています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid"],

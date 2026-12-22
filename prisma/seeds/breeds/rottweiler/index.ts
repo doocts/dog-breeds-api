@@ -7,7 +7,7 @@ export default {
   maxHeight: 69,
   minWeight: 35,
   maxWeight: 60,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ロットワイラーはドイツ原産の頑強な作業犬種です。ローマ軍団のマスティフを祖先に持ち、力強く忠実な守護者として知られています。家族には優しく穏やかな遊び相手となり、外の世界には自信に満ちた落ち着きを見せます。知能が高く訓練しやすい一方、早期の社会化としっかりした指導が欠かせません。主な健康問題として股関節形成不全や肘関節形成不全、心臓疾患が挙げられます。責任ある飼育で長く健康的なパートナーとなります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "utility",
   unitedKennelClubSlug: "guardian-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan"],

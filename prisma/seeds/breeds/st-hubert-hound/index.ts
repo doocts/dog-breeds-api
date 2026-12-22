@@ -7,7 +7,7 @@ export default {
   maxHeight: 69,
   minWeight: 36,
   maxWeight: 54,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "セント・ヒューバートは、ベルギーのセント・ヒューバート修道院で育まれた古いセントハウンドです。優れた嗅覚を誇り、狩猟や追跡に用いられてきました。筋肉質の体躯に垂れ耳が特徴的。穏やかな性格で家族に寄り添いますが、十分な運動が必要です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

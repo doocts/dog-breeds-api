@@ -7,7 +7,7 @@ export default {
   maxHeight: 55,
   minWeight: 25,
   maxWeight: 30,
-  sizeSlug: "giant",
+  sizeSlug: "large",
   descriptionJa:
     "アーカンソー・ジャイアント・ブルドッグはアメリカアーカンソー州原産の犬種です。20世紀後半にイングリッシュ・ブルドッグを基にアメリカン・スタッフォードシャー・テリアやアメリカン・ピット・ブル・テリアを交配して作出されました。オールド・イングリッシュ・ブルドッグの姿を復元する試みの一環として生まれ、外見のばらつきが大きい初期段階の犬種です。主要なケネルクラブから認められていませんが、健康的で穏やかな気質が特徴。筋肉質の体躯を持ち、作業犬や家族の守護犬として適しています。体高45〜55cm、体重25〜30kg程度のサイズ感です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other"],
   eyeSlugs: ["unknown"],
   patternSlugs: ["brindle"],

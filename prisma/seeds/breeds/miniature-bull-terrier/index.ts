@@ -7,7 +7,7 @@ export default {
   maxHeight: 35,
   minWeight: 9,
   maxWeight: 15,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "ミニチュア・ブル・テリアは、ブル・テリアの小型版として知られる筋肉質で活発な犬種です。卵型の頭部と小さな三角形の目が特徴的で、遊び心あふれる性格が魅力。家族に忠実で陽気ですが、エネルギッシュな性質から十分な運動が必要です。短い被毛は手入れが簡単。頑固な一面もありますが、一貫したトレーニングで素晴らしいコンパニオンとなります。白やカラーの毛色があり、体高は25～35cm、体重9～15kg程度。ネズミ狩りの血を引く勇敢さを持ちながら、家庭犬として人気です。",
   descriptionEn:
@@ -73,5 +73,5 @@ export default {
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tricolor", "brindle"],
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
 };

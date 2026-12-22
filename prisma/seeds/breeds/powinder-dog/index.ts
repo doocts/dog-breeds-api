@@ -7,7 +7,7 @@ export default {
   maxHeight: 81,
   minWeight: 45,
   maxWeight: 65,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ポウインダー・ドッグはアフガニスタン原産の力強い牧畜保護犬です。厚い耐候性の被毛と頑強な体格を持ち、独立心が強く保護本能に優れています。広大な山岳地帯で家畜を守るために長年育種されてきた歴史があります。一貫した訓練と十分な運動が欠かせません。家族への忠誠心が深く、警戒心の強い性格です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "cream", "fawn", "red", "tan", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

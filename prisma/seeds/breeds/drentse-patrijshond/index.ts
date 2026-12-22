@@ -7,7 +7,7 @@ export default {
   maxHeight: 63,
   minWeight: 25,
   maxWeight: 33.1,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ダッチ・パートリッジ・ドッグは、オランダのドレンテ州原産の多才な狩猟犬です。16世紀にスパニエルのような祖先から生まれ、農家の万能労働犬として発展しました。鳥や小型獣の狩猟、回収、番犬、時には家畜の管理までこなす実用性が魅力。穏やかで家族に忠実、活発ながらも感受性が豊かです。適度な運動と優しい指導で素晴らしい家庭犬となります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "gun-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "brown-and-white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tan", "piebald"],

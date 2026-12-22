@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 29,
-  sizeSlug: "large",
+  sizeSlug: "medium",
   descriptionJa:
     "ホワイト・コリーはラフ・コリーの白色個体から作出された犬種です。19世紀のビクトリア朝イギリスで流行し、アメリカでも人気を博しました。白い毛色が特徴で、牧羊犬としては羊と区別しにくいため好まれませんでしたが、ペットやショードッグとして愛されています。知性と優雅な容姿が魅力。穏やかな性格で家族に寄り添う存在です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid", "piebald"],

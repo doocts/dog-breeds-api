@@ -7,7 +7,7 @@ export default {
   maxHeight: 53,
   minWeight: 3,
   maxWeight: 10,
-  sizeSlug: "medium",
+  sizeSlug: "small",
   descriptionJa:
     "フランスのブレス地方原産のサン=ウルサン・スパニエルは、16世紀に遡る古いスパニエル種です。ポインテイングドッグとして優れた能力を持ち、忠実で愛情深い性格が魅力。20世紀半ばにほぼ絶滅しかけたものの、修道士ロベール・ビラールの努力により復活しました。現在は家庭犬としても人気を集めています。穏やかな表情と中程度の長さの柔らかい被毛が特徴です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["brown", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],

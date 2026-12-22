@@ -7,7 +7,7 @@ export default {
   maxHeight: 62,
   minWeight: 23,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "プティ・ガスコン・サントンジョワは、フランス原産のセントハウンドです。グラン・ガスコン・サントンジョワの小型版として開発され、小型獣狩猟に優れています。白地に黒の斑点が入った美しい被毛を持ち、穏やかで愛情深い性格が魅力。鋭い嗅覚と響く声で群れ狩りに適し、持久力のある体躯を備えています。定期的な運動と精神的な刺激が欠かせません。経験ある飼い主に適した、希少な猟犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor", "ticked", "spot"],

@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 18,
   maxWeight: 41,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "セント・ジョンズ・ウォーター・ドッグは、ニューファンドランド島で育まれた絶滅した犬種です。漁師の仕事を手伝うために繁殖され、水中での網回収や魚の運搬に優れていました。黒い短い被毛に胸や足、顎に白い斑が入り、タキシード模様が特徴的。現代のラブラドール・レトリーバーなど多くのレトリーバーの祖先として知られています。頑丈な体格と穏やかな気質を持ち、水仕事が大好きな作業犬でした。この犬種は20世紀初頭に数を減らし、1980年代初頭に絶滅したとされています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tuxedo"],

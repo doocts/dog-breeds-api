@@ -7,7 +7,7 @@ export default {
   maxHeight: 55,
   minWeight: 12,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "アングルシー・セッターは、19世紀のイギリスで独自に改良された希少なセッター犬種です。スタッフォードシャー州の貴族邸宅で生まれたこの犬は、鳥猟に特化した優れた能力を持ちながら、他の人気犬種の台頭により絶滅を迎えました。優雅な立ち姿と美しい被毛が特徴で、当時の狩猟文化を象徴する存在でした。穏やかな気性で人々を魅了した歴史的な犬種です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "brown", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["ticked", "solid"],

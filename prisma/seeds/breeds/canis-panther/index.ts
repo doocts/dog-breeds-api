@@ -7,7 +7,7 @@ export default {
   maxHeight: 77,
   minWeight: 38,
   maxWeight: 63,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "カニス・パンサーはアメリカで開発された大型の警備犬です。筋肉質で力強く、家族に対しては愛情深く敏感。知能が高く訓練しやすく、保護本能が強い一方、見知らぬ人には警戒します。適切な社会化と経験ある飼い主が不可欠です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "blue"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

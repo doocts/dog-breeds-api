@@ -7,7 +7,7 @@ export default {
   maxHeight: 50,
   minWeight: 10,
   maxWeight: 18,
-  sizeSlug: "small",
+  sizeSlug: "medium",
   descriptionJa:
     "大東犬は沖縄の大東諸島、特に南大東島原産の希少な地犬です。短足でガニ股、ピンと立つ耳が愛らしい外見を持ち、かつては島の野生動物の狩猟や番犬として活躍しました。2014年時点で約50頭しか確認されておらず、絶滅危惧種として保存活動が進められています。沖縄の亜熱帯気候に適応した丈夫な体質ですが、遺伝的多様性が低いため健康管理が欠かせません。近年は観光PRとしても注目を集め、島の伝統文化を象徴する存在です。飼育には専門的な知識が必要で、家族として迎える場合は早期の社会化が大切です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "fawn", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

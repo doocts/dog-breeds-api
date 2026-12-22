@@ -45,7 +45,7 @@ export default {
 
   diseaseSlugs: [],
 
-  sizeSlug: "medium",
+  sizeSlug: "large",
   roleSlug: "companion",
   coatSlug: "smooth",
   bodySlug: null,
@@ -73,5 +73,5 @@ export default {
   japanKennelClubSlug: null,
 
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
 };

@@ -7,7 +7,7 @@ export default {
   maxHeight: 75,
   minWeight: 40,
   maxWeight: 50,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "カルス・ドッグはトルコ東部原産の護畜犬です。厳しい気候の山岳地帯で羊や家畜を狼やクマなどの捕食者から守るために作出されました。大型で筋肉質な体躯を持ち、二重被毛が寒冷地での耐性を高めています。忠実で勇敢な性格が特徴で、地元牧畜民に重宝されています。独立心が強く、早期の社会化としっかりした訓練が成功の鍵となります。家族に対しては穏やかですが、見知らぬ人には警戒心を示します。適切な環境で飼育すれば、信頼できる伴侶となります。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver", "red", "yellow", "brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

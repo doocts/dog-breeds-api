@@ -7,7 +7,7 @@ export default {
   maxHeight: 80,
   minWeight: 45,
   maxWeight: 59,
-  sizeSlug: "large",
+  sizeSlug: "giant",
   descriptionJa:
     "ルーマニアン・レイヴン・シェパード・ドッグは、ルーマニア原産の家畜守護犬です。黒い被毛が特徴で、強靭な体躯と勇敢な守護本能を持ちます。カルパチア山脈地域で羊や牛を守るために長年使われてきました。家族に対しては穏やかで献身的。知能が高く、独立心も強い大型犬です。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],

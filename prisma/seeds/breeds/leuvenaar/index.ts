@@ -7,7 +7,7 @@ export default {
   maxHeight: 65,
   minWeight: 18,
   maxWeight: 40,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ルーベナールはベルギーのルーヴェン地方に起源を持つ、かつて存在した黒い中型牧羊犬です。馬車を護衛する番犬としても活躍し、スキッパーキやベルジアン・シェパード・ドッグ・グローネンダールの祖先として知られています。現在は絶滅した希少な犬種で、その歴史的な役割がベルギーの犬文化に深く刻まれています。頑健な体躯と忠実な性質が特徴で、当時の農民生活を支えた存在でした。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["other"],
   patternSlugs: ["solid"],

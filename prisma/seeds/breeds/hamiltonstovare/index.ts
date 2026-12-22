@@ -7,7 +7,7 @@ export default {
   maxHeight: 61,
   minWeight: 23,
   maxWeight: 27,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "ハミルトン・シュトーヴァレはスウェーデン原産のセントハウンドです。野ウサギやキツネの狩猟に特化した嗅覚の鋭さと持久力が特徴。筋肉質でバランスの取れた体躯を持ち、三色毛が美しい中型犬です。家族に対して友好的で忠実ですが、狩猟本能が強いためしっかりとしたしつけが必要です。屋外での運動を十分に与えれば、穏やかで信頼できる伴侶となります。スウェーデンでは今も狩猟犬として活躍し、ショードッグとしても人気を集めています。",
   descriptionEn:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: "hounds",
   unitedKennelClubSlug: "scenthound",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "tan", "white"],
   eyeSlugs: ["other"],
   patternSlugs: ["tricolor", "saddle"],

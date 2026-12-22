@@ -7,7 +7,7 @@ export default {
   maxHeight: 58,
   minWeight: 28,
   maxWeight: 30,
-  sizeSlug: "medium",
+  sizeSlug: "large",
   descriptionJa:
     "アルトワ・ハウンドはフランス北部原産のセントハウンドです。鋭い嗅覚を活かしたパックハンティングに特化した中型犬種で、ウサギやノロジカ、シカ、イノシシなどを追います。穏やかで家族思いの性格を持ち、狩猟の場では勇敢に活躍します。持久力が高く、群れで協調して働く習性があります。短毛で手入れが簡単な点も魅力です。現在は希少な犬種ですが、狩猟犬としての伝統を保っています。",
   descriptionEn:
@@ -56,7 +56,7 @@ export default {
   japanKennelClubSlug: null,
   lifeExpectancy: 12,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "fawn", "tan"],
   eyeSlugs: ["brown"],
   patternSlugs: ["tricolor"],
