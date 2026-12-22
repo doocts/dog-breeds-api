@@ -3,9 +3,9 @@ export default {
   nameEn: "Goldendoodle",
   kana: "ゴールデン・ドゥードル",
   slug: "goldendoodle",
-  minHeight: 43,
+  minHeight: 36,
   maxHeight: 61,
-  minWeight: 6.8,
+  minWeight: 11.8,
   maxWeight: 36.3,
   sizeSlug: "medium",
   descriptionJa:
@@ -17,9 +17,9 @@ export default {
   historyEn:
     "First bred in the late 1960s as a guide dog, the Goldendoodle became popular as a household pet in the United States during the 1990s. Developed also in Australia, it combines the Golden Retriever's gentle temperament with the Poodle's intelligence and hypoallergenic coat. It is not recognized as a breed by any major kennel club. It serves successfully as therapy and assistance dogs.",
   featuresJa:
-    "体高は通常43〜61cm、体重6.8〜36.3kg。オスは体高約56cm、体重25〜34kg、メスは体高約51cm、体重18〜29kgです。長い被毛はストレート、ウェーブ、カーリーの3タイプ。クリーム、赤、黒、金、アプリコット、茶、白や複色が可能です。丸い頭部、垂れ耳、楕円形の目、羽状の尾を持ち、長く筋肉質な体躯が特徴です。",
+    "体高は通常36〜61cm、体重11.8〜36.3kg。オスは体高約56cm、体重25〜34kg、メスは体高約51cm、体重18〜29kgです。長い被毛はストレート、ウェーブ、カーリーの3タイプ。クリーム、赤、黒、金、アプリコット、茶、白や複色が可能です。丸い頭部、垂れ耳、楕円形の目、羽状の尾を持ち、長く筋肉質な体躯が特徴です。",
   featuresEn:
-    "Typically 43-61 cm (17-24 in) tall and 6.8-36.3 kg (15-80 lb). Males around 56 cm (22 in) and 25-34 kg (55-75 lb), females around 51 cm (20 in) and 18-29 kg (40-65 lb). Long-haired coat in straight, wavy, or curly types. Colors include cream, red, black, gold, apricot, brown, white, or combinations. Features round skull, drop ears, oval eyes, feathered tail, and long muscular body.",
+    "Typically 36-61 cm (14-24 in) tall and 11.8-36.3 kg (26-80 lb). Males around 56 cm (22 in) and 25-34 kg (55-75 lb), females around 51 cm (20 in) and 18-29 kg (40-65 lb). Long-haired coat in straight, wavy, or curly types. Colors include cream, red, black, gold, apricot, brown, white, or combinations. Features round skull, drop ears, oval eyes, feathered tail, and long muscular body.",
   traitsJa:
     "ゴールデン・レトリーバーのような友好的で愛情深い性質と、プードルの高い知性、社会性を併せ持ちます。エネルギッシュで忠実、遊び好き。子供や他の犬に優しく、家族向けの理想的なコンパニオンです。訓練しやすく、セラピー犬としても優れています。社交的で人懐っこく、活発な日常を好みます。",
   traitsEn:
