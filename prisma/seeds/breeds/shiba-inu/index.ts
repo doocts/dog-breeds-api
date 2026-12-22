@@ -18,9 +18,9 @@ export default {
   historyEn:
     "The Shiba Inu is one of Japan's oldest native breeds, with ancestors dating to the Jōmon period. Originally bred in the mountainous areas of the Chūbu region to hunt small game and birds, its name combines 'Shiba' (brushwood) and 'Inu' (dog). The breed nearly became extinct due to food shortages after World War II and subsequent distemper outbreaks in the 1950s. All modern Shibas descend from just three surviving bloodlines: the Shinshu Shiba from Nagano, the Mino Shiba from Gifu, and the San'in Shiba from Tottori and Shimane. Thanks to dedicated preservation efforts, it was designated a Natural Monument of Japan in 1936 and is now the country's most popular companion dog.",
   featuresJa:
-    "体高は雄35〜41cm、雌34〜38cm程度のコンパクトな体躯。体長が体高よりやや長く、筋肉質で均整が取れています。二重被毛は赤、黒タン、胡麻の3色が標準で、白いマークが入ります。立ち耳と巻尾が狐のような印象を与えます。軽快な動作と鋭い表情が魅力。短毛ながら換毛期に大量脱毛します。",
+    "体高は雄35〜41cm、雌34〜38cm程度のコンパクトな体躯。体長が体高よりやや長く、筋肉質で均整が取れています。二重被毛は赤、黒タン、胡麻の3色が標準で、白いマークが入ります。標準外ですが、全身が白い「白柴」もいます。立ち耳と巻尾が狐のような印象を与えます。軽快な動作と鋭い表情が魅力。短毛ながら換毛期に大量脱毛します。",
   featuresEn:
-    "Males stand 35-41 cm tall, females 34-38 cm, with a compact, muscular build where body length slightly exceeds height. The double coat comes in red, black and tan, or sesame, often with white markings. Prick ears and curled tail give a fox-like appearance. Agile movements and sharp expression are hallmarks. Short coat sheds heavily seasonally.",
+    "Males stand 35-41 cm tall, females 34-38 cm, with a compact, muscular build where body length slightly exceeds height. The double coat comes in red, black and tan, or sesame, often with white markings. White Shibas also exist, though the standard does not accept the color. Prick ears and curled tail give a fox-like appearance. Agile movements and sharp expression are hallmarks. Short coat sheds heavily seasonally.",
   traitsJa:
     "大胆で自信に満ち、独立心の強い気質です。家族には従順で愛情深い一方、見知らぬ人には警戒心が強く優れた番犬となります。知能が高く飼い主の意図を読み取りますが、頑固な面もあり一貫した訓練が必要です。獲物本能が強いため小型動物との同居には注意。猫のような潔癖さと自立心が特徴です。",
   traitsEn:
@@ -79,7 +79,7 @@ export default {
     "hypothyroidism",
   ],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "red",
     "black",
@@ -90,6 +90,7 @@ export default {
     "red-sesame",
     "black-and-tan",
     "cream",
+    "white",
   ],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "sable", "bicolor"],
