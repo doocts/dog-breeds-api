@@ -29,15 +29,21 @@ describe("withOverloadRetry", () => {
   });
 
   it("waits longer before each retry, so an overloaded D1 can recover", async () => {
-    const { db, waits } = fakeDatabase([OVERLOADED, OVERLOADED, [["id"], [1]]]);
+    const { db, waits } = fakeDatabase([OVERLOADED, OVERLOADED, OVERLOADED, [["id"], [1]]]);
     await read(db);
-    expect(waits).toEqual([100, 400]);
+    expect(waits).toEqual([500, 1_500, 3_500]);
   });
 
-  it("gives up after three overloaded attempts and passes the error on", async () => {
-    const { db, raw } = fakeDatabase([OVERLOADED, OVERLOADED, OVERLOADED, [["id"], [1]]]);
+  it("gives up after four overloaded attempts and passes the error on", async () => {
+    const { db, raw } = fakeDatabase([
+      OVERLOADED,
+      OVERLOADED,
+      OVERLOADED,
+      OVERLOADED,
+      [["id"], [1]],
+    ]);
     await expect(read(db)).rejects.toBe(OVERLOADED);
-    expect(raw).toHaveBeenCalledTimes(3);
+    expect(raw).toHaveBeenCalledTimes(4);
   });
 
   it("does not retry other errors, which would fail the same way again", async () => {
