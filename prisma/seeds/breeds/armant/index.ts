@@ -13,7 +13,7 @@ export default {
   descriptionEn:
     "The Armant, also known as the Egyptian Sheepdog, is a herding dog breed originating from Egypt. It excels in sheep herding and livestock guarding with its brave and loyal nature. Featuring a long, shaggy coat in colors like black and tri-color, it remains active in Egypt but is rare elsewhere. Intelligent and trainable, it requires firm handling and ample daily exercise to thrive as a devoted companion.",
   historyJa:
-    "エジプシャン・シープドッグの起源はエジプトに遡ります。アルマントの町にちなんで名付けられ、ナポレオンの軍が持ち込んだブリard's血が混ざったという説が有力です。元々は牧畜と守護のために作出され、ハワラ族が家畜と共に用いました。サベという異名はアラビア語でライオンを意味し、その勇敢さを表しています。現在は純血種が減少し絶滅危惧にありますが、エジプトケネル連盟が認定し保存活動が進んでいます。エジプトの農村部で今も伝統的に活躍中です。",
+    "エジプシャン・シープドッグの起源はエジプトに遡ります。アルマントの町にちなんで名付けられ、ナポレオンの軍が持ち込んだブリアードの血が混ざったという説が有力です。元々は牧畜と守護のために作出され、ハワラ族が家畜と共に用いました。サベという異名はアラビア語でライオンを意味し、その勇敢さを表しています。現在は純血種が減少し絶滅危惧にありますが、エジプトケネル連盟が認定し保存活動が進んでいます。エジプトの農村部で今も伝統的に活躍中です。",
   historyEn:
     "The Armant originates from Egypt, named after the town of Armant. It is believed to descend from Briards brought by Napoleon's troops, used by the Hawara tribe for herding and guarding livestock. Known as Sabe meaning lion in Arabic for its bravery, the breed faces endangerment from crossbreeding. Recognized by the Egyptian Kennel Federation, preservation efforts continue, with ongoing use in rural Egyptian farming.",
   featuresJa:

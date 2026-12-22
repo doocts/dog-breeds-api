@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Pungsan Dog originated in Kimhyonggwon County (formerly Pungsan County), North Korea. Developed during the Joseon Dynasty for hunting large game like tigers, bears, and boars. Adapted to mountainous harsh climates. Designated a North Korean national monument in 1956 and national dog in 2014. Used in Russia for hunting. Recognized as a national symbol during Japanese colonial period. Recently gifted between leaders. Preservation continues mainly in North Korea.",
   featuresJa:
-    "豊山犬は筋肉質で運動神経に優れた中大型犬。オスは肩高60-65cm、メス50-60cm、体重20-30kg程度。丸い頭部に短い吻、立ち耳、背中でカールする長い尾が特徴です。被毛は白や黄白色の厚い二重コートで、寒冷地に適応。直立した強靭な脚で山岳を駆け巡ります。スパitzタイプの狼のような顔立ちを持ち、鋭いアーモンド形の目が印象的。勇敢さと持久力が狩猟に活かされます。",
+    "豊山犬は筋肉質で運動神経に優れた中大型犬。オスは肩高60-65cm、メス50-60cm、体重20-30kg程度。丸い頭部に短い吻、立ち耳、背中でカールする長い尾が特徴です。被毛は白や黄白色の厚い二重コートで、寒冷地に適応。直立した強靭な脚で山岳を駆け巡ります。スピッツタイプの狼のような顔立ちを持ち、鋭いアーモンド形の目が印象的。勇敢さと持久力が狩猟に活かされます。",
   featuresEn:
     "Pungsan Dogs are muscular medium-to-large dogs. Males 60-65 cm at shoulder, females 50-60 cm, weight 20-30 kg. Round head with short muzzle, prick ears, long tail curled over back. Thick double coat in white or yellowish-white, suited to cold climates. Straight, strong legs for mountainous terrain. Spitz-type wolf-like face with almond-shaped dark eyes. Bravery and endurance ideal for hunting.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "cream", "yellow"],
   eyeSlugs: ["brown", "black"],
   patternSlugs: ["solid"],

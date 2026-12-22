@@ -13,7 +13,7 @@ export default {
   descriptionEn:
     "The Russian Harlequin Hound is a rare scenthound originating from Russia, developed by crossing Russian Hounds with English Foxhounds. Excelling at tracking red game like foxes and wolves, this breed is friendly and sociable with people and other dogs. However, their strong prey drive and high energy levels make them unsuitable for apartment living, requiring ample space and exercise. Their short, dense coat is low-maintenance, but regular ear cleaning is essential for their pendant ears. Ideal for experienced owners seeking an active, loyal companion.",
   historyJa:
-    "ロシアン・ハーレクイン・ハウンドの歴史は、ロシアン・ハウンドに遡ります。ロシアン・ハウンドは18世紀頃から存在し、ボルゾイと共にキツネやオオカミを狩るために用いられました。19世紀後半から20世紀初頭にかけて、イングリッシュ・フォックスハウンドを交配し、現在の姿が形成されました。当初はアングロ＝ロシアン・ハウンドと呼ばれ、1925年にロシアン・ハウンドのスタンダードが確立された後、1951年に現在の名前に改称されました。主にロシア国内で狩猟犬として活躍し、モスクワ猟師漁師協会などで展示されることもあります。主な育種家としてS.M.グlebov、P.A.ベレズニコフ、I.L.クラマレンコが知られています。ロシアには、輸入されたフォックスハウンドと土着の猟犬を交配した、ブラック・アンド・フォーン・ロシアン・ハウンドと呼ばれる猟犬の記録もあります。",
+    "ロシアン・ハーレクイン・ハウンドの歴史は、ロシアン・ハウンドに遡ります。ロシアン・ハウンドは18世紀頃から存在し、ボルゾイと共にキツネやオオカミを狩るために用いられました。19世紀後半から20世紀初頭にかけて、イングリッシュ・フォックスハウンドを交配し、現在の姿が形成されました。当初はアングロ＝ロシアン・ハウンドと呼ばれ、1925年にロシアン・ハウンドのスタンダードが確立された後、1951年に現在の名前に改称されました。主にロシア国内で狩猟犬として活躍し、モスクワ猟師漁師協会などで展示されることもあります。主な育種家としてS.M.グレボフ、P.A.ベレズニコフ、I.L.クラマレンコが知られています。ロシアには、輸入されたフォックスハウンドと土着の猟犬を交配した、ブラック・アンド・フォーン・ロシアン・ハウンドと呼ばれる猟犬の記録もあります。",
   historyEn:
     "The history of the Russian Harlequin Hound traces back to the Russian Hound, used since the 18th century alongside Borzois for hunting foxes and wolves. In the late 19th to early 20th century, crosses with English Foxhounds created the breed. Initially called Anglo-Russian Hound, the first Russian Hound standard was set in 1925, and it was renamed in 1951. Primarily used for hunting in Russia, it appears at events like those of the Moscow Society of Hunters and Fishermen. Key breeders include S.M. Glebov, P.A. Bereznikov, and I.L. Kramarenko. Records also mention the Black-and-Fawn Russian Hound, a Russian pack hound bred from imported foxhounds and local hounds.",
   featuresJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "black", "tan"],
   eyeSlugs: ["other"],
   patternSlugs: ["tricolor"],

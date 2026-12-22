@@ -38,7 +38,7 @@ export default {
   traitsEn:
     "Inheriting a terrier temperament, the Affenpinscher is a brave and confident dog. It is highly curious and always interested in its surroundings. Towards its family, however, it is deeply affectionate and very loyal. With a playful and cheerful side, it enjoys entertaining its loved ones. The Affenpinscher is quick to react to strangers or strange noises and will bravely confront them, making it an excellent watchdog. While intelligent and a quick learner, it can sometimes display a stubborn and independent streak. Therefore, early socialization and consistent, positive training are important.",
   healthJa:
-    "アーフェンピンシャーは、全体的に見ると比較的健康な犬種ですが、注意すべきいくつかの遺伝的疾患があります。英国の調査によると、平均寿命は9.3年と報告されています。小型犬に共通してみられる膝蓋骨脱臼（パテラ）は、特に知られている懸念事項です。その他、股関節形成不全、気管虚脱、そして白内障などの眼の病気にも配慮が必要です。シリンゴomyelia（脊髄空洞症）も新たな懸念として浮上しています。愛犬の健康を維持するためには、定期的な健康診断と、年齢や体調に合わせたバランスの良い食事が不可欠です。日々のケアを通して、健康状態を注意深く見守ってあげてください。",
+    "アーフェンピンシャーは、全体的に見ると比較的健康な犬種ですが、注意すべきいくつかの遺伝的疾患があります。英国の調査によると、平均寿命は9.3年と報告されています。小型犬に共通してみられる膝蓋骨脱臼（パテラ）は、特に知られている懸念事項です。その他、股関節形成不全、気管虚脱、そして白内障などの眼の病気にも配慮が必要です。脊髄空洞症（シリンゴミエリア）も新たな懸念として浮上しています。愛犬の健康を維持するためには、定期的な健康診断と、年齢や体調に合わせたバランスの良い食事が不可欠です。日々のケアを通して、健康状態を注意深く見守ってあげてください。",
   healthEn:
     "The Affenpinscher is a generally robust breed, but like all dogs, it is prone to certain health issues. A UK study found the breed's median life expectancy to be 9.3 years. Common concerns for small breeds that can affect the Affenpinscher include patellar luxation (dislocated kneecap) and collapsed trachea. Owners should also be aware of potential hip dysplasia, cataracts, and respiratory problems in hot weather. An emerging concern within the breed is syringomyelia. Regular veterinary check-ups and a balanced diet are essential for maintaining their health and monitoring for any potential conditions throughout their life.",
   notesJa:
@@ -81,5 +81,5 @@ export default {
   unitedKennelClubSlug: "companion-dog",
   japanKennelClubSlug: "group-2-pinscher-and-schnauzer-molossoid-swiss-mountain-dogs",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
 };

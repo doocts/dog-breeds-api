@@ -14,7 +14,7 @@ export default {
   descriptionEn:
     "The Border Collie is a highly intelligent and energetic medium-sized dog originally bred for herding. Known for agility, balance, and durability, it excels as a companion for active families. It requires ample exercise and mental stimulation to thrive. Providing jobs like agility or herding games prevents boredom. Loyal and devoted, with proper care it enjoys a long, healthy life.",
   historyJa:
-    "ボーダー・コリーはイギリス、イングランドとスコットランドの国境地帯で生まれました。伝統的な牧羊犬から発展し、羊の群れを巧みに管理する能力で知られています。過酷な環境で働くために選抜され、その知性とスタミナが評価されてきました。現代ではドッグスポーツで活躍し、羊dogトライアルやアジリティ競技で優れた成績を収めています。1976年にケネルクラブで正式に認められ、作業犬からペットへも広がりました。原産地の厳しい気候がこの犬種の耐久力を育みました。",
+    "ボーダー・コリーはイギリス、イングランドとスコットランドの国境地帯で生まれました。伝統的な牧羊犬から発展し、羊の群れを巧みに管理する能力で知られています。過酷な環境で働くために選抜され、その知性とスタミナが評価されてきました。現代ではドッグスポーツで活躍し、シープドッグ・トライアルやアジリティ競技で優れた成績を収めています。1976年にケネルクラブで正式に認められ、作業犬からペットへも広がりました。原産地の厳しい気候がこの犬種の耐久力を育みました。",
   historyEn:
     "The Border Collie originated in the border region between England and Scotland in the UK, descending from traditional sheepdogs. Bred for herding in harsh conditions, it was selected for intelligence and stamina. Today it excels in dog sports like sheepdog trials and agility. First recognized by the Kennel Club in 1976, it has transitioned from working dog to popular pet.",
   featuresJa:
@@ -56,7 +56,7 @@ export default {
   newZealandKennelClubSlug: "working",
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "blue", "brown", "red", "tan", "white"],
   eyeSlugs: ["brown", "blue"],
   patternSlugs: ["solid", "tan", "tricolor", "merle"],

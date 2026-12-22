@@ -21,7 +21,7 @@ export default {
   featuresEn:
     "Medium-sized dog, 46-60cm at shoulder, 20-28kg. Red or reddish-brown coat often with black mask, chest markings, or white paws. Double coat for weather resistance, nearly square muscular build. Ears erect or tipped, natural tail. Sharp eyes and agile appearance suited for endurance work.",
   traitsJa:
-    "非常に働き者で、素早い理解力と強いハerding本能を持ちます。忠実で家族を守る警戒心が強く、知的なパートナーとして信頼できます。活発で長時間の運動を好み、精神的刺激が欠かせません。独立心が強いため、確かなリーダーシップと一貫した訓練が必要です。社会化により友好的になりますが、本能的に家畜や家族を管理しようとします。",
+    "非常に働き者で、素早い理解力と強い牧羊本能を持ちます。忠実で家族を守る警戒心が強く、知的なパートナーとして信頼できます。活発で長時間の運動を好み、精神的刺激が欠かせません。独立心が強いため、確かなリーダーシップと一貫した訓練が必要です。社会化により友好的になりますが、本能的に家畜や家族を管理しようとします。",
   traitsEn:
     "Highly energetic with quick intelligence and strong herding instinct. Loyal and protective of family, reliable working partner. Requires extensive exercise and mental challenges. Independent nature demands firm, consistent leadership and training. Proper socialization fosters friendliness while retaining vigilant traits.",
   healthJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["red", "brown", "black", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan", "mask"],
