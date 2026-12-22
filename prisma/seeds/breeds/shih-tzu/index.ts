@@ -18,9 +18,9 @@ export default {
   historyEn:
     "The Shih Tzu has ancient origins in Tibet, believed to have been developed from crosses between the Pekingese and Lhasa Apso. Cherished by Chinese royalty as far back as the Ming Dynasty, they were so prized that for years the Chinese refused to sell or trade them. During the Qing Dynasty, the Dowager Empress Cixi was particularly fond of the breed and oversaw a dedicated breeding program. The dogs were nearly wiped out during the Chinese Communist Revolution, and all present-day Shih Tzus descend from just 13 dogs that were imported to Europe between 1928 and 1952. The breed was recognized by the UK's Kennel Club in 1940 and the American Kennel Club in 1969, and it remains a popular companion today.",
   featuresJa:
-    "シー・ズーは頑丈でコンパクトな体型で、体長が体高よりやや長いです。丸い頭部に大きな暗褐色の目、短い鼻先、そして犬種標準で求められる下顎突出が特徴です。かつての北京ケネルクラブの標準書には「頭はライオン、体はクマ、足はラクダ、尾は羽ほうき」と詩的に表現されていました。柔らかく長いダブルコートはシルキーな質感で、多様な毛色が認められます。垂れ耳は長い毛に覆われ、豊かな飾り毛のある尾は背中に向かってカールします。歩様は優雅で自信に満ち、菊の花のような顔周りの毛並みが魅力的です。",
+    "シー・ズーは頑丈でコンパクトな体型で、体長が体高よりやや長いです。丸い頭部に大きな暗褐色の目、短い鼻先、そして犬種標準で求められる下顎突出が特徴です。かつての北京ケネルクラブの標準書には「頭はライオン、体はクマ、足はラクダ、尾は羽ほうき」と詩的に表現されていました。被毛は、長く密でシルキーな上毛と、ほどほどの量の下毛からなるダブルコートで、多様な毛色が認められます。垂れ耳は長い毛に覆われ、豊かな飾り毛のある尾は背中に向かってカールします。歩様は優雅で自信に満ち、菊の花のような顔周りの毛並みが魅力的です。",
   featuresEn:
-    "The Shih Tzu has a sturdy, compact body slightly longer than it is tall. Its round head features large, dark brown eyes, a short muzzle, and a characteristic underbite, which is required by the breed standard. An old Beijing Kennel Club standard poetically described the ideal dog as having a 'lion head, bear body, camel feet, and a feather-duster tail.' The soft, long double coat is silky and comes in many colors. Drop ears are covered in long hair, and the heavily plumed tail curls over the back. Its gait is proud and elegant, with chrysanthemum-like facial hair.",
+    "The Shih Tzu has a sturdy, compact body slightly longer than it is tall. Its round head features large, dark brown eyes, a short muzzle, and a characteristic underbite, which is required by the breed standard. An old Beijing Kennel Club standard poetically described the ideal dog as having a 'lion head, bear body, camel feet, and a feather-duster tail.' The double coat pairs a long, dense, silky outer coat with a moderate undercoat, and comes in many colors. Drop ears are covered in long hair, and the heavily plumed tail curls over the back. Its gait is proud and elegant, with chrysanthemum-like facial hair.",
   traitsJa:
     "シー・ズーは愛情深く社交的な性格で、家族に寄り添うことを強く望みます。穏やかで遊び好きですが、頑固でプライドが高い一面もあり、根気強いしつけが必要です。時には癇癪を起こすこともあります。子供や他のペットとも良好な関係を築きやすく、警戒心が低いため見知らぬ人にもすぐに懐きます。一方で、一人でいるのは苦手です。知能が高く、陽気で活発な面も持ち合わせており、抱っこを好みリラックスした時間を楽しむ忠実なコンパニオンです。",
   traitsEn:
@@ -78,7 +78,7 @@ export default {
     "allergies",
   ],
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["gold", "brown", "black", "silver", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor", "tricolor"],
