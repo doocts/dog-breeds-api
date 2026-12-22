@@ -5,8 +5,8 @@ export default {
   slug: "shetland-sheepdog",
   minHeight: 33,
   maxHeight: 39.5,
-  minWeight: 6,
-  maxWeight: 7,
+  minWeight: 6.8,
+  maxWeight: 11.3,
   sizeSlug: "small",
   kennelClubSizeSlug: "small",
   descriptionJa:
