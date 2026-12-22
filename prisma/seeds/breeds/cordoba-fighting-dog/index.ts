@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Córdoba Fighting Dog originated in Córdoba, Argentina from crossbreeding old Spanish mastiff types with Bulldogs and Bull Terriers. Known as Viejo Perro de Pelea Cordobés, it was bred for dogfighting into the early 20th century. Its extreme aggression made breeding challenging, even during mating. It went extinct after Argentina banned dogfighting in 1954 via Law 14.346. Dr. Antonio Nores Martínez used surviving specimens as the foundation for the Dogo Argentino.",
   featuresJa:
-    "コルドバ・ドッグは筋肉質で引き締まった体躯を持ち、体高約60〜65cm、体重40〜45kgの大型犬です。短く滑らかな被毛は白が主流で、稀にふわんやブリンドル模様が見られます。広い胸板、強靭な顎、厚い皮膚が闘犬らしい印象を与えます。通常耳は断耳され、尾もドックテールが一般的。ボクサーとマスティフを交えたようなバランスの取れたシルエットで、敏捷性とパワーを兼ね備えていました。",
+    "コルドバ・ドッグは筋肉質で引き締まった体躯を持ち、体高約60〜65cm、体重40〜45kgの大型犬です。短く滑らかな被毛は白が主流で、稀にフォーンやブリンドル模様が見られます。広い胸板、強靭な顎、厚い皮膚が闘犬らしい印象を与えます。通常耳は断耳され、尾もドックテールが一般的。ボクサーとマスティフを交えたようなバランスの取れたシルエットで、敏捷性とパワーを兼ね備えていました。",
   featuresEn:
     "The Córdoba Fighting Dog had a lean, muscular build with height around 60-65 cm and weight 40-45 kg as a large dog. Short, smooth coat primarily white, occasionally fawn, brindle, or with small markings. Broad chest, powerful jaws, thick skin, and cropped ears for fighting. Tail often docked. Resembled a Boxer-Mastiff cross with a rectangular silhouette balancing agility and strength.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["white", "fawn", "other"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "brindle"],

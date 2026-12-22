@@ -18,7 +18,7 @@ export default {
   historyEn:
     "The Pug's ancestor, known as the Lo-Sze in ancient China, was a prized companion of emperors. They were brought to Europe in the 16th century by the Dutch East India Company and became the official dog of the Dutch House of Orange. A Pug named Pompey famously saved Prince William of Orange from assassins in 1572. The breed arrived in England in 1688 with William III and Mary II, where it may have been crossed with the old-type King Charles Spaniel. The English painter William Hogarth was a devoted owner, famously including his Pug, Trump, in a self-portrait. Today, they are beloved companion dogs worldwide.",
   featuresJa:
-    "パグの体型はスクエアでコンパクト、がっしりした筋肉質の体躯が特徴です。頭部は大きく丸く、短い鼻と深いしわが印象的。額の縦しわは王子マークと呼ばれます。目は大きく突出し、耳はボタン耳かローズ耳。尾は腰の上にきつく巻き付き、脚は短く直立。被毛は短く滑らかで光沢があり、ふわん、アプリコット、シルバー、黒の単色のみ。マズルは短く平たく、独特のいびきや息遣いが個性。体高25～33cm、体重6～8kgの小型犬です。暑さに弱く、運動は控えめに。",
+    "パグの体型はスクエアでコンパクト、がっしりした筋肉質の体躯が特徴です。頭部は大きく丸く、短い鼻と深いしわが印象的。額の縦しわは王子マークと呼ばれます。目は大きく突出し、耳はボタン耳かローズ耳。尾は腰の上にきつく巻き付き、脚は短く直立。被毛は短く滑らかで光沢があり、フォーン、アプリコット、シルバー、黒の単色のみ。マズルは短く平たく、独特のいびきや息遣いが個性。体高25～33cm、体重6～8kgの小型犬です。暑さに弱く、運動は控えめに。",
   featuresEn:
     "Pugs have a square, compact, muscular build. The head is large and round with a short, blunt muzzle and deep wrinkles; the forehead wrinkle is called the 'prince mark.' Eyes are prominent and dark, ears are button or rose-shaped. The tail curls tightly over the hip, legs are short and straight. Coat is short, smooth, glossy: fawn, apricot fawn, silver fawn, or black. Height 25-33 cm (10-13 inches), weight 6-8 kg (14-18 lbs). Short muzzle leads to snoring and snorting. Sensitive to heat, moderate exercise needed.",
   traitsJa:

@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Lupo Italiano's history began in 1966 when Mario Messi received a puppy named 'Zorro,' born from a wild female Italian wolf and a trained German Shepherd. Subsequent crosses with German Shepherds established the breed, combining wolf physicality with canine intelligence. Officially recognized by the Italian Ministry of Agriculture in 1988, it is managed by AAALI, prohibiting sales and leasing only to police and rescue organizations. Wolf content is estimated at 30-35%, though genetic studies debate this, yet it is highly valued as a working dog.",
   featuresJa:
-    "ルーポ・イタリアーノは肩高58-68cm、体重40-50kgの筋肉質な超大型犬です。狼のような細長い吻部、強靭な顎、黄金色の斜めな目立ち耳が特徴。灰色主体の厚い中長毛に、ふわんやベージュ、黒のマークが入ります。胸部は広く背中は低すぎず、軽やかな歩様を示します。最大70km/hの速度で走行可能とされ、頑強な体躯は山岳地帯に適します。活発で誇り高く、野生的な優雅さを湛えています。",
+    "ルーポ・イタリアーノは肩高58-68cm、体重40-50kgの筋肉質な超大型犬です。狼のような細長い吻部、強靭な顎、黄金色の斜めな目立ち耳が特徴。灰色主体の厚い中長毛に、フォーンやベージュ、黒のマークが入ります。胸部は広く背中は低すぎず、軽やかな歩様を示します。最大70km/hの速度で走行可能とされ、頑強な体躯は山岳地帯に適します。活発で誇り高く、野生的な優雅さを湛えています。",
   featuresEn:
     "The Lupo Italiano is a muscular giant dog standing 58-68cm at the shoulder and weighing 40-50kg. It features a wolf-like elongated muzzle, powerful jaws, oblique golden eyes, and medium erect ears. Predominantly gray with thick medium-length wavy topcoat and undercoat, marked in fawn, beige, or black. Broad chest, not overly low back, and light gait. Capable of speeds up to 70km/h, its robust build suits rugged terrain with lively, proud, and wild elegance.",
   traitsJa:
