@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The history of the Old Pug traces back to ancient China around 400 BC as a companion dog in imperial courts. In the 16th century, Dutch traders brought it to Europe, with a famous tale of saving the Prince of Orange's life. Known as Dutch Pug in the 1800s, it gained fame when William III introduced it to England. Photos from the 1880s-90s show the ideal pre-extreme brachycephalic form, valued today as pug ancestry.",
   featuresJa:
-    "オールド・パグは、現代パグより長い吻と自然なしわが特徴の短毛犬です。コンパクトで頑丈な体型にカールした尾を持ち、黒やふわん色などの被毛が見られます。顔は平面的ですが呼吸がしやすく、目が大きく愛らしい表情を湛えています。小柄ながら活発で、室内向きの体格です。19世紀の写真のように、健康的でバランスの取れたプロポーションが魅力。毛並みは滑らかで手入れが簡単です。",
+    "オールド・パグは、現代パグより長い吻と自然なしわが特徴の短毛犬です。コンパクトで頑丈な体型にカールした尾を持ち、黒やフォーンなどの被毛が見られます。顔は平面的ですが呼吸がしやすく、目が大きく愛らしい表情を湛えています。小柄ながら活発で、室内向きの体格です。19世紀の写真のように、健康的でバランスの取れたプロポーションが魅力。毛並みは滑らかで手入れが簡単です。",
   featuresEn:
     "The Old Pug features a longer muzzle than modern pugs with natural wrinkles and a short coat. It has a compact, sturdy build with a curled tail, in colors like black or fawn. The face is somewhat flat but allows better breathing, with large expressive eyes. Small yet lively, suited for indoors. 19th-century photos highlight its balanced, healthy proportions. Smooth coat requires minimal grooming.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "fawn", "silver", "tan"],
   eyeSlugs: ["brown", "black"],
   patternSlugs: ["solid"],
