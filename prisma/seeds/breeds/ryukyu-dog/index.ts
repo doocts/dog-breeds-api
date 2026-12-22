@@ -9,17 +9,17 @@ export default {
   maxWeight: 20,
   sizeSlug: "medium",
   descriptionJa:
-    "琉球犬は沖縄原産の希少な中型犬です。かつてはイノシシ狩りに活躍した狩猟犬で、静かで勇敢な性格が特徴。第二次世界大戦で激減し一時は15匹程度まで減少しましたが、保存会による保護活動で復活の兆しを見せています。短毛または長毛の被毛を持ち、赤虎、黒虎、白虎、黒、白、胡麻、象牙、肝臓色、赤などの多彩な色合いが魅力。敏捷性と持久力に優れ、家族には忠実ですが見知らぬ人には警戒心が強い傾向があります。健康面では日本犬特有の丈夫さを持ちつつ、近親交配によるリスクに注意が必要です。適切な訓練で愛玩犬としても優れたパートナーとなります。",
+    "琉球犬は沖縄原産の希少な中型犬です。かつてはイノシシ狩りに活躍した狩猟犬で、静かで勇敢な性格が特徴。第二次世界大戦で激減し一時は15匹程度まで減少しましたが、保存会による保護活動で復活の兆しを見せています。短毛または長毛の被毛を持ち、毛色は赤虎、黒虎、白虎の虎毛と赤が基本で、黒、白、胡麻も見られます。敏捷性と持久力に優れ、家族には忠実ですが見知らぬ人には警戒心が強い傾向があります。健康面では日本犬特有の丈夫さを持ちつつ、近親交配によるリスクに注意が必要です。適切な訓練で愛玩犬としても優れたパートナーとなります。",
   descriptionEn:
-    "The Ryukyu dog is a rare medium-sized breed native to Okinawa, Japan. Originally used for hunting wild boar, it is known for its quiet and brave nature. The population dropped dramatically during World War II to as few as 15 dogs but has been preserved through dedicated efforts by preservation societies. It has short or long coats in colors like red brindle, black brindle, white brindle, black, white, sesame, ivory, liver, and red. Agile and enduring, it is loyal to family but wary of strangers. Generally healthy like other Japanese breeds, it requires attention to inbreeding risks. With proper training, it makes an excellent companion.",
+    "The Ryukyu dog is a rare medium-sized breed native to Okinawa, Japan. Originally used for hunting wild boar, it is known for its quiet and brave nature. The population dropped dramatically during World War II to as few as 15 dogs but has been preserved through dedicated efforts by preservation societies. It has a short or long coat; the main colors are red, black and white brindle and solid red, with black, white and sesame also seen. Agile and enduring, it is loyal to family but wary of strangers. Generally healthy like other Japanese breeds, it requires attention to inbreeding risks. With proper training, it makes an excellent companion.",
   historyJa:
     "琉球犬は縄文時代に遡る古い血統を持つ沖縄の在来犬です。山岳狩猟犬の系統で、沖縄本島や石垣島でイノシシや野鳥を追う狩猟に用いられてきました。第二次世界大戦の戦闘と食糧難でほぼ絶滅し、1980年代にはわずか15匹程度にまで減少。しかし、1990年に琉球犬保存会が発足し、保護活動が本格化。1995年には沖縄県の天然記念物に指定されました。現在も数は少なく400頭前後ですが、純血保全の努力が続けられています。北海道犬と遺伝的に近い縄文犬の特徴を色濃く残す貴重な存在です。",
   historyEn:
     "The Ryukyu dog traces its lineage to ancient Jomon-era dogs in Okinawa. Descended from mountain hunting dogs, it was used to track wild boar and birds on Okinawa and Ishigaki Island. World War II battles and food shortages nearly wiped it out, reducing numbers to about 15 in the 1980s. The Ryukyu Inu Preservation Society formed in 1990, and it was designated a natural monument of Okinawa Prefecture in 1995. With around 400 purebreds remaining, preservation efforts continue. It shares genetic similarities with the Hokkaido dog, retaining primitive Jomon traits.",
   featuresJa:
-    "琉球犬は中型犬で、体高オス46〜50cm、メス43〜47cm、体重13〜20kg程度の筋肉質な体躯を持ちます。被毛は短毛・長毛の単毛または二重被毛で、赤虎（あか虎）、黒虎（くろ虎）、白虎（しろ虎）、黒（くろ）、白（しろ）、胡麻（ごま）、象牙、肝臓色、赤（あか）などの色が認められます。頭部は広く、鼻吻は短く、耳は小さな三角形で広く開いた立ち耳。尾は直立型が多く、胸は深く前肢が発達。全体にシャープで賢そうな印象を与えます。敏捷で持久力があり、嗅覚の鋭い優れた猟犬です。",
+    "琉球犬は中型犬で、体高オス46〜50cm、メス43〜47cm、体重13〜20kg程度の筋肉質な体躯を持ちます。被毛は短毛・長毛の単毛または二重被毛で、赤虎（アカトゥラー）、黒虎（クロトゥラー）、白虎（シロトゥラー）と赤（アカイン）が基本の色で、黒、白、胡麻も見られます。頭部は広く、鼻吻は短く、耳は小さな三角形で広く開いた立ち耳。尾は背の上で前に倒れる差し尾が多く（半巻きの尾もいます）、胸は深く前肢が発達。全体にシャープで賢そうな印象を与えます。敏捷で持久力があり、嗅覚の鋭い優れた猟犬です。",
   featuresEn:
-    "The Ryukyu dog is a medium-sized breed with males 46-50 cm tall and females 43-47 cm at the shoulder, weighing 13-20 kg with a muscular build. Coat is short or long, single or double-layered, in colors including red brindle (aka-tora), black brindle (kuro-tora), white brindle (shiro-tora), black (kuro), white (shiro), sesame (goma), ivory, liver, and red (aka). It has a broad head, short muzzle, small triangular prick ears set wide apart, and often a straight-up tail. Deep chest and well-developed forelegs give a sharp, intelligent appearance. Agile, enduring, and with acute sense of smell, it excels as a hunting dog.",
+    "The Ryukyu dog is a medium-sized breed with males 46-50 cm tall and females 43-47 cm at the shoulder, weighing 13-20 kg with a muscular build. Coat is short or long, single or double-layered, with red brindle (aka-tora), black brindle (kuro-tora), white brindle (shiro-tora) and red (akain) as the main colors, and black, white and sesame also seen. It has a broad head, short muzzle, small triangular prick ears set wide apart, and usually a sickle tail (sashio) carried over the back, sometimes half-curled. Deep chest and well-developed forelegs give a sharp, intelligent appearance. Agile, enduring, and with acute sense of smell, it excels as a hunting dog.",
   traitsJa:
     "琉球犬は静かで勇敢、群れでも単独でも狩猟できる賢い犬です。家族には忠実で遊び好き、子供とも良好に接しますが、高い獲物追い本能から小動物には注意が必要。独立心が強く自己判断力がありますが、早期社会化と忍耐強い訓練で従順になります。脱走上手で木登りも可能、精神的・身体的刺激を多く与えることが大切。吠え癖が少なく、落ち着いた気質からセラピードッグとしての可能性も指摘されています。番犬としても優れ、見知らぬ人には警戒します。",
   traitsEn:
@@ -38,7 +38,7 @@ export default {
   roleSlug: "hunt",
   coatSlug: "short",
   earSlugs: ["prick"],
-  tailSlugs: ["straight"],
+  tailSlugs: ["sickle", "curl"],
   bodySlug: "square",
   headSlug: "mesocephalic",
   legSlug: "moderate",
@@ -54,8 +54,8 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
-  colorSlugs: ["black", "red", "white", "other"],
+  updatedAt: "2026-12-22",
+  colorSlugs: ["red", "black", "white", "sesame"],
   eyeSlugs: ["other"],
   patternSlugs: ["brindle"],
   japanKennelClubSlug: null,
