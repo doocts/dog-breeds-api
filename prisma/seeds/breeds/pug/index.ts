@@ -10,7 +10,7 @@ export default {
   sizeSlug: "small",
   kennelClubSizeSlug: "small",
   descriptionJa:
-    "パグは中国原産の小型犬で、しわくちゃの顔と短い鼻、巻き尾が特徴的な愛玩犬です。愛情深く社交的で、家族の一員として常にそばにいたいと願います。コンパクトな体躯ながら筋肉質でがっしりしており、短毛の滑らかな被毛は手入れが簡単。ふわん色や黒などの被毛色が魅力的です。ただし短頭種特有の呼吸器問題や眼のトラブルに注意が必要です。穏やかな性格から初心者にもおすすめの犬種。毎日の短い散歩と遊びで十分満足します。室内飼いに適し、子供や他のペットとも仲良くできます。適正な体重管理が健康維持の鍵です。",
+    "パグは中国原産の小型犬で、しわくちゃの顔と短い鼻、巻き尾が特徴的な愛玩犬です。愛情深く社交的で、家族の一員として常にそばにいたいと願います。コンパクトな体躯ながら筋肉質でがっしりしており、短毛の滑らかな被毛は手入れが簡単。フォーンや黒などの被毛色が魅力的です。ただし短頭種特有の呼吸器問題や眼のトラブルに注意が必要です。穏やかな性格から初心者にもおすすめの犬種。毎日の短い散歩と遊びで十分満足します。室内飼いに適し、子供や他のペットとも仲良くできます。適正な体重管理が健康維持の鍵です。",
   descriptionEn:
     "The Pug is a small dog breed originating from China, characterized by its wrinkled face, short muzzle, and curled tail. Affectionate and sociable, they thrive as family companions always wanting to be close. Despite their compact build, they are muscular and sturdy with a smooth, short coat that's easy to maintain. Coat colors include fawn, apricot, silver, and black. As a brachycephalic breed, they are prone to respiratory issues and eye problems. Their even-tempered nature makes them suitable for beginners. Short daily walks and play suffice for exercise. Ideal for indoor living, they get along well with children and other pets. Proper weight management is key to their health.",
   historyJa:
@@ -55,7 +55,7 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "silver", "black", "apricot-fawn", "silver-fawn"],
   eyeSlugs: ["black"],
   patternSlugs: ["solid", "mask"],
@@ -79,5 +79,6 @@ export default {
     "intervertebral-disc-disease",
     "necrotizing-meningoencephalitis",
     "stenotic-nares",
+    "brachycephalic-obstructive-airway-syndrome",
   ],
 };
