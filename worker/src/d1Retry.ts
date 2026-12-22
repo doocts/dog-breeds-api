@@ -5,14 +5,22 @@
  * Only that error is retried: a bad query or a missing table fails the same way every time.
  */
 
-/** The message D1 gives when it sheds load ("D1 DB is overloaded. Requests queued for too long."). */
+/**
+ * The start of the messages D1 gives when it sheds load ("D1 DB is overloaded. Requests queued for
+ * too long." and "... Too many resources consumed within a 10 second window.").
+ */
 const OVERLOADED = "D1 DB is overloaded";
 
 /** Attempts in all, the first included. */
-const MAX_ATTEMPTS = 3;
+const MAX_ATTEMPTS = 4;
 
-/** Waits before the 2nd and 3rd attempt; each is stretched by up to half again so retries spread out. */
-const BACKOFF_MS = [100, 400];
+/**
+ * Waits before the 2nd to 4th attempt; each is stretched by up to half again so retries spread
+ * out. D1 counts its limit over a 10-second window, so retries packed into a second only add to
+ * the same window; these reach across most of it and, at 5.5 to 8.3 seconds in all, still end
+ * well inside a 15-second client timeout.
+ */
+const BACKOFF_MS = [500, 1_500, 3_500];
 
 /** Whether a text (an error message, or a whole logged report) mentions the overload. */
 export function mentionsOverload(text: string): boolean {
