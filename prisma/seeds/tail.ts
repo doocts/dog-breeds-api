@@ -129,10 +129,11 @@ export const tails = [
   },
   {
     nameEn: "Otter Tail",
-    nameJa: "オタータイル",
+    nameJa: "オッター・テール",
     slug: "otter",
     descriptionJa: "カワウソの尾の形状。太くて広がった尾を持つ犬種が該当する。",
-    descriptionEn: '"Tail that resembles the tail of an otter',
+    descriptionEn:
+      "Tail that resembles the tail of an otter: thick at the base and tapering toward the tip. Seen in dog breeds with a thick, round tail.",
   },
   {
     nameEn: "Pot Hook Tail",
