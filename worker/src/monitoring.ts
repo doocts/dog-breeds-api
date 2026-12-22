@@ -39,11 +39,17 @@ export function sentryOptions(bindings: MonitoringBindings): CloudflareOptions {
     // The resolvers log { context, error }; at the default depth of 3 the error inside the
     // console arguments is cut to "[PrismaClientKnownRequestError]" and its message is lost.
     normalizeDepth: 5,
+    // A caller that hangs up before the answer (a page left, a server render that dropped a
+    // prefetch) is not a fault of the API, and at real traffic it buries the errors that are.
+    ignoreErrors: [CLIENT_DISCONNECTED],
     beforeSend: groupOverloads,
     // Breadcrumbs would carry every console line and every request the Worker made.
     beforeBreadcrumb: () => null,
   };
 }
+
+/** The message workerd gives a request whose caller has gone away. */
+const CLIENT_DISCONNECTED = /The client has disconnected/;
 
 /** One Sentry issue for every report of an overloaded D1, whichever route it was logged by. */
 export const D1_OVERLOADED_FINGERPRINT = ["d1-overloaded"];
