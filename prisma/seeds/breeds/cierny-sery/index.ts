@@ -13,7 +13,7 @@ export default {
   descriptionEn:
     "The Cierny Sery is a large working dog breed from Slovakia. Athletic and strong, it loves people and children, making it ideal for various tasks and as a family companion. Its black coat is distinctive, with a natural appearance and sturdy build. Sensitive by nature, it requires gentle training. Daily long exercise keeps it healthy and fulfilled.",
   historyJa:
-    "チェルニー・セリーは1980年代初頭にスロバキアで開発されました。主に家畜や人を守る番犬として作出され、アルトドイチェ・ヒュテフントやベルgianシェパード、スナウザーの血統が基盤です。ゲルマンシェパードに似ていますが、1980年代後半に独自の犬種として区別されました。狼のような外見を持ち、野生動物とも対峙できる強靭さを備えます。現在も希少で、主にスロバキアのクラブで登録されています。",
+    "チェルニー・セリーは1980年代初頭にスロバキアで開発されました。主に家畜や人を守る番犬として作出され、アルトドイチェ・ヒュテフントやベルジアン・シェパード・ドッグ、シュナウザーの血統が基盤です。ジャーマン・シェパード・ドッグに似ていますが、1980年代後半に独自の犬種として区別されました。狼のような外見を持ち、野生動物とも対峙できる強靭さを備えます。現在も希少で、主にスロバキアのクラブで登録されています。",
   historyEn:
     "The Cierny Sery was developed in Slovakia in the early 1980s primarily as a guarding dog for livestock and people. Its ancestry includes the Altdeutsche Hütehund, Belgian Shepherds, and Schnauzers. Similar to the German Shepherd, it was distinguished as a separate breed in the late 1980s. With wolf-like features, it can confront wild animals. Still rare, registered mainly by Slovakian clubs.",
   featuresJa:
@@ -29,7 +29,7 @@ export default {
   healthEn:
     "The Cierny Sery is generally healthy. Recommend OFA and CERF testing for skeletal and eye issues. Sheds massively 1-2 times yearly, needing daily grooming then. Apartment okay with exercise; inactive indoors. Lifespan 12-14 years. Balanced diet and strenuous activity ensure longevity.",
   notesJa:
-    "チェルニー・セリーは週1回の徹底的なグルーミングを要します。子犬数は約5頭。室内では落ち着き、屋外で活発に遊ぶのが好きです。主要ケネルクラブ未公認ながら、スロバキアで愛されています。ゲルマンやベルgianシェパードより穏やか。狼のような神秘的な美しさを持ちます。",
+    "チェルニー・セリーは週1回の徹底的なグルーミングを要します。子犬数は約5頭。室内では落ち着き、屋外で活発に遊ぶのが好きです。主要ケネルクラブ未公認ながら、スロバキアで愛されています。ジャーマン・シェパード・ドッグやベルジアン・シェパード・ドッグより穏やか。狼のような神秘的な美しさを持ちます。",
   notesEn:
     "Groom weekly; daily during shedding. Litter size about 5. Calm indoors, active outdoors. Not recognized by major kennel clubs but cherished in Slovakia. Softer than German or Belgian Shepherds. Wolf-like mysterious beauty.",
   countrySlug: "slovakia",
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "tan"],

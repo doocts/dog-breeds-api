@@ -35,7 +35,7 @@ export default {
     "Named from the Norwegian 'Lunde' (puffin) + 'Hund' (dog). An ancient breed used for seabird hunting, it now serves primarily as a companion since puffins are a protected species. In a modern application of its skills, the breed is being tested at a Norwegian airport to locate bird eggs, helping to prevent bird strikes with aircraft. Due to its rarity, acquisition through specialists is recommended.",
   countrySlug: "norway",
   originJa:
-    "ノルウェー北西部のロフォーテン諸島、特にヴァeroy（ヴァーロイ）島のモースタッドという孤立した村が原産地として知られています。この地域の険しい岩礁海岸で、パフィン猟に特化した犬として発展しました。",
+    "ノルウェー北西部のロフォーテン諸島、特にヴァーロイ島のモースタッドという孤立した村が原産地として知られています。この地域の険しい岩礁海岸で、パフィン猟に特化した犬として発展しました。",
   originEn:
     "Originates from the Lofoten archipelago in northwestern Norway, specifically from the isolated village of Mostad on the rocky island of Værøy. The breed was developed on these steep coastal cliffs to specialize in puffin hunting.",
   roleSlug: "hunt",
@@ -57,7 +57,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["other", "white", "black", "brown"],
   eyeSlugs: ["other", "brown", "red-brown"],
   patternSlugs: ["other", "tricolor", "solid"],

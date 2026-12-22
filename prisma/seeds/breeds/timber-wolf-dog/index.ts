@@ -9,7 +9,7 @@ export default {
   maxWeight: 39,
   sizeSlug: "large",
   descriptionJa:
-    "ティンバーウルフ・ドッグは、狼のような外見を持ちながら家庭犬としての気質を育種されたハイブリッド犬です。アルaskan MalamuteやSiberian Husky、German Shepherdとの交配が基盤となり、低い狼含量で狼風の魅力を保ちます。知能が高く忠実ですが、経験ある飼い主に適した特別な存在。適切なトレーニングと広い環境で、真のパートナーシップを築けます。",
+    "ティンバーウルフ・ドッグは、狼のような外見を持ちながら家庭犬としての気質を育種されたハイブリッド犬です。アラスカン・マラミュートやシベリアン・ハスキー、ジャーマン・シェパード・ドッグとの交配が基盤となり、低い狼含量で狼風の魅力を保ちます。知能が高く忠実ですが、経験ある飼い主に適した特別な存在。適切なトレーニングと広い環境で、真のパートナーシップを築けます。",
   descriptionEn:
     "The Timber-wolf Dog is a hybrid developed for a home pet temperament with a wolfy appearance, often called a wolf look-alike. Bred from mixes including Alaskan Malamute, Siberian Husky, German Shepherd, and low wolf content, it combines striking looks with trainability and loyalty. Suited for experienced owners providing ample exercise and socialization.",
   historyJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "brown", "silver", "white"],
   eyeSlugs: ["other", "brown"],
   patternSlugs: ["solid", "tan", "tricolor"],

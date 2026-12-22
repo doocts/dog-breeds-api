@@ -13,7 +13,7 @@ export default {
   descriptionEn:
     "The Bedouin Shepherd Dog is a breed valued by Bedouin tribes in the Middle East deserts for guarding livestock and camps. Alert and protective, it is docile with family while remaining wary of strangers. Retaining primitive pariah dog traits, it has excellent endurance suited to harsh environments. Short, dense coat in desert colors, agile and intelligent movements define its appeal. Wild populations persist today, preserving natural survival instincts.",
   historyJa:
-    "カナン・ドッグの祖先は中東の古代パリア犬で、ペルシャ帝国時代に遡るアシュケロンの犬の墓地からは、解剖学的に類似した骨が発見されています。伝承によれば、イスラエル人が離散した際に取り残された犬たちが野生化したとされます。近代犬種としての開発は1930年代、ルドルフina・メンゼル博士によって行われました。博士は半野生の犬を捕獲・飼いならし、選択的繁殖を開始。このプログラムは軍用犬を供給し、後には盲導犬や捜索救助犬としても活躍しました。今日では生息地の喪失や他犬種との交雑が課題となっており、ブリーダーは遺伝的多様性を維持するため、隔離されたベドウィン族の元から純粋な個体を探すことがあります。",
+    "カナン・ドッグの祖先は中東の古代パリア犬で、ペルシャ帝国時代に遡るアシュケロンの犬の墓地からは、解剖学的に類似した骨が発見されています。伝承によれば、イスラエル人が離散した際に取り残された犬たちが野生化したとされます。近代犬種としての開発は1930年代、ルドルフィーナ・メンゼル博士によって行われました。博士は半野生の犬を捕獲・飼いならし、選択的繁殖を開始。このプログラムは軍用犬を供給し、後には盲導犬や捜索救助犬としても活躍しました。今日では生息地の喪失や他犬種との交雑が課題となっており、ブリーダーは遺伝的多様性を維持するため、隔離されたベドウィン族の元から純粋な個体を探すことがあります。",
   historyEn:
     "The Canaan Dog's ancestors are ancient pariah dogs of the Middle East, with similar skeletal remains found in Ashkelon dating back to the Persian era. According to tradition, these were the dogs left behind when the Israelites were dispersed, which then reverted to a wild state. The modern breed was developed in the 1930s by Dr. Rudolphina Menzel, who captured and domesticated semi-wild dogs to begin a selective breeding program. This program supplied dogs for military use and later as guide dogs and search and rescue dogs. Today, habitat loss and crossbreeding are challenges, and breeders sometimes seek out pure individuals from isolated Bedouin tribes to maintain genetic diversity.",
   featuresJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: true,
-  updatedAt: "2026-12-17",
+  updatedAt: "2026-12-22",
   colorSlugs: ["fawn", "gold", "red", "cream", "brown", "white", "black"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "spot", "bicolor", "piebald"],

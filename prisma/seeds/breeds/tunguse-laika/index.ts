@@ -17,7 +17,7 @@ export default {
   historyEn:
     "The Tunguse Laika originates from Siberia, Russia, particularly among the Tungus (Evenki) people. It has long been an indispensable partner for reindeer herding, hunting, and sled pulling in their lives. Recorded as sled dogs in Evenki camps, it maintains primitive Laika lineage. Thriving in harsh taiga and tundra, it influences breeds like the East Siberian Laika and remains used in Russian indigenous communities.",
   featuresJa:
-    "ツングース・ライカは大型のスパitz型犬で、肩高56～66cm、体重20～32kg程度です。厚い二重被毛は下毛が柔らかく上毛が粗く、黒、白、灰色などの色合いを持ちます。立ち耳とブラシ状の尾が特徴的で、長方形の体型に適度な脚長。鋭い感覚と強靭な体躯が狩猟やそり作業に適し、寒冷地での耐久力に優れています。頭部は中程度で、活発な表情をしています。",
+    "ツングース・ライカは大型のスピッツ型犬で、肩高56～66cm、体重20～32kg程度です。厚い二重被毛は下毛が柔らかく上毛が粗く、黒、白、灰色などの色合いを持ちます。立ち耳とブラシ状の尾が特徴的で、長方形の体型に適度な脚長。鋭い感覚と強靭な体躯が狩猟やそり作業に適し、寒冷地での耐久力に優れています。頭部は中程度で、活発な表情をしています。",
   featuresEn:
     "The Tunguse Laika is a large spitz-type dog measuring 56-66 cm at the shoulder and weighing 20-32 kg. It has a thick double coat with soft undercoat and coarse guard hairs in colors like black, white, and gray. Prick ears and brush tail define it, with a rectangular body and moderate leg length. Sharp senses and robust build suit hunting and sled work, excelling in cold endurance. The head is moderately proportioned with an alert expression.",
   traitsJa:
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-10-02",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white", "silver", "brown"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor", "tricolor"],

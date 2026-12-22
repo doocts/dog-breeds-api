@@ -10,7 +10,7 @@ export default {
   sizeSlug: "small",
   kennelClubSizeSlug: "medium",
   descriptionJa:
-    "アラスカン・クリー・カイは、アメリカ原産の小型スパitz系犬種です。シベリアン・ハスキーやアラスカン・マラミュートに似た魅力的な外見を持ちながら、コンパニオンとして扱いやすいサイズが特徴。トイ、ミニチュア、スタンダードの3サイズがあり、体高は最大43cm、体重は最大10kg程度です。知能が高く敏捷で、好奇心旺盛な性格。家族には愛情深く献身的ですが、見知らぬ人には警戒心を示します。厚いダブルコートで抜け毛が多く、定期的なブラッシングが必要です。毎日の運動と精神的な刺激が欠かせず、活発な生活を好む犬種です。",
+    "アラスカン・クリー・カイは、アメリカ原産の小型スピッツ系犬種です。シベリアン・ハスキーやアラスカン・マラミュートに似た魅力的な外見を持ちながら、コンパニオンとして扱いやすいサイズが特徴。トイ、ミニチュア、スタンダードの3サイズがあり、体高は最大43cm、体重は最大10kg程度です。知能が高く敏捷で、好奇心旺盛な性格。家族には愛情深く献身的ですが、見知らぬ人には警戒心を示します。厚いダブルコートで抜け毛が多く、定期的なブラッシングが必要です。毎日の運動と精神的な刺激が欠かせず、活発な生活を好む犬種です。",
   descriptionEn:
     "The Alaskan Klee Kai is a small spitz-type dog breed originating from the United States, resembling the Siberian Husky and Alaskan Malamute but in a companion-friendly size. Available in toy, miniature, and standard varieties, they stand up to 43 cm tall and weigh up to 10 kg. Intelligent and agile, they are curious and energetic, deeply loyal to family but reserved with strangers. Their thick double coat sheds heavily, requiring regular brushing. Daily exercise and mental stimulation are essential for this active breed.",
   historyJa:
@@ -55,7 +55,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: "northern-breed",
   isHumanReviewed: true,
-  updatedAt: "2026-12-19",
+  updatedAt: "2026-12-22",
   colorSlugs: [
     "black",
     "silver",

@@ -17,9 +17,9 @@ export default {
   historyEn:
     "The Mezzocorso, also known as the Murgia dog, originates from Puglia in southern Italy. Created by crossing a male Cane Corso with a female Abruzzese Mastiff, it inherits the sire's ferocity, temperament, and tenacity for superior flock protection against predators. Though rare today, it still works in its native region and is sometimes called the resurrection of the ancient Roman dog. Italy also has a record of the Mezzolevriero, a fast hunting dog bred from the Cane Corso and the Greyhound.",
   featuresJa:
-    "メッツォコルソは大型で筋肉質な体躯を持ち、カネ・コルソとアブルッツォ・マスティフの特徴を併せ持つ堂々とした外見です。被毛は短く、黒や白が一般的で、トernyャク犬と混同されやすいです。強靭な体は護畜作業に最適。頭部は力強く、胸は広く深く、脚は持久力に富み、猛獣相手の激しい対峙に耐えます。バランスの取れたプロポーションが多用途性を支えます。",
+    "メッツォコルソは大型で筋肉質な体躯を持ち、カネ・コルソとアブルッツォ・マスティフの特徴を併せ持つ堂々とした外見です。被毛は短く、黒や白が一般的です。強靭な体は護畜作業に最適。頭部は力強く、胸は広く深く、脚は持久力に富み、猛獣相手の激しい対峙に耐えます。バランスの取れたプロポーションが多用途性を支えます。",
   featuresEn:
-    "The Mezzocorso has a large, muscular build combining traits from the Cane Corso and Abruzzese Mastiff, presenting a majestic appearance. Short coat is typically black or white, easily confused with the Tornjak. Powerful head, deep wide chest, and enduring legs suit livestock guarding against predators. Well-balanced proportions enable versatile use.",
+    "The Mezzocorso has a large, muscular build combining traits from the Cane Corso and Abruzzese Mastiff, presenting a majestic appearance. Short coat is typically black or white. Powerful head, deep wide chest, and enduring legs suit livestock guarding against predators. Well-balanced proportions enable versatile use.",
   traitsJa:
     "メッツォコルソは勇敢で忠実、護衛本能が非常に強い性格です。家畜や家族を徹底的に守り、捕食者に対しては凶暴性を発揮します。訓練次第で従順になりますが、独立心旺盛で確固たるリーダーシップを必要とします。家族には愛情深く穏やかですが、見知らぬ者には警戒心が強く、社会化が欠かせません。活発で運動量が多く、広い空間での生活が適します。",
   traitsEn:
@@ -29,9 +29,9 @@ export default {
   healthEn:
     "Robust yet prone to hip and elbow dysplasia common in large breeds; manage with moderate exercise and weight control. Short coat requires cold-weather protection. Gastric torsion risk calls for small frequent meals. Regular veterinary check-ups and balanced nutrition support longevity.",
   notesJa:
-    "メッツォコルソはFCI非公認の希少犬種で、主にイタリアプーリア地方の伝統的な護畜役として保存されています。多才で牧畜、護衛、防衛に優れ、現代でも現地牧場で活躍。入手は現地ブリーダー経由が主で、保存活動が進められています。トernyャク犬との類似に注意し、真の血統を確認してください。",
+    "メッツォコルソはFCI非公認の希少犬種で、主にイタリアプーリア地方の伝統的な護畜役として保存されています。多才で牧畜、護衛、防衛に優れ、現代でも現地牧場で活躍。入手は現地ブリーダー経由が主で、保存活動が進められています。",
   notesEn:
-    "Not recognized by the FCI, the Mezzocorso is a rare breed preserved mainly in Puglia, Italy, for traditional livestock guarding. Versatile in herding, protection, and defense, it remains active on local farms. Acquisition is primarily through regional breeders amid preservation efforts. Note similarity to Tornjak and verify pure lineage.",
+    "Not recognized by the FCI, the Mezzocorso is a rare breed preserved mainly in Puglia, Italy, for traditional livestock guarding. Versatile in herding, protection, and defense, it remains active on local farms. Acquisition is primarily through regional breeders amid preservation efforts.",
   countrySlug: "italy",
   originJa: "イタリア南部、プーリア地方（ムルジア地方）",
   originEn: "Southern Italy, Puglia region (Murgia area)",
@@ -54,7 +54,7 @@ export default {
   newZealandKennelClubSlug: null,
   unitedKennelClubSlug: null,
   isHumanReviewed: false,
-  updatedAt: "2026-12-20",
+  updatedAt: "2026-12-22",
   colorSlugs: ["black", "white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid"],
