@@ -10,37 +10,37 @@ export default {
   sizeSlug: "small",
   kennelClubSizeSlug: "small",
   descriptionJa:
-    "ペキニーズは、中国原産の古代愛玩犬です。コンパクトな体躯に王族らしい気品ある佇まいと独特のローリングゲイトが特徴。長い被毛がライオンのたてがみを思わせ、忠実で洗練された性格が魅力です。短頭種特有の健康課題もありますが、室内飼いに適した穏やかな伴侶犬。静かな環境で深い絆を築きます。",
+    "ペキニーズは、中国の宮廷で飼われてきた小型の愛玩犬です。体は小さくても骨太でずっしりと重く、豊かな被毛が首のまわりでライオンのたてがみのようになります。前脚が短く、体を左右に揺らすローリング歩行で歩きます。犬種標準は、恐れを知らず、忠実で、よそよそしいほど落ち着いた性格としています。",
   descriptionEn:
-    "The Pekingese is an ancient toy companion from China, featuring a compact body, regal bearing, and distinctive rolling gait. Its long, flowing coat resembles a lion's mane, paired with unwavering loyalty and subtle sophistication. As a brachycephalic breed, it faces health challenges but thrives as an indoor pet in calm settings, forming deep bonds.",
+    "The Pekingese is a small companion dog kept at the Chinese imperial court. Though small, it is heavy-boned and surprisingly weighty, and its abundant coat forms a lion-like mane around the neck. Its short forelegs give it a distinctive rolling gait. The breed standard describes it as fearless, loyal and aloof, with a dignified bearing.",
   historyJa:
-    "ペキニーズの歴史は古代中国に遡り、歴代王朝の宮廷で門外不出の愛玩犬として飼育されました。仏教の影響で神聖な獅子犬に似せて改良され、紫禁城で大切にされていました。1860年のアヘン戦争時、イギリス軍が円明園で自害した皇帝の叔母の亡骸を守る5頭を発見。この犬たちがヨーロッパへ渡り、うち1頭「ルーティ」はヴィクトリア女王に献上されました。これを機に西欧で人気を博し、世界的な愛玩犬として親しまれるようになりました。",
+    "ペキニーズは中国の宮廷で飼われ、皇族や宮廷の人々しか持つことを許されなかったとされます。1860年、第二次アヘン戦争（アロー戦争）で英仏連合軍が北京の円明園を略奪したとき、宮殿で見つかった犬たちがイギリスに渡りました。自害した皇帝の叔母のそばに5頭がいたという話がよく語られますが、当時の文書には裏づけがありません。そのうち1頭はダン大尉からヴィクトリア女王に献上されて「ルーティ」と名付けられ、ほかの犬は貴族に贈られて、西洋での繁殖の始まりとなりました。",
   historyEn:
-    "The Pekingese originated in ancient China over 2,000 years ago, bred for emperors to resemble the sacred 'foo dog' lion. Confined to the Forbidden City, they were considered sacred and could not be owned by commoners. During the Second Opium War in 1860, British and French forces looted the Old Summer Palace. They discovered five Pekingese guarding the body of an imperial aunt who had taken her own life. These dogs were brought to England; one, named 'Looty', was presented to Queen Victoria. Others were given to nobility, establishing the breed in the West and spreading its popularity worldwide.",
+    "The Pekingese was kept at the Chinese imperial court, and only members of the imperial household are said to have been allowed to own one. In 1860, during the Second Opium War, an Anglo-French force sacked the Old Summer Palace in Beijing, and dogs found in the palace were taken to Britain. A popular story says five of them were found beside the body of the emperor's aunt, who had taken her own life, but contemporary documents do not support it. One dog was presented by Captain John Hart Dunne to Queen Victoria, who named her Looty, and others were given to members of the nobility, beginning the breed in the West.",
   featuresJa:
-    "体高15～23cm、体重3.2～6.4kgの小型犬。見た目に比べてずっしりと重いのが特徴です。前方が太く後方が細めの洋梨のような体型をしており、短い脚で体を揺らしながら歩くローリングゲイトが見られます。平たい顔立ちに大きな丸い目が印象的。首周りの豊かな長い被毛がライオンのたてがみを形成し、垂れ耳と背中に巻いた尾を持ちます。筋肉質で頑丈ですが、短吻のため暑さに弱く、肥満に注意が必要です。",
+    "AKC の目安では体高15〜23センチで、体重は FCI と英国 KC の理想がオス5キロ、メス5.4キロ以下、AKC は約6.4キロ（14ポンド）を超えると失格です。体は小さいわりに重く、前が太く腰が細い洋梨のような形で、AKC は高さ3に対して長さ5のやや長い体としています。顔は平たく、目は丸く色が濃く、耳はハート形で頭に沿って垂れ、尾は高い位置から背の上にゆるく弧を描いて載せ、長い飾り毛が左右に垂れます。毛色はアルビノ、レバー、マールを除くすべての色が認められ、白地に斑が左右均等に入るパーティ・カラーも認められています。",
   featuresEn:
-    "Standing 15-23 cm tall and weighing 3.2-6.4 kg, this small dog is surprisingly heavy for its size. It has a pear-shaped body that is slightly longer than tall, with an approximate height-to-length ratio of 3:5. The build is low-set with short, bowed legs, a flat face, and large, round eyes. Its abundant long coat forms a lion-like mane around the neck. Drooping ears and a tail carried over the back accompany its distinctive, deliberate rolling gait, which may have been bred to prevent them from wandering far.",
+    "AKC gives a height of 15-23 cm; the FCI and UK Kennel Club give an ideal weight of no more than 5 kg for males and 5.4 kg for females, while AKC disqualifies dogs over 14 lb (about 6.4 kg). It is heavy for its size, with a pear-shaped body, broad in front and with a distinct waist, which AKC describes as slightly longer than tall at about 3 to 5. The face is flat, the eyes are round and dark, the heart-shaped ears hang close to the head, and the tail is set high and carried in a slight arch over the back, with long feathering falling to either side. All colours are allowed except albino, liver and merle, and parti-colours, white with evenly broken patches, are accepted.",
   traitsJa:
-    "ペキニーズは忠実で誇り高い性格が魅力です。「犬の中で一番猫のよう」と言われるほど独立心が強く、頑固でマイペースな一面も。王族の伴侶として育ち、飼い主に深い愛情を注ぎますが、独占欲が強く、愛玩犬でありながら抱かれることを好まない個体もいます。勇敢で、自ら争いを起こしませんが、決して引き下がりません。運動量は少なく、室内で静かに過ごすのに適しており、賢いため根気強いしつけで社会性を養えます。",
+    "犬種標準は、ペキニーズを恐れを知らず、忠実で、よそよそしい犬としています。AKC は、威厳があり、賢く、自尊心の強い性格を求めています。家族には深い愛情を示しますが、独立心が強く、知らない人には打ち解けにくいところがあります。運動の量は多くなく、静かな室内での暮らしに向いています。",
   traitsEn:
-    "Pekingese boast a loyal and dignified temperament, bred as royal companions with deep devotion to their owners. Often described as cat-like, they are independent, stubborn, and may not enjoy being held, despite their lap-dog appearance. They are gentle with family but can be wary of strangers. Though brave and bold, they will not start fights but will not back down. Intelligent yet requiring patience in training, they adapt well to calm homes with low exercise needs, thriving indoors.",
+    "The breed standard describes the Pekingese as fearless, loyal and aloof. AKC calls for regal dignity, intelligence and self-importance. It is deeply devoted to its family but strongly independent, and slow to warm to strangers. It needs little exercise and suits a calm indoor life.",
   healthJa:
-    "短頭種特有の気道症候群で呼吸困難を起こしやすく、英国では2008年に健康に配慮し鼻がより明確に見えるよう犬種標準が改定されました。眼球が大きいため角膜潰瘍やドライアイのリスクも高いです。また、椎間板ヘルニア、皮膚炎、肥満、心血管疾患も懸念されます。顔のしわは清潔に保つ必要があります。平均寿命は約13.3年。定期的な健康診断、目の清掃、体重管理、熱中症対策が重要です。",
+    "短頭種のため、短頭種気道症候群による呼吸の苦しさや熱中症に注意が要ります。英国ケネルクラブは2008年、マズル（口吻）がはっきりわかることを犬種標準に加え、FCI の2026年の標準も鼻が短すぎないことを求めています。目が大きく出ているため、角膜潰瘍やドライアイ、進行性網膜萎縮症にかかりやすく、椎間板の病気や心臓病、顔のしわの皮膚炎にも気をつけます。2024年の英国の研究では、寿命の中央値は13.3年でした。",
   healthEn:
-    "Prone to brachycephalic airway syndrome, causing breathing issues. In response, the UK Kennel Club amended the breed standard in 2008 to require a more evident muzzle. Prominent eyes are susceptible to corneal ulcers and keratoconjunctivitis sicca (dry eye). Intervertebral disc disease, skin fold irritations, obesity, and cardiovascular defects are also common. With a life expectancy of around 13.3 years, regular check-ups, eye cleaning, weight control, and avoiding heat are essential.",
+    "As a brachycephalic breed, it is prone to breathing trouble from brachycephalic obstructive airway syndrome and to heatstroke. In 2008 the UK Kennel Club added to the breed standard that the muzzle must be evident, and the FCI's 2026 standard also asks for a nose that is not too short. Its prominent eyes are prone to corneal ulcers, dry eye and progressive retinal atrophy, and owners should also watch for disc disease, heart disease and skin-fold dermatitis. A 2024 UK study found a median life expectancy of 13.3 years.",
   notesJa:
-    "ペキニーズは中国宮廷で袖に入れて持ち歩かれたことから「スリーブ・ドッグ（袖犬）」と呼ばれ、幸運を呼ぶ神聖な獅子犬として崇められました。小柄ながら勇敢な犬種です。長い被毛は週数回のブラッシングが欠かせません。短い散歩で満足するため、静かな家庭の理想的な伴侶犬となります。近年、中国では鷹のような顔つきの白いペキニーズが「鷹版犬（ユンバンチェン）」として珍重されています。",
+    "小さな個体は宮廷の人々が長い袖に入れて運んだとされ、スリーブ・ペキニーズ（袖犬）と呼ばれますが、この習慣はイタリアの宮廷に由来するという説もあります。前脚が曲がっているのは遠くへ迷い出ないためだという言い伝えも残っています。長い被毛は手入れに手間がかかり、週に合わせて1時間以上のブラッシングが目安とされます。中国では「京巴（ジンバー）」とも呼ばれます。",
   notesEn:
-    "Pekingese were once carried in emperors' sleeves, earning the name 'sleeve Pekingese', and were revered as sacred lion dogs symbolizing luck. Despite their size, their bravery is legendary. The coat requires weekly brushing, and minimal walks suffice, making them ideal lap companions. In modern China, a specific type of white Pekingese with eagle-like facial features, known as 'Ying Ban Jing Ba', is highly prized by enthusiasts.",
+    "Small individuals are said to have been carried in the long sleeves of courtiers, earning the name sleeve Pekingese, though the custom may come from early Italian courts rather than China. An old saying holds that the forelegs were bowed so the dog would not wander far. The long coat takes work, and at least an hour of brushing a week is recommended. In China it is also called Jingba.",
   countrySlug: "china",
-  originJa: "中国北京市（紫禁城）",
-  originEn: "Beijing, China (Forbidden City)",
+  originJa: "中国（北京の宮廷）",
+  originEn: "China (imperial court, Beijing)",
   roleSlug: "companion",
   coatSlug: "long",
   earSlugs: ["drop"],
-  tailSlugs: ["curl", "brush"],
-  bodySlug: "cobby",
+  tailSlugs: ["plume"],
+  bodySlug: "rectangular",
   headSlug: "brachycephalic",
   legSlug: "short",
   breedTypeSlug: "purebred",
@@ -55,11 +55,10 @@ export default {
   newZealandKennelClubSlug: "toys",
   unitedKennelClubSlug: "companion-dog",
   isHumanReviewed: true,
-  updatedAt: "2026-12-22",
+  updatedAt: "2026-12-23",
   colorSlugs: [
     "black",
     "blue",
-    "brown",
     "cream",
     "fawn",
     "gold",
@@ -70,15 +69,12 @@ export default {
     "sable",
     "black-and-tan",
   ],
-  eyeSlugs: ["brown"],
-  patternSlugs: ["solid", "tan", "tricolor", "tuxedo", "sable", "bicolor", "mask"],
+  eyeSlugs: ["dark-brown"],
+  patternSlugs: ["solid", "tan", "tricolor", "tuxedo", "sable", "bicolor", "mask", "parti"],
   japanKennelClubSlug: "group-9-companion-and-toy-dogs",
   lifeExpectancy: 13.3,
   aliases: [
-    {
-      nameJa: "ペキニーズ",
-      nameEn: "Pekinese",
-    },
+    { nameEn: "Pekinese" },
     { nameJa: "京巴" },
     { nameEn: "Lion Dog" },
     { nameEn: "Sleeve Dog", nameJa: "袖犬" },
@@ -87,18 +83,17 @@ export default {
     { nameJa: "ペキン・パレス・ドッグ", nameEn: "Peking Palace Dog" },
     { nameJa: "ピーク", nameEn: "Peke" },
     { nameJa: "ペイチンコウ", nameEn: "Peiching Kou" },
-    { nameJa: "ドラゴン・ドッグ", nameEn: "Dragon Dog" },
     { nameJa: "サン・ドッグ", nameEn: "Sun Dog" },
-    { nameJa: "マンダリン・パグ", nameEn: "Mandarin Pug" },
-    { nameJa: "ペキン・パレスフンド", nameEn: "Peking Palasthund" },
   ],
   diseaseSlugs: [
     "brachycephalic-obstructive-airway-syndrome",
     "intervertebral-disc-disease",
-    "eye-disease",
     "keratoconjunctivitis-sicca",
     "progressive-retinal-atrophy",
     "allergies",
     "heatstroke",
+    "corneal-ulcer",
+    "heart-disease",
+    "skin-fold-dermatitis",
   ],
 };
