@@ -37,7 +37,7 @@ export default {
   originEn: "Sardinia",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["crapped"],
+  earSlugs: ["cropped"],
   tailSlugs: ["dock"],
   bodySlug: "rectangular",
   headSlug: "brachycephalic",

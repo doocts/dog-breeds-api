@@ -38,7 +38,7 @@ export default {
   originEn: "Bavaria region",
   roleSlug: "work",
   coatSlug: "wire",
-  earSlugs: ["button", "crapped"],
+  earSlugs: ["button", "cropped"],
   tailSlugs: ["dock", "saber", "sickle"],
   bodySlug: "square",
   headSlug: "mesocephalic",

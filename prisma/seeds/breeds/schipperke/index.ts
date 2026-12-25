@@ -36,7 +36,7 @@ export default {
   countrySlug: "belgium",
   originJa: "ベルギーのフランドル地方、ルーヴェン周辺。",
   originEn: "Flanders region of Belgium, around Leuven.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["bob", "dock", "drop", "curl"],

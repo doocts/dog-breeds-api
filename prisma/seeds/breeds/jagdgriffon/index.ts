@@ -41,7 +41,7 @@ export default {
   diseaseSlugs: [],
 
   sizeSlug: "large",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "long",
   bodySlug: "unknown",
   headSlug: "unknown",

@@ -36,7 +36,7 @@ export default {
   countrySlug: "croatia",
   originJa: "クロアチア、スラヴォニア地方の歴史的なバラニャおよびバチュカ地域",
   originEn: "The historic Baranja and Bačka regions of Slavonia, Croatia",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "curly",
   earSlugs: ["prick", "semi-prick"],
   tailSlugs: ["bob", "saber", "sickle", "hook", "ring"],

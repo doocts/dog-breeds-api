@@ -36,7 +36,7 @@ export default {
   countrySlug: "finland",
   originJa: "フィンランド・ラップランド地方",
   originEn: "Lapland region of Finland",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["brush"],

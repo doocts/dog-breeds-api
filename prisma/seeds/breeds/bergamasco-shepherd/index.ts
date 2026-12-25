@@ -36,7 +36,7 @@ export default {
   countrySlug: "italy",
   originJa: "イタリア、ベルガモ地方アルプス",
   originEn: "Italian Alps, Bergamo region",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "corded",
   earSlugs: ["semi-prick"],
   tailSlugs: ["saber"],

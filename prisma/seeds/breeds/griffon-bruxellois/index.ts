@@ -38,7 +38,7 @@ export default {
   originEn: "Belgium, Brussels region and Brabant area.",
   roleSlug: "other",
   coatSlug: "wire",
-  earSlugs: ["crapped", "semi-prick"],
+  earSlugs: ["cropped", "semi-prick"],
   tailSlugs: ["dock", "saber"],
   bodySlug: "cobby",
   headSlug: "brachycephalic",

@@ -32,7 +32,7 @@ export default {
     "スリランカ文化で害虫駆除や狩猟補助として重んじられてきました。主要団体未認定のため血統登録が難しく、保存が急務です。独特の無毛外見がペット人気を集めますが、温度管理が飼育成功の鍵。現地伝承では神聖な存在として語り継がれています。愛好家による保護活動が今後の存続を左右します。",
   notesEn:
     "Valued in Sri Lankan culture for pest control and hunting aid. Unrecognized by major clubs, pedigree registration challenges preservation. Unique hairless look appeals to pet enthusiasts, but temperature control is critical for care. Local legends portray it as sacred. Enthusiast efforts will determine its survival.",
-  countrySlug: "srilanka",
+  countrySlug: "sri-lanka",
   originJa: "スリランカ（セイロン島）",
   originEn: "Sri Lanka (Ceylon Island)",
   roleSlug: "other",

@@ -35,7 +35,7 @@ export default {
   originEn: "Vast cattle stations of New South Wales and Queensland, Australia",
   sizeSlug: "medium",
   kennelClubSizeSlug: "medium",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["prick"],
   tailSlugs: ["bob"],

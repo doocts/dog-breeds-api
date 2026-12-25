@@ -36,7 +36,7 @@ export default {
   countrySlug: "usa",
   originJa: "アメリカ合衆国西部（カリフォルニア）",
   originEn: "Western United States (California)",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["semi-prick", "rose"],
   tailSlugs: ["bob", "dock", "straight"],

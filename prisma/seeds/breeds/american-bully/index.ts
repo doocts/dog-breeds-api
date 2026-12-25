@@ -62,7 +62,7 @@ export default {
   countrySlug: "usa",
 
   colorSlugs: ["black", "blue", "brown", "fawn", "red", "white", "brindle"],
-  earSlugs: ["rose", "semi-prick", "crapped"],
+  earSlugs: ["rose", "semi-prick", "cropped"],
   eyeSlugs: ["brown", "amber", "hazel"],
   patternSlugs: ["solid", "brindle", "piebald", "tricolor", "tan"],
   tailSlugs: ["straight", "crank", "pump"],

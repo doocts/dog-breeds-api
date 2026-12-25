@@ -38,7 +38,7 @@ export default {
   originEn: "England (Manchester)",
   roleSlug: "terrier",
   coatSlug: "smooth",
-  earSlugs: ["prick", "button", "crapped"],
+  earSlugs: ["prick", "button", "cropped"],
   tailSlugs: ["whip"],
   bodySlug: "rectangular",
   headSlug: "dolichocephalic",

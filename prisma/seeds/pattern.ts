@@ -80,8 +80,8 @@ export const patterns = [
   },
   {
     nameEn: "Sable",
-    nameJa: "セイブル",
-    kana: "セイブル",
+    nameJa: "セーブル",
+    kana: "セーブル",
     slug: "sable",
     descriptionJa: "明るい色の毛の先だけが黒いパターン。",
     descriptionEn: "Light-colored hairs with black tips.",

@@ -36,7 +36,7 @@ export default {
   countrySlug: "netherlands",
   originJa: "オランダの農村部、特に南部で自然発生した牧羊犬です。",
   originEn: "Naturally developed in rural southern Netherlands as a herding dog.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["prick"],
   tailSlugs: ["saber"],

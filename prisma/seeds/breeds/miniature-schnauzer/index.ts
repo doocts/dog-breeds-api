@@ -40,7 +40,7 @@ export default {
     "Developed in the southern German regions of Bavaria and Swabia, with the breed type being standardized in Frankfurt am Main in the late 19th century. These dogs were traditionally kept in rural stables to hunt rats and guard livestock, earning them the name 'Stallpinscher' (stable pinscher). They also served as traditional carriage dogs in the areas where Schnauzers originated.",
   roleSlug: "terrier",
   coatSlug: "wire",
-  earSlugs: ["button", "crapped"],
+  earSlugs: ["button", "cropped"],
   tailSlugs: ["dock", "saber", "sickle"],
   bodySlug: "square",
   headSlug: "mesocephalic",

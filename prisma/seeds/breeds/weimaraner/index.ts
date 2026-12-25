@@ -57,7 +57,7 @@ export default {
   isHumanReviewed: true,
   updatedAt: "2026-12-20",
   colorSlugs: ["silver", "mouse-grey", "roe-grey"],
-  eyeSlugs: ["brown", "blue", "grey", "amber", "blue-gray"],
+  eyeSlugs: ["brown", "blue", "grey", "amber", "blue-grey"],
   patternSlugs: ["solid"],
   japanKennelClubSlug: "group-7-pointing-dogs",
   lifeExpectancy: 11,

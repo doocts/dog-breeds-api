@@ -54,7 +54,7 @@ export default {
   earSlugs: ["unknown"],
   eyeSlugs: ["unknown"],
   patternSlugs: ["unknown"],
-  tailSlugs: ["curly"],
+  tailSlugs: ["curl"],
 
   federationCynologiqueInternationaleSlug: null,
   fciNumber: null,

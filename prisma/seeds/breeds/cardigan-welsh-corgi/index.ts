@@ -36,7 +36,7 @@ export default {
   countrySlug: "united-kingdom",
   originJa: "ウェールズ（カーディガンシャー）",
   originEn: "Wales (Cardiganshire)",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["brush"],

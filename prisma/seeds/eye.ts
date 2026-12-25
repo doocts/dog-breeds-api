@@ -66,9 +66,9 @@ export const eyes = [
     descriptionEn: null,
   },
   {
-    nameEn: "Blue Gray",
+    nameEn: "Blue Grey",
     nameJa: "ブルー・グレー",
-    slug: "blue-gray",
+    slug: "blue-grey",
     hexCodes: ["#7d8fa0"],
     descriptionJa: null,
     descriptionEn: null,

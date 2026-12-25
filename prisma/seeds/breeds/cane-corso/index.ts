@@ -38,7 +38,7 @@ export default {
   originEn: "Puglia region in southern Italy.",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["drop", "crapped"],
+  earSlugs: ["drop", "cropped"],
   tailSlugs: ["dock", "straight"],
   bodySlug: "rectangular",
   headSlug: "brachycephalic",

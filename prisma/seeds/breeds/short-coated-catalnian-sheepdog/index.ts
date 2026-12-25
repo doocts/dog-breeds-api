@@ -35,7 +35,7 @@ export default {
   countrySlug: "spain",
   originJa: "カタルーニャ",
   originEn: "Catalonia",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["drop"],
   tailSlugs: ["drop"],

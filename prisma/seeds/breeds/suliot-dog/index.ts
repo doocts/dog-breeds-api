@@ -37,7 +37,7 @@ export default {
   originEn: "Greece, Epirus region (Suliot mountains near Parga)",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["crapped"],
+  earSlugs: ["cropped"],
   tailSlugs: ["other"],
   bodySlug: "other",
   headSlug: "dolichocephalic",

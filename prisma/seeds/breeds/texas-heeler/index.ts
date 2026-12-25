@@ -35,7 +35,7 @@ export default {
   countrySlug: "usa",
   originJa: "テキサス",
   originEn: "Texas",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["bob"],

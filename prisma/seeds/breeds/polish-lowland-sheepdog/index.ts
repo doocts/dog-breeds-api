@@ -36,7 +36,7 @@ export default {
   countrySlug: "poland",
   originJa: "ポーランドの中央低地。",
   originEn: "Central lowlands of Poland.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "long",
   earSlugs: ["drop"],
   tailSlugs: ["bob"],

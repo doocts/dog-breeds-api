@@ -36,7 +36,7 @@ export default {
   countrySlug: "sweden",
   originJa: "スウェーデン中西部ヴァストゲートランド地方",
   originEn: "Västergötland region of west-central Sweden",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["prick"],
   tailSlugs: ["bob", "curl", "dock"],

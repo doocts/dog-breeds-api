@@ -196,7 +196,7 @@ export const roles = [
     nameEn: "Herding dogs",
     nameJa: "牧畜犬",
     kana: "ボクチクケン",
-    slug: "heeler",
+    slug: "herding",
     descriptionEn: null,
     descriptionJa: null,
     parentId: 2,
