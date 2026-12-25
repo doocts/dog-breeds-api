@@ -243,6 +243,15 @@ export const tails = [
     descriptionJa: null,
     descriptionEn: null,
   },
+  {
+    nameEn: "Feathered Tail",
+    nameJa: "フェザード・テール",
+    slug: "feathered",
+    descriptionJa:
+      "長い飾り毛が垂れるように生えた尾。尾の下側に絹のような毛が房になって付き、ふさふさの毛に覆われたブラッシュ・テールとは区別される。スパニエル系の犬種に多い。",
+    descriptionEn:
+      "Tail with long feathering that hangs from it, mostly on the underside. Unlike a brush tail, it is not covered in thick, bushy hair. Common in spaniels.",
+  },
 ];
 
 const seedTails = () => seedMaster("tails", "tail", tails);

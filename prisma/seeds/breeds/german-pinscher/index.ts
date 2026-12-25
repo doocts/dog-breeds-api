@@ -38,7 +38,7 @@ export default {
   originEn: "Germany",
   roleSlug: "terrier",
   coatSlug: "short",
-  earSlugs: ["button", "crapped"],
+  earSlugs: ["button", "crapped", "prick"],
   tailSlugs: ["dock", "saber", "sickle"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",
