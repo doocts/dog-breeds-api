@@ -39,7 +39,7 @@ export default {
   roleSlug: "companion",
   coatSlug: "silky",
   earSlugs: ["drop"],
-  tailSlugs: ["curl", "brush"],
+  tailSlugs: ["curl", "plume"],
   bodySlug: "cobby",
   headSlug: "mesocephalic",
   legSlug: "short",

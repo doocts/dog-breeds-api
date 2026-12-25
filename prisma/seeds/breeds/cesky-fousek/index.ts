@@ -38,7 +38,7 @@ export default {
   roleSlug: "pointer",
   coatSlug: "wire",
   earSlugs: ["drop"],
-  tailSlugs: ["dock", "saber"],
+  tailSlugs: ["dock"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",
   legSlug: "moderate",
