@@ -38,7 +38,7 @@ export default {
   originEn: "Pyrenees Mountains region, France",
   roleSlug: "sheep",
   coatSlug: "long",
-  earSlugs: ["drop", "semi-prick", "crapped"],
+  earSlugs: ["drop", "semi-prick", "cropped"],
   tailSlugs: ["hook", "dock", "bob"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",

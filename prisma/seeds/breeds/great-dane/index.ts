@@ -39,7 +39,7 @@ export default {
     "Germany, central and southern regions. Developed as boarhound for wild boar hunting and nobility guardians.",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["drop", "crapped"],
+  earSlugs: ["drop", "cropped"],
   tailSlugs: ["saber"],
   bodySlug: "square",
   headSlug: "mesocephalic",

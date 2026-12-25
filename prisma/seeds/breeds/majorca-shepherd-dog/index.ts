@@ -35,7 +35,7 @@ export default {
   countrySlug: "spain",
   originJa: "スペイン・バレアレス諸島（マヨルカ島）",
   originEn: "Balearic Islands, Spain (Majorca)",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["drop"],
   tailSlugs: ["dock"],

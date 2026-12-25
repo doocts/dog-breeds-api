@@ -59,7 +59,7 @@ export default {
   kennelClubSizeSlug: "toy",
   roleSlug: "companion",
   coatSlug: "wire",
-  earSlugs: ["button", "prick", "semi-prick", "crapped"],
+  earSlugs: ["button", "prick", "semi-prick", "cropped"],
   tailSlugs: ["dock", "saber", "sickle"],
   bodySlug: "square",
   headSlug: "brachycephalic",

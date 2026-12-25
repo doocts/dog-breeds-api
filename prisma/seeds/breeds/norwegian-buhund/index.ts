@@ -36,7 +36,7 @@ export default {
   countrySlug: "norway",
   originJa: "ノルウェー西部の雨の多い海岸地帯。",
   originEn: "Rainy western coastlands of Norway.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["curl"],

@@ -36,7 +36,7 @@ export default {
   countrySlug: "israel",
   originJa: "イスラエル、パレスチナ、シナイ半島の砂漠地帯",
   originEn: "Deserts of Israel, Palestine, and Sinai Peninsula",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["prick"],
   tailSlugs: ["curl", "brush"],

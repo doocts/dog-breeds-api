@@ -36,7 +36,7 @@ export default {
   countrySlug: "finland",
   originJa: "フィンランド北部ラップランド、サーミ人の伝統的なトナカイ牧畜地域。",
   originEn: "Northern Finland Lapland, traditional Sami reindeer herding areas.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick", "semi-prick"],
   tailSlugs: ["curl", "brush"],

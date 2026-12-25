@@ -36,7 +36,7 @@ export default {
   countrySlug: "united-kingdom",
   originJa: "イングランドとスコットランドの国境地域",
   originEn: "Border region between England and Scotland",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick", "semi-prick"],
   tailSlugs: ["brush"],

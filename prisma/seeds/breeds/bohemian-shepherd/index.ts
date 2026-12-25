@@ -36,7 +36,7 @@ export default {
   countrySlug: "czechia",
   originJa: "チェコ共和国チョド地域",
   originEn: "Chodsko region, Czech Republic",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "long",
   earSlugs: ["prick"],
   tailSlugs: ["brush"],

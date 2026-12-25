@@ -38,7 +38,7 @@ export default {
     "スウェーデン北部、ラップランド地方。サーミ人のトナカイ牧畜文化が育んだ厳しい北極圏環境。",
   originEn:
     "Northern Sweden, Lapland region. Harsh Arctic environment shaped by Sami reindeer herding culture.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["curl"],

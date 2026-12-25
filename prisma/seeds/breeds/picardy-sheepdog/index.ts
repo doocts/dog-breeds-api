@@ -36,7 +36,7 @@ export default {
   countrySlug: "france",
   originJa: "フランス北部ピカルディ地方",
   originEn: "Picardy region, northern France",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "wire",
   earSlugs: ["prick"],
   tailSlugs: ["sickle"],

@@ -19,7 +19,7 @@ export const heads = [
   },
   {
     nameEn: "Dolichocephalic",
-    nameJa: "ドリセファリック",
+    nameJa: "ドリコセファリック",
     descriptionJa:
       "頭が長く、狭くて細長い形状を持つ犬種が該当する。グレイハウンドやボルゾイなどのシップ・ドッグの一部が含まれる。",
     descriptionEn:

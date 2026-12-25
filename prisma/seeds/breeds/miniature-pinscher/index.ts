@@ -38,7 +38,7 @@ export default {
   originEn: "Southern Germany, particularly Bavaria, where it was developed as a ratting dog.",
   roleSlug: "terrier",
   coatSlug: "smooth",
-  earSlugs: ["prick", "button", "crapped"],
+  earSlugs: ["prick", "button", "cropped"],
   tailSlugs: ["dock", "saber", "sickle"],
   bodySlug: "square",
   headSlug: "dolichocephalic",

@@ -38,7 +38,7 @@ export default {
   originEn: "Beauce region of France.",
   roleSlug: "sheep",
   coatSlug: "short",
-  earSlugs: ["crapped", "drop", "semi-prick"],
+  earSlugs: ["cropped", "drop", "semi-prick"],
   tailSlugs: ["hook"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",

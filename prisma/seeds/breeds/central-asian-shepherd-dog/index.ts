@@ -38,7 +38,7 @@ export default {
   originEn: "Central Asia (Turkmenistan, Kazakhstan, Uzbekistan, etc.)",
   roleSlug: "mastiff",
   coatSlug: "double",
-  earSlugs: ["crapped", "drop"],
+  earSlugs: ["cropped", "drop"],
   tailSlugs: ["sickle", "dock"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",

@@ -46,7 +46,7 @@ export const ears = [
   {
     nameEn: "Cropped Ears",
     nameJa: "切耳",
-    slug: "crapped",
+    slug: "cropped",
     descriptionJa: "外科手術によって立つように改変された耳。一部の国ではこの行為は禁止されている。",
     descriptionEn:
       "These ears have been surgically altered to stand upright. The practice is banned in some countries.",
@@ -67,15 +67,6 @@ export const ears = [
     descriptionJa: "耳が頭部の横に平らに折りたたまれている状態。シャー・ペイなどで見られます。",
     descriptionEn:
       "These ears are folded flat against the sides of the head. Seen in breeds like the Shar Pei.",
-  },
-  {
-    nameEn: "Pendant Ears",
-    nameJa: "ペンダントイヤー",
-    slug: "pendant",
-    descriptionJa:
-      "長い垂れ耳が特徴で、通常、耳の長さが頭部よりも長い。ブラッドハウンドなどで見られます。",
-    descriptionEn:
-      "These are long drop ears, usually longer than the head. Seen in breeds like the Bloodhound.",
   },
   {
     nameEn: "Prick or Erect Ears",

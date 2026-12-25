@@ -37,7 +37,7 @@ export default {
   originEn: "Serbia",
   roleSlug: "scent",
   coatSlug: "short",
-  earSlugs: ["pendant"],
+  earSlugs: ["drop"],
   tailSlugs: ["saber"],
   bodySlug: "rectangular",
   headSlug: "dolichocephalic",

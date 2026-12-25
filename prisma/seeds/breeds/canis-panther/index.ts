@@ -37,7 +37,7 @@ export default {
   originEn: "United States",
   roleSlug: "other",
   coatSlug: "short",
-  earSlugs: ["crapped"],
+  earSlugs: ["cropped"],
   tailSlugs: ["dock"],
   bodySlug: "other",
   headSlug: "other",

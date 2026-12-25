@@ -38,7 +38,7 @@ export default {
   originEn: "Canary Islands",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["drop", "rose", "crapped"],
+  earSlugs: ["drop", "rose", "cropped"],
   tailSlugs: ["saber"],
   bodySlug: "rectangular",
   headSlug: "brachycephalic",

@@ -38,7 +38,7 @@ export default {
   originEn: "Virginia",
   roleSlug: "scent",
   coatSlug: "short",
-  earSlugs: ["pendant"],
+  earSlugs: ["drop"],
   tailSlugs: ["unknown"],
   bodySlug: "rectangular",
   headSlug: "dolichocephalic",

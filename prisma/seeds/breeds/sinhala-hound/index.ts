@@ -32,7 +32,7 @@ export default {
     "別名スリランカ・ストリートドッグ、レパードハウンド、ライスハウンド。ヴェッダ族の狩猟犬として活躍し、ウサギや小型獣を追います。主要ケンネルクラブ未公認のランドレース犬種で、保護活動が求められています。コンパニオンとしても優れ、知能の高さと適応力で人気。インドパライアドッグやニューギニアシンギングドッグに類似し、半野生の生活様式が独自の魅力を生んでいます。",
   notesEn:
     "Also called Sri Lankan Street Dog, Leopard Hound, or Rice Hound. Used by Vedda for hunting small game like hares. Unrecognized landrace by major kennel clubs, needing conservation. Excellent companions due to intelligence and adaptability. Similar to Indian Pariah, New Guinea Singing Dog; semi-wild lifestyle defines its unique appeal.",
-  countrySlug: "srilanka",
+  countrySlug: "sri-lanka",
   originJa: "スリランカ全土",
   originEn: "Throughout Sri Lanka",
   roleSlug: "hunt",

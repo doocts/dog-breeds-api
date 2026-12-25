@@ -44,7 +44,7 @@ export default {
   diseaseSlugs: [],
 
   sizeSlug: "unknown",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "unknown",
   bodySlug: "unknown",
   headSlug: "unknown",
@@ -57,7 +57,7 @@ export default {
   earSlugs: ["prick"],
   eyeSlugs: ["unknown"],
   patternSlugs: ["unknown"],
-  tailSlugs: ["curly"],
+  tailSlugs: ["curl"],
 
   federationCynologiqueInternationaleSlug: null,
   fciNumber: null,

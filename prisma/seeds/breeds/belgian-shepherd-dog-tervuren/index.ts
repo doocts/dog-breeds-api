@@ -36,7 +36,7 @@ export default {
   countrySlug: "belgium",
   originJa: "ベルギー、タービュレン村",
   originEn: "Belgium, Tervuren village",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "long",
   earSlugs: ["prick"],
   tailSlugs: ["saber"],

@@ -38,7 +38,7 @@ export default {
   originEn: "Argentina, Córdoba region",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["drop", "crapped"],
+  earSlugs: ["drop", "cropped"],
   tailSlugs: ["saber"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",

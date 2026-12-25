@@ -32,7 +32,7 @@ export default {
     "セイロン・グレイハウンドはスリランカの在来サイトハウンドとして、スピードと視覚追跡能力で知られます。セイロン無毛犬との関係が指摘され、歴史的に貴重な遺伝的多様性を有します。主要ケネルクラブでの公認はなく、絶滅危惧種です。情報が極めて少なく、保存のための国際協力が求められます。希少性から倫理的なブリーディングが重要。スリランカ文化における狩猟犬としての役割も注目されます。",
   notesEn:
     "The Ceylon Greyhound is a native Sri Lankan sighthound renowned for speed and visual tracking. Linked to the Ceylon Hairless Dog, it holds valuable genetic diversity. Unrecognized by major kennel clubs, it is endangered with scant information available. International preservation collaboration is needed. Ethical breeding is vital due to rarity, and its cultural hunting role in Sri Lanka merits attention.",
-  countrySlug: "srilanka",
+  countrySlug: "sri-lanka",
   originJa: "スリランカ（セイロン島）",
   originEn: "Sri Lanka (Ceylon)",
   roleSlug: "sight",

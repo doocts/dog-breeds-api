@@ -60,7 +60,7 @@ export default {
     "silver",
     "brown",
     "white",
-    "steel-gray",
+    "steel-grey",
     "chestnut-brown",
     "brown-and-white",
     "white-and-orange",

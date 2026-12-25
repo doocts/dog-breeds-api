@@ -36,7 +36,7 @@ export default {
   countrySlug: "usa",
   originJa: "アメリカ合衆国、カリフォルニア州の牧場",
   originEn: "United States, California ranchlands",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["semi-prick", "rose"],
   tailSlugs: ["bob", "dock"],

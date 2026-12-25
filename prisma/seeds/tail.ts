@@ -18,7 +18,7 @@ export const tails = [
   },
   {
     nameEn: "Bobtail",
-    nameJa: "ボビーテール",
+    nameJa: "ボブテイル",
     slug: "bob",
     descriptionJa: "短く切れた尾または先端のない尾の形状。自然に短い尾を持つ犬種が該当する。",
     descriptionEn:
@@ -48,14 +48,6 @@ export const tails = [
     descriptionEn: "Tail that has a curved shape. Seen in dog breeds with a tail that is curved.",
   },
   {
-    nameEn: "Curly Tail or Corkscrew Tail",
-    nameJa: "巻尾",
-    slug: "curly",
-    descriptionJa: "巻いた形状を持つ尾。しっぽが巻いている犬種が該当する。",
-    descriptionEn:
-      "Tail with a curled or corkscrew shape. Seen in dog breeds with curly or coiled tails.",
-  },
-  {
     nameEn: "Docked Tail",
     nameJa: "ドックド・テール",
     slug: "dock",
@@ -67,7 +59,7 @@ export const tails = [
   {
     nameEn: "Double Curled Tail",
     nameJa: "ダブル・カールド・テール",
-    slug: "bouble",
+    slug: "double",
     descriptionJa: "二重に曲がった形状を持つ尾。尾が二重に曲がっている犬種が該当する。",
     descriptionEn:
       "Tail that has a double curved shape. Seen in dog breeds with a tail that is double curved.",
@@ -82,7 +74,7 @@ export const tails = [
   },
   {
     nameEn: "Fan Tail",
-    nameJa: "ファンテール",
+    nameJa: "ファン・テール",
     slug: "fan",
     descriptionJa: "扇の形をした尾の形状。尾が広がって扇のような形状を持つ犬種が該当する。",
     descriptionEn: '"Tail that has a shape resembling a fan',
@@ -97,7 +89,7 @@ export const tails = [
   },
   {
     nameEn: "Gay Tail",
-    nameJa: "ゲイルテール",
+    nameJa: "ゲイ・テール",
     slug: "gay",
     descriptionJa: "自然に立ち上がった尾の形状。尾が直立している犬種が該当する。",
     descriptionEn:
@@ -144,8 +136,8 @@ export const tails = [
       "Tail that has a shape resembling a pot hook. Seen in dog breeds with a tail that forms a pot hook-like shape.",
   },
   {
-    nameEn: "Pump handle Tail",
-    nameJa: "パンピークテール",
+    nameEn: "Pump Handle Tail",
+    nameJa: "ポンプハンドル・テール",
     slug: "pump",
     descriptionJa:
       "ポンプハンドルのような形状を持つ尾。尾がポンプハンドルのように曲がっている犬種が該当する。",
@@ -155,13 +147,13 @@ export const tails = [
   {
     nameEn: "Raised Tail",
     nameJa: "立ち尾",
-    slug: "rais",
+    slug: "raised",
     descriptionJa: "尾が立ち上がっている形状。尾が直立している犬種が該当する。",
     descriptionEn: "Tail that stands erect. Seen in dog breeds with a tail that stands upright.",
   },
   {
     nameEn: "Rat Tail",
-    nameJa: "ラットテール",
+    nameJa: "ラット・テール",
     slug: "rat",
     descriptionJa: "ネズミの尾の形状。細長くて骨が感じられる尾を持つ犬種が該当する。",
     descriptionEn: '"Tail that resembles the tail of a rat',
@@ -184,7 +176,7 @@ export const tails = [
   },
   {
     nameEn: "Screw Tail",
-    nameJa: "スクリューテール",
+    nameJa: "スクリュー・テール",
     slug: "screw",
     descriptionJa: "螺旋状に巻かれた尾の形状。尾が螺旋状に巻かれている犬種が該当する。",
     descriptionEn:
@@ -199,7 +191,7 @@ export const tails = [
   },
   {
     nameEn: "Squirrel Tail",
-    nameJa: "スクワーラル・テール",
+    nameJa: "スクワーレル・テール",
     slug: "squirrel",
     descriptionJa: "リスの尾の形状。尾がリスの尾のような形状を持つ犬種が該当する。",
     descriptionEn:
@@ -208,7 +200,7 @@ export const tails = [
   {
     nameEn: "Stern Tail",
     nameJa: "スターン・テール",
-    slug: "stem",
+    slug: "stern",
     descriptionJa: "尾が後ろ向きにカーブしている形状。尾が後ろに曲がっている犬種が該当する。",
     descriptionEn:
       "Tail that curves backward. Seen in dog breeds with a tail that curves backward.",
@@ -223,7 +215,7 @@ export const tails = [
   },
   {
     nameEn: "Whip Tail",
-    nameJa: "ホイップテール",
+    nameJa: "ホイップ・テール",
     slug: "whip",
     descriptionJa: "ムチのような形状を持つ尾。尾が細長く伸びている犬種が該当する。",
     descriptionEn:
@@ -238,7 +230,7 @@ export const tails = [
   },
   {
     nameEn: "Plume Tail",
-    nameJa: "プリューム・テール",
+    nameJa: "プルーム・テール",
     slug: "plume",
     descriptionJa: null,
     descriptionEn: null,

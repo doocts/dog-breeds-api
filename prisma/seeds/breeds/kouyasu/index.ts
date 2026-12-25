@@ -38,7 +38,7 @@ export default {
   roleSlug: "hunt",
   coatSlug: "short",
   earSlugs: ["prick"],
-  tailSlugs: ["curly"],
+  tailSlugs: ["curl"],
   bodySlug: "cobby",
   headSlug: "mesocephalic",
   legSlug: "moderate",

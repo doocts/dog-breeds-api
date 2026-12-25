@@ -37,7 +37,7 @@ export default {
   originEn: "Italy",
   roleSlug: "mastiff",
   coatSlug: "short",
-  earSlugs: ["crapped"],
+  earSlugs: ["cropped"],
   tailSlugs: ["other"],
   bodySlug: "rectangular",
   headSlug: "other",

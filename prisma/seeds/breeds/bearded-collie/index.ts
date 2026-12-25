@@ -36,7 +36,7 @@ export default {
   countrySlug: "united-kingdom",
   originJa: "スコットランド",
   originEn: "Scotland",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["drop"],
   tailSlugs: ["brush"],

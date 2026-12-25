@@ -57,7 +57,7 @@ export default {
   earSlugs: ["drop", "semi-prick"],
   eyeSlugs: ["unknown"],
   patternSlugs: ["merle", "other"],
-  tailSlugs: ["drop", "rais"],
+  tailSlugs: ["drop", "raised"],
 
   federationCynologiqueInternationaleSlug: null,
   fciNumber: null,

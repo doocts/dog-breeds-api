@@ -37,7 +37,7 @@ export default {
   originJa: "オランダのドルンテ州と、森林や沼沢地が広がるヴェールデ地方。",
   originEn:
     "The Drenthe province and the Veluwe, a region of forests and swampland, in the Netherlands.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "long",
   earSlugs: ["drop"],
   tailSlugs: ["brush"],
@@ -57,7 +57,7 @@ export default {
   unitedKennelClubSlug: "herding-dog",
   isHumanReviewed: true,
   updatedAt: "2026-12-19",
-  colorSlugs: ["black", "white", "silver", "other", "black-and-gray", "black-and-white"],
+  colorSlugs: ["black", "white", "silver", "other", "black-and-grey", "black-and-white"],
   eyeSlugs: ["brown"],
   patternSlugs: ["solid", "bicolor"],
   japanKennelClubSlug: "group-1-sheepdogs-and-cattle-dogs",

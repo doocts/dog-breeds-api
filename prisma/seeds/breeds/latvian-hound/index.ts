@@ -37,7 +37,7 @@ export default {
   originEn: "Forested areas of Latvia",
   roleSlug: "scent",
   coatSlug: "long",
-  earSlugs: ["pendant"],
+  earSlugs: ["drop"],
   tailSlugs: ["saber"],
   bodySlug: "rectangular",
   headSlug: "dolichocephalic",

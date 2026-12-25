@@ -36,7 +36,7 @@ export default {
   countrySlug: "iceland",
   originJa: "アイスランド全土、特に高原地帯や農村部。",
   originEn: "Throughout Iceland, especially highlands and rural areas.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["curl"],

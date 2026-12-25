@@ -38,7 +38,7 @@ export default {
   originEn: "Germany, Apolda",
   roleSlug: "work",
   coatSlug: "short",
-  earSlugs: ["drop", "crapped"],
+  earSlugs: ["drop", "cropped"],
   tailSlugs: ["dock", "saber"],
   bodySlug: "square",
   headSlug: "dolichocephalic",

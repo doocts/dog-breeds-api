@@ -32,7 +32,7 @@ export default {
     "ベドウィン文化の重要な一部として、羊飼いやキャラバンの守護役を担ってきました。現在サウジアラビア国内でも極めて稀で、保存活動が進んでいます。広いスペースでの飼育が理想。国際的な血統登録はなく、地元での純血維持が優先されます。",
   notesEn:
     "Integral to Bedouin culture as shepherds and caravan guardians. Extremely rare even in Saudi Arabia today, with ongoing conservation. Best in spacious areas. No international pedigree recognition; local pure line preservation is key.",
-  countrySlug: "saudiarabia",
+  countrySlug: "saudi-arabia",
   originJa: "サウジアラビア・ネジド地方",
   originEn: "Nejd region, Saudi Arabia",
   roleSlug: "sight",

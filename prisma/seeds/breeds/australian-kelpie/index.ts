@@ -36,7 +36,7 @@ export default {
   countrySlug: "australia",
   originJa: "オーストラリア",
   originEn: "Australia",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "short",
   earSlugs: ["prick"],
   tailSlugs: ["brush"],

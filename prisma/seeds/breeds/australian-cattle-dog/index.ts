@@ -36,7 +36,7 @@ export default {
   countrySlug: "australia",
   originJa: "オーストラリアの広大な牧場地帯、特にクイーンズランド州。",
   originEn: "Vast cattle stations of Queensland, Australia.",
-  roleSlug: "heeler",
+  roleSlug: "herding",
   coatSlug: "double",
   earSlugs: ["prick"],
   tailSlugs: ["saber"],

@@ -38,7 +38,7 @@ export default {
   originEn: "Caucasus region, notably Georgia, Armenia, Azerbaijan, and Dagestan",
   roleSlug: "livestock",
   coatSlug: "double",
-  earSlugs: ["crapped", "drop"],
+  earSlugs: ["cropped", "drop"],
   tailSlugs: ["sickle", "curl"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",

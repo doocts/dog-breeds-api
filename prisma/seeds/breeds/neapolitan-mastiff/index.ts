@@ -38,7 +38,7 @@ export default {
   originEn: "Southern Italy, around Naples",
   roleSlug: "guard",
   coatSlug: "short",
-  earSlugs: ["drop", "crapped"],
+  earSlugs: ["drop", "cropped"],
   tailSlugs: ["dock", "saber"],
   bodySlug: "rectangular",
   headSlug: "brachycephalic",
