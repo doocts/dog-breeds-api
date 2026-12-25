@@ -1,7 +1,7 @@
 export default {
   nameJa: "縄文犬",
   nameEn: "Jomon dog",
-  kana: "ジョウモンペン",
+  kana: "ジョウモンイヌ",
   slug: "jomon-dog",
   minHeight: 40,
   maxHeight: 47,
