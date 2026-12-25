@@ -39,7 +39,7 @@ export default {
   roleSlug: "gun",
   coatSlug: "silky",
   earSlugs: ["drop"],
-  tailSlugs: ["dock", "brush"],
+  tailSlugs: ["dock", "feathered"],
   bodySlug: "rectangular",
   headSlug: "mesocephalic",
   legSlug: "moderate",
