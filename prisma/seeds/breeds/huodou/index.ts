@@ -1,7 +1,7 @@
 export default {
   nameJa: "禍斗",
   nameEn: "Huodou",
-  kana: "かと",
+  kana: "カト",
   aliases: [
     {
       nameJa: "祸斗",

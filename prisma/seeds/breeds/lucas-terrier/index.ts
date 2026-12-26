@@ -1,7 +1,7 @@
 export default {
   nameJa: "ルーカス・テリア",
   nameEn: "Lucas Terrier",
-  kana: "るーかすてりあ",
+  kana: "ルーカス・テリア",
   slug: "lucas-terrier",
   minHeight: 25,
   maxHeight: 30,

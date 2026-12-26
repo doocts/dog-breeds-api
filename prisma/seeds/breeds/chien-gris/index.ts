@@ -1,7 +1,7 @@
 export default {
   nameJa: "セント・ルイス・グレイ・ドッグ",
   nameEn: "Chien-gris",
-  kana: "せんとるいすぐれいどっぐ",
+  kana: "セント・ルイス・グレイ・ドッグ",
   slug: "chien-gris",
   minHeight: 51,
   maxHeight: 69,

@@ -1,7 +1,7 @@
 export default {
   nameJa: "マウンテン・ビュー・カー",
   nameEn: "Mountain View Cur",
-  kana: "まうんてん・びゅー・かー",
+  kana: "マウンテン・ビュー・カー",
   slug: "mountain-view-cur",
   minHeight: 46,
   maxHeight: 66,

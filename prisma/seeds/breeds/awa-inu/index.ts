@@ -1,7 +1,7 @@
 export default {
   nameJa: "阿波犬",
   nameEn: "Awa Inu",
-  kana: "アワいぬ",
+  kana: "アワイヌ",
   slug: "awa-inu",
   minHeight: 40,
   maxHeight: 55,

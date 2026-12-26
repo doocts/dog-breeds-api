@@ -1,7 +1,7 @@
 export default {
   nameJa: "マンチェスター・テリア",
   nameEn: "Manchester Terrier",
-  kana: "まんちぇすたーてりあ",
+  kana: "マンチェスター・テリア",
   slug: "manchester-terrier",
   minHeight: 38,
   maxHeight: 41,

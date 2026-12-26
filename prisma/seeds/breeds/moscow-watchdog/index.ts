@@ -1,7 +1,7 @@
 export default {
   nameJa: "モスクワン・ガーディアン・マスティフ",
   nameEn: "Moscow Watchdog",
-  kana: "もすくわん・がーでぃあん・ますてぃふ",
+  kana: "モスクワン・ガーディアン・マスティフ",
   slug: "moscow-watchdog",
   minHeight: 72,
   maxHeight: 78,

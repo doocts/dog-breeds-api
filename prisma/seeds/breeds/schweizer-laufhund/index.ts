@@ -1,7 +1,7 @@
 export default {
   nameJa: "スイス・ハウンド",
   nameEn: "Schweizer Laufhund",
-  kana: "すいす・はうんど",
+  kana: "スイス・ハウンド",
   slug: "schweizer-laufhund",
   minHeight: 47,
   maxHeight: 59,

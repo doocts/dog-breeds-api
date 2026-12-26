@@ -8,7 +8,7 @@ export default {
   minWeight: 30,
   maxWeight: 45,
   descriptionJa:
-    "バルカン半島のシャル山地原産の護蓄犬です。家畜を守るために古くから用いられてきた大型犬で、頑強な骨格と厚いダブルコートが特徴。オスは体高62cm、体重35〜45kg、メスは58cm、30kg前後としっかりした体躯を持ちます。毛色はアイアングレーなど単色が主流で、静かな性格ながら家族や家畜には忠実。勇敢に捕食者に対抗します。",
+    "バルカン半島のシャル山地原産の護畜犬です。家畜を守るために古くから用いられてきた大型犬で、頑強な骨格と厚いダブルコートが特徴。オスは体高62cm、体重35〜45kg、メスは58cm、30kg前後としっかりした体躯を持ちます。毛色はアイアングレーなど単色が主流で、静かな性格ながら家族や家畜には忠実。勇敢に捕食者に対抗します。",
   descriptionEn:
     "The Šarplaninac is a livestock guardian dog from the Šar Mountains in the Balkans. This ancient large breed features robust bone structure and a thick double coat. Males stand 62 cm tall and weigh 35–45 kg, females 58 cm and around 30 kg. Solid colors like iron gray predominate. Calm by nature, it is loyal to family and livestock, courageously confronting predators.",
   historyJa:

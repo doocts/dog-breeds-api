@@ -1,7 +1,7 @@
 export default {
   nameJa: "済州犬",
   nameEn: "Jeju Dog",
-  kana: "さいしゅうけん",
+  kana: "サイシュウケン",
   slug: "jeju-dog",
   minHeight: 49,
   maxHeight: 55,

@@ -1,7 +1,7 @@
 export default {
   nameJa: "珍島犬",
   nameEn: "Korean Jindo",
-  kana: "ちんとうけん",
+  kana: "チントウケン",
   slug: "korean-jindo",
   minHeight: 45,
   maxHeight: 55,
