@@ -9,7 +9,7 @@ export default {
   maxWeight: 50,
   sizeSlug: "large",
   descriptionJa:
-    "マジェスティック・ツリー・ハウンドはアメリカ原産の大型ハウンドで、クーンハウンドとブラッドハウンドの血を引く狩猟犬です。雄は通常45kgを超える堂々とした体躯を持ち、ライオンやクマ、ボブキャットなどの大型獣を追跡します。長い垂れ耳と重いフュー、褶皱のある首元が特徴的。優れた嗅覚と美しい吠え声、持久力に恵まれ、厳しい地形での長時間追跡に適しています。家族には愛情深く穏やかですが、警戒心は薄く番犬には向きません。比較的新しい系統ながら、古い狩猟犬の特性を復元した希少な存在です。",
+    "マジェスティック・ツリー・ハウンドはアメリカ原産の大型ハウンドで、クーンハウンドとブラッドハウンドの血を引く狩猟犬です。雄は通常45kgを超える堂々とした体躯を持ち、ライオンやクマ、ボブキャットなどの大型獣を追跡します。長い垂れ耳と重く垂れた上唇（フルース）、喉元のたるんだ皮膚（デューラップ）が特徴的。優れた嗅覚と美しい吠え声、持久力に恵まれ、厳しい地形での長時間追跡に適しています。家族には愛情深く穏やかですが、警戒心は薄く番犬には向きません。比較的新しい系統ながら、古い狩猟犬の特性を復元した希少な存在です。",
   descriptionEn:
     "The Majestic Tree Hound is a large American hound from coonhound and bloodhound lineage, bred for hunting big game like lions, bears, and bobcats. Males average over 100 pounds with long low-set ears, heavy flews, and dewlap. Renowned for exceptional scenting, beautiful voice, and endurance in rugged terrain. Affectionate and gentle with family, though not suited as guard dogs due to friendly nature. A relatively modern designation reviving traits of old hunting dogs.",
   historyJa:
@@ -17,7 +17,7 @@ export default {
   historyEn:
     "Development began in 1979 in the United States to recreate early treeing dogs, emphasizing sharp scent, mild temperament, fine voice, and innate treeing ability. Key ancestors include American Blue Gascon Hound, Bluetick Coonhound, and Bloodhound. Unfit individuals were culled rigorously, with the breed closed since the late 1970s under leaders like Lee Newhart Jr. Recognized by National Kennel Club and Continental Kennel Club, but not by major kennel clubs. It revives old hunting dog traits for big game tracking.",
   featuresJa:
-    "大型で力強い体躯を持ち、雄の体高は66-76cm、体重36-50kg程度。メスはやや小型です。頭部は長く狭く、先細りの吻が特徴。目は沈み込み、耳は薄く柔らかで極めて長く（雄24インチ以上）、低く垂れます。首は長く褶皱があり、胸は深く、背中は強靭。脚は骨太で直立し、持久力に優れた歩様を示します。被毛は短く密でどんな色も許容され、青黒ティッキングや白地に斑が一般的。全体に貴族的で荘厳な表情が印象的です。",
+    "大型で力強い体躯を持ち、雄の体高は66-76cm、体重36-50kg程度。メスはやや小型です。頭部は長く狭く、先細りの吻が特徴。目は沈み込み、耳は薄く柔らかで極めて長く（雄24インチ以上）、低く垂れます。首は長くしわがあり、胸は深く、背中は強靭。脚は骨太で直立し、持久力に優れた歩様を示します。被毛は短く密でどんな色も許容され、青黒ティッキングや白地に斑が一般的。全体に貴族的で荘厳な表情が印象的です。",
   featuresEn:
     'Large powerful build with males 26-30 inches tall, 80-110 lbs; females 24.5-30 inches, 75-100 lbs. Long narrow head tapering to muzzle, deep foreface. Eyes deep-set, ears thin soft extremely long (males min 24"), low-set folding gracefully. Long neck with dewlap, deep chest, strong back, muscular legs with good angulation. Short dense coat in any color, often blue-black ticking or white with spots. Noble dignified expression.',
   traitsJa:
