@@ -10,7 +10,7 @@ export default {
   sizeSlug: "medium",
   kennelClubSizeSlug: "small",
   descriptionJa:
-    "チベタン・テリアはチベット原産の中型犬です。名前はテリアですが実際にはテリアグループに属さず、僧院で守護犬や伴侶犬として大切にされてきました。豊かな長毛と雪鞋のような足が特徴で、家族に忠実で感受性豊かな性格です。適度な運動と毎日のブラッシングで健康を保てます。活発ながらも穏やかで、室内飼いにも適した優しいパートナー。寺院の幸運の象徴として古くから愛されてきた歴史を持ちます。",
+    "チベタン・テリアはチベット原産の中型犬です。名前はテリアですが実際にはテリアグループに属さず、僧院で守護犬や伴侶犬として大切にされてきました。豊かな長毛とかんじき（スノーシュー）のような足が特徴で、家族に忠実で感受性豊かな性格です。適度な運動と毎日のブラッシングで健康を保てます。活発ながらも穏やかで、室内飼いにも適した優しいパートナー。寺院の幸運の象徴として古くから愛されてきた歴史を持ちます。",
   descriptionEn:
     "The Tibetan Terrier is a medium-sized dog breed originating from Tibet. Despite its name, it is not a terrier but was kept in monasteries as a watchdog and companion. It features a profuse long coat and snowshoe-like feet, with a loyal and sensitive temperament. Regular exercise and daily grooming maintain its health. Energetic yet gentle, it suits indoor living as a devoted family member with a history as a symbol of good luck in temples.",
   historyJa:

@@ -1,7 +1,7 @@
 export default {
   nameJa: "ダッチ・スムースフント",
   nameEn: "Dutch Smoushond",
-  kana: "だっちなすむーすふんと",
+  kana: "ダッチ・スムースフント",
   slug: "dutch-smoushond",
   minHeight: 35,
   maxHeight: 42,

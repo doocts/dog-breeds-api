@@ -1,7 +1,7 @@
 export default {
   nameJa: "四国犬",
   nameEn: "Shikoku",
-  kana: "しこくけん",
+  kana: "シコクケン",
   slug: "shikoku",
   minHeight: 46,
   maxHeight: 55,

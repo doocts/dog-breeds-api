@@ -1,7 +1,7 @@
 export default {
   nameJa: "チュクチ・ソリ犬",
   nameEn: "Chukotka sled dog",
-  kana: "ちゅくち・そりいぬ",
+  kana: "チュクチ・ソリイヌ",
   slug: "chukotka-sled-dog",
   minHeight: 53,
   maxHeight: 65,
